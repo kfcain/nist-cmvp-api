@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568"
+  },
+  "certificate": {
+    "certificate_number": "5568",
+    "dataset": "active",
+    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
+    "vendor_name": "IDEMIA",
+    "module_name": "FIPS Applet on RookySE",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 3,
+    "validation_date": "11/5/2026",
+    "validation_dates": [
+      "11/5/2026"
+    ],
+    "sunset_date": "11/4/2031",
+    "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy; No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "description": "A Cryptographic module that provide cryptographic methods which includes: Key Generation / Verification & Signature Generation / Verification",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/5/2026",
+        "type": "Initial",
+        "lab": "SERMA SAFETY AND SECURITY"
+      }
+    ],
+    "vendor": {
+      "name": "IDEMIA",
+      "website_url": "https://www.idemia.com/",
+      "address_lines": [
+        "2 Place Samuel de Champlain",
+        "Courbevoie 92400",
+        "FRANCE"
+      ],
+      "country": "FRANCE",
+      "contact_name": "Guillaume CESBRON",
+      "contact_email": "guillaume.cesbron@idemia.com",
+      "contact_phone": "33685380183"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "KTS",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES- | CBC | A80 | 99 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+      "AES- | CMAC | A80 | 99 | Direction - Generation, Verification | Key Length - 128, 192, 256 | MAC Length - MAC Length: 128 | Message Length - Message Length: 0-14400 Increment 8 | SP 800- | 38B",
+      "AES- | CTR | A80 | 99 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 1-128 | Supports Counter larger than maximum value - Yes | Incremental Counter - Yes | Conformances - RFC3686 | SP 800- | 38A | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 10/98 | Algorit | hm | CAV | P | nce | Counter Tests Performed - Yes | IV Generation Mode - External",
+      "AES- | ECB | A80 | 99 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+      "AES- | GCM | A80 | 99 | Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.2 | Key Length - 128, 192, 256 | Tag Length - 128 | IV Length - IV Length: 96 | Payload Length - Payload Length: 0-11176 Increment 8 | AAD Length - AAD Length: 0-3968 Increment 8 | SP 800- | 38D",
+      "AES- | KW | A80 | 99 | Direction - Decrypt, Encrypt | Cipher - Cipher | Key Length - 128, 192, 256 | Payload Length - Payload Length: 128-2048 Increment 64 | SP 800- | 38F",
+      "AES- | KWP | A80 | 99 | Direction - Decrypt, Encrypt | Cipher - Cipher | Key Length - 128, 192, 256 | Payload Length - Payload Length: 128-2048 Increment 8 | SP 800- | 38F | Counter",
+      "DRBG | A80 | 99 | Prediction Resistance - No | Supports Reseed - Yes",
+      "Mode - AES-256 | Derivation Function Enabled - Yes | Additional Input - Additional Input: 0 | Entropy Input - Entropy Input: 808 | Nonce - Nonce: 408 | Personalization String Length - Personalization String Length | 128 | Returned Bits - 1024 | SP 800- | 90A | Rev. 1",
+      "ECDSA | KeyGen | (FIPS1 | 86-5) | A80 | 99 | Curve - P-224, P-256, P-384, P-521 | Secret Generation Mode - testing candidates | FIPS | 186-5",
+      "ECDSA | KeyVer | (FIPS1 | 86-5) | A80 | 99 | Curve - P-224, P-256, P-384, P-521 FIPS | 186-5",
+      "ECDSA | SigGen | (FIPS1 | 86-5) | A80 | 99 | Curve - P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-256, SHA2-384, SHA2-512 | Component - No | FIPS | 186-5",
+      "ECDSA | SigVer | (FIPS1 | 86-5) | A80 | 99 | Component - No | Curve - P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-256, SHA2-384, SHA2-512 | FIPS | 186-5 | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 11/98 | Algorit | hm | CAV | P | nce",
+      "HMAC-",
+      "SHA-1 | A80 | 99 | MAC - MAC: 160 | Key Length - Key Length: 8-512 Increment 8 | Message Length - Message Length: 0-4096 Increment 8 | FIPS | 198-1",
+      "SHA2- | 256 | A80 | 99 | MAC - MAC: 256 | Key Length - Key Length: 8-512 Increment 8 | Message Length - Message Length: 0-4096 Increment 8 | FIPS | 198-1",
+      "SHA2- | 384 | A80 | 99 | MAC - MAC: 384 | Key Length - Key Length: 8-512 Increment 8 | Message Length - Message Length: 0-4096 Increment 8 | FIPS | 198-1",
+      "SHA2- | 512 | A80 | 99 | MAC - MAC: 512 | Key Length - Key Length: 8-512 Increment 8 | Message Length - Message Length: 0-4096 Increment 8 | FIPS | 198-1",
+      "KAS- | ECC | Sp800- | 56Ar3 | A80 | 99 | Domain Parameter Generation Methods - P-521 | Function - Full Validation, Key Pair Generation, Key | Regeneration | iutId - | E3858A7CCB5348D2217E3314560FD759E3858A7CCB5348D2 | 217E3314560FD759 | Scheme - | fullUnified - | KAS Role - Responder",
+      "KDF Methods - | oneStepKdf - | Auxiliary Function Methods -",
+      "Auxiliary Function Name - HMAC-SHA2-256 | MAC Salting Methods - random | Fixed Info Pattern - | label||context||algorithmId||uPartyInfo||vPartyInfo | Fixed Info Encoding - Concatenation | Key Confirmation Methods - | Key Confirmation Directions - | Key Confirmation Roles - | Key Confirmation MAC Methods - | CMAC - | Key Length - 256 | MAC Length - 128 | Key Length - 264 | SP 800- | 56A | Rev. 3",
+      "KAS- | ECC- | SSC | Sp800- | 56Ar3 | A80 | 99 | Domain Parameter Generation Methods - P-224, P-256, P-384 | P-521 | Scheme - | onePassDh - | KAS Role - initiator, responder | SP 800- | 56A | Rev. 3",
+      "KDA | OneSte | p | A80 | 99 | Auxiliary Function Methods -",
+      "Auxiliary Function Name - SHA2-224 | Fixed Info Pattern - t||uPartyInfo||vPartyInfo||l | Fixed Info Encoding - concatenation | SP 800- | 56C | Rev. 2 | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 12/98 | Algorit | hm | CAV | P | nce | SP800- | 56Cr2 | Derived Key Length - 528 | Shared Secret Length - Shared Secret Length: 224, 256, 384 | 528",
+      "KDF | SP800- | 108 | A80 | 99",
+      "KDF Mode - Counter | MAC Mode - CMAC-AES128, CMAC-AES192, CMAC-AES256",
+      "HMAC-SHA2-256, HMAC-SHA2-384, HMAC-SHA2-512 | Supported Lengths - Supported Lengths: 64, 128, 160, 192, 224 | 256, 320, 384, 512 | Fixed Data Order - After Fixed Data, Before Fixed Data, In the | Middle of Fixed Data | Counter Length - 16, 24, 32, 8 | Supports Empty IV - No | Requires Empty IV - No | Custom Key In Length - 0 | SP 800- | 108 | Rev. 1",
+      "KTS- | IFC | A80 | 99 | Function - keyPairGen | IUT ID - | E3858A7CCB5348D2217E3314560FD759E3858A7CCB5348D2 | 217E3314560FD759 | Modulo - 2048, 3072, 4096 | Key Generation Methods - rsakpg1-basic, rsakpg1-crt | Fixed Public Exponent - 010001 | Scheme -",
+      "KTS-OAEP-basic - | KAS Role - initiator, responder | Key Transport Method -",
+      "Hash Algorithms - SHA2-224, SHA2-256, SHA2-384, SHA2-512",
+      "SHA3-224, SHA3-256, SHA3-384, SHA3-512 | Supports Null Associated Data - Yes | Key Length - 1024 | SP 800- | 56B | Rev. 2",
+      "RSA | KeyGen | (FIPS1 | 86-5) | A80 | 99 | Key Generation Mode - probableWithProbableAux | Modulo - 2048, 3072, 4096 | p mod 8 - 0 | Primality Tests - 2pow100 | q mod 8 - 0 | Info Generated By Server - No | Private Key Format - crt | Public Exponent Mode - random | FIPS | 186-5",
+      "RSA | SigGen | (FIPS1 | 86-5) | A80 | 99 | Hash Pair -",
+      "Hash Algorithm - SHA2-224 | Modulo - 2048, 3072, 4096 | Signature Type - pkcs1v1.5, pss | Mask Function - mgf1 | FIPS | 186-5",
+      "RSA | SigVer | (FIPS1 | 86-4) | A80 | 99 | Signature Type - PKCS 1.5, PKCSPSS | Modulo - 1024, 2048, 3072, 4096 | Hash Pair - | FIPS | 186-4 | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 13/98 | Algorit | hm | CAV | P | nce",
+      "Hash Algorithm - SHA-1 | Public Exponent Mode - Random",
+      "RSA | SigVer | (FIPS1 | 86-5) | A80 | 99 | Hash Pair -",
+      "Hash Algorithm - SHA2-224 | Modulo - 2048, 3072, 4096 | Signature Type - pkcs1v1.5, pss | Mask Function - mgf1 | Public Exponent Mode - random | FIPS | 186-5",
+      "SHA-1 A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 180-4",
+      "SHA2- | 224 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 180-4",
+      "SHA2- | 256 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 180-4",
+      "SHA2- | 384 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 180-4",
+      "SHA2- | 512 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 180-4",
+      "SHA3- | 224 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202",
+      "SHA3- | 256 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202",
+      "SHA3- | 384 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202",
+      "SHA3- | 512 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202 | The module implements the vendor-affirmed algorithm in the table below. | Name Properties Implementation Reference | CKG Key Type:Symmetric and | Asymmetric | N/A SP800-133r2 section 4 | example 1 | N/A for this module. | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 14/98 | Name Caveat Use and Function | CSPs obfuscation N/A CSPs obfuscation with a non-Approved algorithm | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 9,
+      "detailed_algorithm_count": 49,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

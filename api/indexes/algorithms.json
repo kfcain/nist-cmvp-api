@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-01T08:30:51.099459Z",
-    "total_modules": 737,
+    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "total_modules": 739,
     "total_historical_modules": 4811,
-    "total_modules_in_process": 187,
-    "total_certificates_with_algorithms": 1930,
-    "total_certificate_details": 5548,
+    "total_modules_in_process": 189,
+    "total_certificates_with_algorithms": 1932,
+    "total_certificate_details": 5550,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 732,
-        "html_refreshed": 11,
+        "html_reused": 737,
+        "html_refreshed": 8,
         "html_failed": 0,
-        "pdf_reused": 732,
-        "pdf_refreshed": 5,
+        "pdf_reused": 737,
+        "pdf_refreshed": 2,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 732,
-        "algorithm_successes": 578,
+        "algorithm_cache_hits": 737,
+        "algorithm_successes": 580,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 5,
+        "algorithm_source_crawl4ai": 2,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,8 +32,8 @@
         "certificates_deferred": 6
       },
       "historical": {
-        "html_reused": 4809,
-        "html_refreshed": 3,
+        "html_reused": 4811,
+        "html_refreshed": 1,
         "html_failed": 0,
         "pdf_reused": 4811,
         "pdf_refreshed": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5541,
-        "html_refreshed": 14,
+        "html_reused": 5548,
+        "html_refreshed": 9,
         "html_failed": 0,
-        "pdf_reused": 5543,
-        "pdf_refreshed": 5,
+        "pdf_reused": 5548,
+        "pdf_refreshed": 2,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5543,
-        "algorithm_successes": 1930,
+        "algorithm_cache_hits": 5548,
+        "algorithm_successes": 1932,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 5,
+        "algorithm_source_crawl4ai": 2,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -80,7 +80,7 @@
   "index": "algorithms",
   "field": "algorithms",
   "key_count": 19,
-  "entry_count": 17470,
+  "entry_count": 17494,
   "keys": {
     "AES": [
       {
@@ -17992,6 +17992,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "CVL": [
@@ -27144,6 +27164,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "DES": [
@@ -38696,6 +38726,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "DRBG": [
@@ -53758,6 +53798,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "DSA": [
@@ -62290,6 +62350,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "ECDH": [
@@ -77684,6 +77754,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "EDDSA": [
@@ -79446,6 +79536,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "HMAC": [
@@ -95518,6 +95618,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "KAS": [
@@ -103600,6 +103720,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "KDF": [
@@ -114332,6 +114472,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "KTS": [
@@ -119844,6 +120004,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "ML-DSA": [
@@ -119926,6 +120096,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 18
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "ML-KEM": [
@@ -120078,6 +120258,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 13
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "RSA": [
@@ -136080,6 +136270,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "SHA": [
@@ -153702,6 +153912,26 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      },
+      {
+        "certificate_number": "5568",
+        "dataset": "active",
+        "path": "/api/certificates/5568.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "FIPS Applet on RookySE",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "SHS": [
@@ -174818,6 +175048,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5567",
+        "dataset": "active",
+        "path": "/api/certificates/5567.json",
+        "vendor_name": "Beijing JN TASS Technology Co., Ltd.",
+        "module_name": "TASS Crypto Engine",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ]
   }

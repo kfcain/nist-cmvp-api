@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-01T08:30:51.099459Z",
+    "generated_at": "2026-11-08T08:25:15.976897Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5566"
   },
   "certificate": {
     "certificate_number": "5566",
     "dataset": "active",
-    "generated_at": "2026-11-01T08:30:51.099459Z",
+    "generated_at": "2026-11-08T08:25:15.976897Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5566",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5566",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf",
@@ -59,6 +59,18 @@
       "contact_email": "ronen.cohen@rbbn.com",
       "contact_phone": "972-3-9287250"
     },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 10,
+      "detailed_algorithm_count": 26
+    },
     "algorithms": [
       "AES",
       "CVL",
@@ -98,25 +110,6 @@
       "SHA2-256 A7386 Message Length - Message Length: 0-51200 | Increment 8 | FIPS 180-4",
       "SHA2-384 A7386 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
       "SHA2-512 A7386 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4 | The table below lists all the Vendor-Affirmed Algorithms supported by the module. | Name Properties Implementation Reference | CKG Key Type:Symmetric and | Asymmetric | N/A According to SP800-133r2 Section 4, example | 1 | Ribbon Communications Encryption Module TM400ENB | ECI Telecom Ltd / Ribbon communications Operating company, Inc. 2026 | The module does not support any | N/A for this module. | The module does not support any | of operation. | N/A for this module. | The module does not support any Non -Approved Algorithms that are not Allowed in the Approved Mode of | operation. | N/A for this module."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 10,
-      "detailed_algorithm_count": 26,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

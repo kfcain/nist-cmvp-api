@@ -2,11 +2,11 @@
 
 Static JSON API for NIST Cryptographic Module Validation Program data.
 
-- **737** active validated modules
+- **739** active validated modules
 - **4,811** historical modules
-- **187** modules in process
-- **5,548** certificate detail records
-- **1,930** certificates with algorithm summaries
+- **189** modules in process
+- **5,550** certificate detail records
+- **1,932** certificates with algorithm summaries
 - No auth required, unofficial project, GitHub Pages hosted.
 
 Base URL: `https://kfcain.github.io/nist-cmvp-api/`
@@ -23,7 +23,7 @@ Base URL: `https://kfcain.github.io/nist-cmvp-api/`
 `GET api/schemas/index.schema.json` — JSON Schema discovery document for the static API response files.
 
 ### Certificate Index
-`GET api/certificates/index.json` — Compact discovery index for all 5,548 per-certificate detail files, including certificate numbers, datasets, paths, vendor/module names, statuses, standards, and algorithm counts.
+`GET api/certificates/index.json` — Compact discovery index for all 5,550 per-certificate detail files, including certificate numbers, datasets, paths, vendor/module names, statuses, standards, and algorithm counts.
 
 ### Search Indexes
 `GET api/indexes/vendors.json`, `GET api/indexes/algorithms.json`, `GET api/indexes/statuses.json`, and `GET api/indexes/standards.json` — Split lookup files for common client-side search by vendor, algorithm, status, and standard.
@@ -38,56 +38,55 @@ Base URL: `https://kfcain.github.io/nist-cmvp-api/`
 `GET api/examples.json` — Copy-ready curl, Python, JavaScript, and agent-oriented query examples for vendor, module, algorithm, status, and standard lookups.
 
 ### Active Modules
-`GET api/modules.json` — All 737 active validated modules.
+`GET api/modules.json` — All 739 active validated modules.
 
 Example response (truncated):
 
 ```json
 {
   "metadata": {
-    "generated_at": "2026-11-01T08:30:51.099459Z",
-    "total_modules": 737
+    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "total_modules": 739
   },
   "modules": [
     {
-      "Certificate Number": "5566",
-      "Vendor Name": "ECI Telecom Ltd / Ribbon communications Operating company, Inc.",
-      "Module Name": "TM400ENB",
+      "Certificate Number": "5568",
+      "Vendor Name": "IDEMIA",
+      "Module Name": "FIPS Applet on RookySE",
       "Module Type": "Hardware",
-      "Validation Date": "10/30/2026",
+      "Validation Date": "11/05/2026",
       "standard": "FIPS 140-3",
       "status": "Active",
       "overall_level": 3,
-      "sunset_date": "10/29/2031",
+      "sunset_date": "11/4/2031",
       "algorithms": [
         "AES",
-        "CVL",
         "DRBG",
         "ECDSA",
         "HMAC",
         "KAS",
         "KDF",
+        "KTS",
         "RSA",
-        "SHA",
-        "SSH"
+        "SHA"
       ],
-      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf",
-      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5566",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568",
       "detail_available": true,
       "algorithm_extraction": {
         "schema_version": "1.0",
         "status": "parsed",
         "configured_source": "crawl4ai",
         "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
         "cached": false,
         "fallback_used": false,
         "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 10,
-        "detailed_algorithm_count": 26
+        "algorithm_count": 9,
+        "detailed_algorithm_count": 49
       },
-      "description": "Ribbon Communications Encryption Module TM400ENB is a hardware cryptographic module implemented as a multiple chip embedded module that operates as a line ca...",
-      "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit str..."
+      "description": "A Cryptographic module that provide cryptographic methods which includes: Key Generation / Verification & Signature Generation / Verification",
+      "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy; No assurance of minimum security of SSPs (e.g., keys, bit strin..."
     }
   ]
 }
@@ -99,10 +98,10 @@ Each active module includes certificate identifiers, vendor/module names, valida
 `GET api/historical-modules.json` — All 4,811 expired or revoked modules for historical lookups.
 
 ### Modules In Process
-`GET api/modules-in-process.json` — All 187 modules currently in the validation pipeline.
+`GET api/modules-in-process.json` — All 189 modules currently in the validation pipeline.
 
 ### Algorithms
-`GET api/algorithms.json` — Algorithm usage summary across 1,930 certificates in the current build.
+`GET api/algorithms.json` — Algorithm usage summary across 1,932 certificates in the current build.
 
 `algorithm_extraction` records the configured source, actual source, cache/fallback status, source URL, and extracted row counts for each evaluated certificate.
 
@@ -111,16 +110,16 @@ Example response (truncated):
 ```json
 {
   "total_unique_algorithms": 19,
-  "total_certificate_algorithm_pairs": 17470,
+  "total_certificate_algorithm_pairs": 17494,
   "algorithms": {
     "AES": {
-      "count": 1791,
+      "count": 1793,
       "certificates": [
-        5548,
-        5537,
-        5558,
-        5547,
-        5536
+        5549,
+        5559,
+        5538,
+        5560,
+        5548
       ]
     }
   }
@@ -135,71 +134,71 @@ Example response (truncated):
 ```json
 {
   "metadata": {
-    "generated_at": "2026-11-01T08:30:51.099459Z",
+    "generated_at": "2026-11-08T08:25:15.976897Z",
     "dataset": "active",
-    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5548"
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5549"
   },
   "certificate": {
-    "certificate_number": "5548",
+    "certificate_number": "5549",
     "dataset": "active",
-    "vendor_name": "wolfSSL Inc.",
-    "module_name": "wolfCrypt",
+    "vendor_name": "Motorola Solutions Inc.",
+    "module_name": "Motorola P25 KVL 7000 HSM",
     "standard": "FIPS 140-3",
     "status": "Active",
-    "module_type": "Software",
-    "overall_level": 1,
+    "module_type": "Hardware",
+    "overall_level": 2,
     "validation_dates": [
       "10/9/2026"
     ],
     "sunset_date": "10/8/2031",
-    "caveat": "When operated in approved mode. No assurance of the minimum strength of generated SSPs (e.g., keys). No assurance of minimum security of SSPs (e.g., keys, bi...",
+    "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strin...",
     "security_level_exceptions": [
-      "Physical security: N/A",
-      "Non-invasive security: N/A",
-      "Mitigation of other attacks: N/A"
+      "Roles, services, and authentication: Level 3",
+      "Software/Firmware security: Level 3",
+      "Operational environment: N/A"
     ],
     "vendor": {
-      "name": "wolfSSL Inc.",
-      "website_url": "http://www.wolfssl.com",
-      "contact_email": "todd@wolfssl.com"
+      "name": "Motorola Solutions Inc.",
+      "website_url": "http://www.motorolasolutions.com",
+      "contact_email": "aroy@motorolasolutions.com"
     },
     "related_files": [
       {
         "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5548.pdf"
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5549.pdf"
       }
     ],
     "validation_history": [
       {
         "date": "10/9/2026",
         "type": "Initial",
-        "lab": "AEGISOLVE, Inc."
+        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
       }
     ],
     "algorithms": [
       "AES",
-      "CVL",
       "DRBG",
-      "DSA",
-      "ECDH"
+      "ECDSA",
+      "RSA",
+      "SHA"
     ],
     "algorithm_extraction": {
       "schema_version": "1.0",
       "status": "cached",
       "configured_source": "crawl4ai",
       "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5548.pdf",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5549.pdf",
       "cached": true,
       "fallback_used": false,
       "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 13,
-      "detailed_algorithm_count": 63
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 17
     }
   }
 }
 ```
 
-Current build contains 5,548 certificate detail records across active and historical datasets.
+Current build contains 5,550 certificate detail records across active and historical datasets.
 
 ## Workflows
 
@@ -215,12 +214,12 @@ GET api/changes.json → recent added, removed, and summary-changed certificate 
 ```
 GET api/certificates/index.json → discover every certificate detail path and summary row
 GET api/modules.json → locate the certificate number or vendor/module pair
-GET api/certificates/5548.json → full detail record for that certificate
+GET api/certificates/5549.json → full detail record for that certificate
 ```
 
 ### Check validation status and history for a certificate
 ```
-GET api/certificates/5548.json → status, sunset_date, validation_history, related_files
+GET api/certificates/5549.json → status, sunset_date, validation_history, related_files
 ```
 
 ### Explore algorithm coverage
@@ -236,4 +235,4 @@ GET api/modules.json → filter module rows by algorithms[] entries and inspect 
 - **Static JSON:** There is no server-side filtering. Use the split search indexes or download the relevant JSON file and filter client-side.
 - **CORS:** GitHub Pages does not send permissive CORS headers. Browser JavaScript on another origin will usually need a proxy.
 - **404s:** Invalid certificate numbers or file paths return GitHub Pages' default 404 page at `https://kfcain.github.io/nist-cmvp-api`.
-- **Algorithms coverage:** `api/algorithms.json` summarizes 1,930 certificates that had algorithm data in this build. `api/metadata.json` reports extraction cache hits, refreshes, failures, misses, and fallback counts.
+- **Algorithms coverage:** `api/algorithms.json` summarizes 1,932 certificates that had algorithm data in this build. `api/metadata.json` reports extraction cache hits, refreshes, failures, misses, and fallback counts.

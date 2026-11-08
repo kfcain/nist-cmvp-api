@@ -187,7 +187,7 @@
         "operationId": "getModules",
         "responses": {
           "200": {
-            "description": "Currently 737 active validated modules with enriched details",
+            "description": "Currently 739 active validated modules with enriched details",
             "content": {
               "application/json": {
                 "schema": {
@@ -223,7 +223,7 @@
         "operationId": "getModulesInProcess",
         "responses": {
           "200": {
-            "description": "Currently 187 modules in process",
+            "description": "Currently 189 modules in process",
             "content": {
               "application/json": {
                 "schema": {
@@ -312,11 +312,11 @@
           "generated_at": {
             "type": "string",
             "format": "date-time",
-            "example": "2026-11-01T08:30:51.099459Z"
+            "example": "2026-11-08T08:25:15.976897Z"
           },
           "total_modules": {
             "type": "integer",
-            "example": 737
+            "example": 739
           },
           "total_historical_modules": {
             "type": "integer",
@@ -324,15 +324,15 @@
           },
           "total_modules_in_process": {
             "type": "integer",
-            "example": 187
+            "example": 189
           },
           "total_certificates_with_algorithms": {
             "type": "integer",
-            "example": 1930
+            "example": 1932
           },
           "total_certificate_details": {
             "type": "integer",
-            "example": 5548
+            "example": 5550
           },
           "source": {
             "type": "string",
@@ -370,19 +370,19 @@
         "properties": {
           "Certificate Number_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5566"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568"
           },
           "Certificate Number": {
             "type": "string",
-            "example": "5566"
+            "example": "5568"
           },
           "Vendor Name": {
             "type": "string",
-            "example": "ECI Telecom Ltd / Ribbon communications Operating company, Inc."
+            "example": "IDEMIA"
           },
           "Module Name": {
             "type": "string",
-            "example": "TM400ENB"
+            "example": "FIPS Applet on RookySE"
           },
           "Module Type": {
             "type": "string",
@@ -390,19 +390,19 @@
           },
           "Validation Date": {
             "type": "string",
-            "example": "10/30/2026"
+            "example": "11/05/2026"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5566.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5566"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568"
           },
           "module_name": {
             "type": "string",
-            "example": "TM400ENB"
+            "example": "FIPS Applet on RookySE"
           },
           "standard": {
             "type": "string",
@@ -414,7 +414,7 @@
           },
           "sunset_date": {
             "type": "string",
-            "example": "10/29/2031"
+            "example": "11/4/2031"
           },
           "overall_level": {
             "type": "integer",
@@ -422,7 +422,7 @@
           },
           "caveat": {
             "type": "string",
-            "example": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
+            "example": "When installed, initialized and configured as specified in Section 11 of the Security Policy; No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
           },
           "module_type": {
             "type": "string",
@@ -430,11 +430,11 @@
           },
           "embodiment": {
             "type": "string",
-            "example": "MultiChipEmbed"
+            "example": "SingleChip"
           },
           "description": {
             "type": "string",
-            "example": "Ribbon Communications Encryption Module TM400ENB is a hardware cryptographic module implemented as a multiple chip embedded module that operates as a line card in Ribbon Communications 's Apollo product line. In the networking parlance it's a transponder with multiplexing and encryption capabilities."
+            "example": "A Cryptographic module that provide cryptographic methods which includes: Key Generation / Verification & Signature Generation / Verification"
           },
           "algorithms": {
             "type": "array",
@@ -443,8 +443,8 @@
             },
             "example": [
               "AES",
-              "CVL",
-              "DRBG"
+              "DRBG",
+              "ECDSA"
             ]
           },
           "algorithms_detailed": {
@@ -453,9 +453,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CBC A7386 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
-              "AES-CTR A7386 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
-              "AES-CTR C1410 Direction - Encrypt | Key Length - 256 | SP 800-38A"
+              "AES- | CBC | A80 | 99 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+              "AES- | CMAC | A80 | 99 | Direction - Generation, Verification | Key Length - 128, 192, 256 | MAC Length - MAC Length: 128 | Message Length - Message Length: 0-14400 Increment 8 | SP 800- | 38B",
+              "AES- | CTR | A80 | 99 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 1-128 | Supports Counter larger than maximum value - Yes | Incremental Counter - Yes | Conformances - RFC3686 | SP 800- | 38A | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 10/98 | Algorit | hm | CAV | P | nce | Counter Tests Performed - Yes | IV Generation Mode - External"
             ]
           },
           "algorithm_extraction": {
@@ -880,7 +880,7 @@
         "properties": {
           "certificate_number": {
             "type": "string",
-            "example": "5548"
+            "example": "5549"
           },
           "dataset": {
             "type": "string",
@@ -888,27 +888,27 @@
           },
           "generated_at": {
             "type": "string",
-            "example": "2026-11-01T08:30:51.099459Z"
+            "example": "2026-11-08T08:25:15.976897Z"
           },
           "nist_page_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5548"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5549"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5548"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5549"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5548.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5549.pdf"
           },
           "vendor_name": {
             "type": "string",
-            "example": "wolfSSL Inc."
+            "example": "Motorola Solutions Inc."
           },
           "module_name": {
             "type": "string",
-            "example": "wolfCrypt"
+            "example": "Motorola P25 KVL 7000 HSM"
           },
           "standard": {
             "type": "string",
@@ -920,15 +920,15 @@
           },
           "module_type": {
             "type": "string",
-            "example": "Software"
+            "example": "Hardware"
           },
           "embodiment": {
             "type": "string",
-            "example": "MultiChipStand"
+            "example": "SingleChip"
           },
           "overall_level": {
             "type": "integer",
-            "example": 1
+            "example": 2
           },
           "validation_date": {
             "type": "string",
@@ -949,11 +949,11 @@
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode. No assurance of the minimum strength of generated SSPs (e.g., keys). No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
+            "example": "When installed, initialized and configured as specified in Section 11 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
           },
           "description": {
             "type": "string",
-            "example": "wolfCrypt module is a comprehensive suite of FIPS Approved algorithms. All key sizes and modes have been implemented to allow flexibility and efficiency."
+            "example": "The Module generates, loads and manages encryption and authentication keys securely into communication products directly from the palm of your hand. The KVL 7000 integrates with the Key Management Facility (KMF) by provisioning radios and consoles for centralized key management."
           },
           "software_versions": {
             "type": "string",
@@ -976,9 +976,9 @@
               "type": "string"
             },
             "example": [
-              "Physical security: N/A",
-              "Non-invasive security: N/A",
-              "Mitigation of other attacks: N/A"
+              "Roles, services, and authentication: Level 3",
+              "Software/Firmware security: Level 3",
+              "Operational environment: N/A"
             ]
           },
           "related_files": {
@@ -1010,8 +1010,8 @@
             },
             "example": [
               "AES",
-              "CVL",
-              "DRBG"
+              "DRBG",
+              "ECDSA"
             ]
           },
           "algorithms_detailed": {
@@ -1020,9 +1020,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CBC, AES-ECB",
-              "AES-OFB | A7470 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
-              "AES-CCM A7470 Key Length - 128, 192, 256 | Tag Length - 112, 128, 32, 48, 64, 80, 96 | SP 800-38C | wolfSSL Inc. Public Material – May be reproduced only in its original entirety (without revision). | IV Length - IV Length: 56, 64, 72, 80, 88 | 96 | Payload Length - Payload Length: 0-256 | Increment 8 | AAD Length - AAD Length: 0-8192 | Increment 8"
+              "AES-CBC, AES-CFB128",
+              "AES-CFB8, AES-CTR, AES-",
+              "ECB, AES-OFB | A7818 | A7819 | Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A"
             ]
           }
         }
