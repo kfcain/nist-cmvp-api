@@ -1,35 +1,40 @@
 {
   "metadata": {
-    "generated_at": "2026-11-08T08:25:15.976897Z",
-    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4739"
   },
   "certificate": {
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "cached",
-      "configured_source": "crawl4ai",
-      "source": "firecrawl",
-      "source_url": null,
-      "cached": true,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 0,
-      "detailed_algorithm_count": 0
-    },
-    "caveat": "Interim validation. When operated in Approved mode. When installed, initialized and configured as specified in section 11 of the Security Policy.",
-    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4739",
     "certificate_number": "4739",
-    "dataset": "active",
-    "description": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) API provides a C language API for use by other (kernel space and user space) processes that require cryptographic functionality",
-    "embodiment": "Multi-Chip Stand Alone",
-    "firmware_versions": null,
-    "generated_at": "2026-11-08T08:25:15.976897Z",
-    "hardware_versions": null,
-    "module_name": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module",
-    "module_type": "Software",
+    "dataset": "historical",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4739",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4739",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4739.pdf",
+    "vendor_name": "Oracle Corporation",
+    "module_name": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module",
+    "standard": "FIPS 140-3",
+    "status": "Historical",
+    "module_type": "Software",
+    "embodiment": "Multi-Chip Stand Alone",
     "overall_level": 1,
+    "validation_date": "7/25/2024, 8/22/2025, 4/1/2026",
+    "validation_dates": [
+      "7/25/2024",
+      "8/22/2025",
+      "4/1/2026"
+    ],
+    "sunset_date": null,
+    "caveat": "Interim validation. When operated in Approved mode. When installed, initialized and configured as specified in section 11 of the Security Policy.",
+    "description": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) API provides a C language API for use by other (kernel space and user space) processes that require cryptographic functionality",
+    "software_versions": "kernel 5.15.0-303.171.5.2.2.el8uek and 5.15.0-303.171.5.2.2.el9uek; libkcapi 1.2.0-2.0.1.el8 and 1.3.1-3.0.1.el9",
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
     "related_files": [
       {
         "label": "Security Policy",
@@ -40,52 +45,59 @@
         "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/certificates/July 2024_010824_1146.pdf"
       }
     ],
-    "security_level_exceptions": [
-      "Physical security: N/A",
-      "Non-invasive security: N/A",
-      "Mitigation of other attacks: N/A"
-    ],
-    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4739.pdf",
-    "software_versions": null,
-    "standard": "FIPS 140-3",
-    "status": "Active",
-    "sunset_date": "7/24/2026",
-    "validation_date": "7/25/2024, 8/22/2025, 4/1/2026",
-    "validation_dates": [
-      "7/25/2024",
-      "8/22/2025",
-      "4/1/2026"
-    ],
     "validation_history": [
       {
         "date": "7/25/2024",
-        "lab": "atsec information security corporation",
-        "type": "Initial"
+        "type": "Initial",
+        "lab": "atsec information security corporation"
       },
       {
         "date": "8/22/2025",
-        "lab": "atsec information security corporation",
-        "type": "Update"
+        "type": "Update",
+        "lab": "atsec information security corporation"
       },
       {
         "date": "4/1/2026",
-        "lab": "atsec information security corporation",
-        "type": "Update"
+        "type": "Update",
+        "lab": "atsec information security corporation"
       }
     ],
     "vendor": {
+      "name": "Oracle Corporation",
+      "website_url": "http://www.oracle.com",
       "address_lines": [
         "2300 Oracle Way",
         "Austin, TX 78741",
         "USA"
       ],
-      "contact_email": "seceval_us@oracle.com",
-      "contact_name": "Security Evaluation team",
-      "contact_phone": "000-000-0000",
       "country": "USA",
-      "name": "Oracle Corporation",
-      "website_url": "http://www.oracle.com"
+      "contact_name": "Security Evaluation team",
+      "contact_email": "seceval_us@oracle.com",
+      "contact_phone": "000-000-0000"
     },
-    "vendor_name": "Oracle Corporation"
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "firecrawl",
+      "source_url": null,
+      "cached": true,
+      "fallback_used": true,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 0,
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4739.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4739.pdf",
+          "status": "no_algorithms"
+        }
+      ]
+    }
   }
 }

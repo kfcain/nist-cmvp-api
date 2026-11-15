@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5567"
   },
   "certificate": {
     "certificate_number": "5567",
     "dataset": "active",
-    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5567",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5567",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5567.pdf",
@@ -60,6 +60,18 @@
       "contact_name": "Xiaoyan Ma",
       "contact_email": "maxiaoyan@tass.com.cn",
       "contact_phone": "861082326383"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5567.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 15,
+      "detailed_algorithm_count": 92
     },
     "algorithms": [
       "AES",
@@ -171,25 +183,6 @@
       "SHA-1, SHA-224, SHA3-224, MD5 Message digest",
       "HMAC (SHA-1, SHA-224, SHA3-224, MD5, SM3) Message Authentication Code | GMAC Message Authentication Code",
       "HKDF (SHA-1, SHA-224, SHA3-224, MD5, SM3) Key Derivation | XMSS Key generation; Digital signature | generation and verification"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5567.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 15,
-      "detailed_algorithm_count": 92,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5567.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

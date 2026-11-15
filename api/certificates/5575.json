@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5575"
+  },
+  "certificate": {
+    "certificate_number": "5575",
+    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5575",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5575",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5575.pdf",
+    "vendor_name": "SUSE, LLC",
+    "module_name": "SUSE Linux Enterprise Libica Cryptographic Module",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Software-hybrid",
+    "embodiment": "MultiChipStand",
+    "overall_level": 1,
+    "validation_date": "11/9/2026",
+    "validation_dates": [
+      "11/9/2026"
+    ],
+    "sunset_date": "8/1/2029",
+    "caveat": "When operated in approved mode with module SUSE Linux Enterprise OpenSSL Cryptographic Module validated to FIPS 140-3 under Cert #TBD operating in approved mode. No assurance of minimum security of SSPs (e.g. keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "The SUSE Linux Enterprise Server Libica Cryptographic Module is a software-hybrid module that provides general purpose cryptographic algorithms to applications running in the user space of the underlying operating system through a C language application program interface (API). The module is composed by a software library, which provides the API and a subset of the cryptographic algorithms, and the Central Processor Assist for Cryptographic Functions (CPACF), which is part of the z15 processor and provides cryptographic algorithms implemented in firmware and hardware.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5575.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/9/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "SUSE, LLC",
+      "website_url": "http://www.suse.com",
+      "address_lines": [
+        "10 Canal Park, Suite 200",
+        "Cambridge, MA 02141",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Ivan Teblin",
+      "contact_email": "sec-cert@suse.com",
+      "contact_phone": "0-000-000-0000"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A3378 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CBC-CS1 A3378 Direction - decrypt, encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 256-65536 Increment 8 | SP 800-38A",
+      "AES-CBC-CS2 A3378 Direction - decrypt, encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 256-65536 Increment 8 | SP 800-38A",
+      "AES-CBC-CS3 A3378 Direction - decrypt, encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 256-65536 Increment 8 | SP 800-38A",
+      "AES-CCM A3378 Key Length - 128, 192, 256 | Tag Length - 112, 128, 32, 48, 64, 80, 96 | IV Length - IV Length: 56, 64, 72, 80, 88, 96, 104 | SP 800-38C | SUSE Linux Enterprise Libica Cryptographic Module | 11 of 55 | Payload Length - Payload Length: 8-256 Increment 8 | AAD Length - AAD Length: 8, 256, 65536",
+      "AES-CFB128 A3378 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CFB8 A3378 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CMAC A3378 Direction - Generation, Verification | Key Length - 128, 192, 256 | MAC Length - MAC Length: 128 | Message Length - Message Length: 8-524288 Increment 8 | SP 800-38B",
+      "AES-CTR A3378 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 8-128 Increment 8 | Supports Counter larger than maximum value - No | Incremental Counter - Yes | Counter Tests Performed - Yes | SP 800-38A",
+      "AES-ECB A3378 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-GCM A3377 | A3378 | Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.2 | Key Length - 128, 192, 256 | Tag Length - 104, 112, 120, 128, 32, 64, 96 | IV Length - IV Length: 96 | Payload Length - Payload Length: 128-65536 Increment | 128 | AAD Length - AAD Length: 128, 256, 120, 0 | SP 800-38D",
+      "AES-GMAC A3377 | A3378 | Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.2 | Key Length - 128, 192, 256 | Tag Length - 104, 112, 120, 128, 32, 64, 96 | IV Length - IV Length: 96 | AAD Length - AAD Length: 128, 256, 120, 0 | SP 800-38D",
+      "AES-OFB A3378 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A | SUSE Linux Enterprise Libica Cryptographic Module | 12 of 55",
+      "AES-XTS Testing | Revision 2.0 | A3378 Direction - Decrypt, Encrypt | Key Length - 128, 256 | Payload Length - Payload Length: 128-65536 Increment | 128 | Tweak Mode - Hex | Data Unit Length Matches Payload Length - Yes | SP 800-38E",
+      "Counter DRBG A3150 Prediction Resistance - No, Yes | Supports Reseed - No",
+      "Mode - AES-128, AES-192, AES-256 | Derivation Function Enabled - No, Yes | Additional Input - Additional Input: 0 | Entropy Input - Entropy Input: 128, Entropy Input: 192 | Entropy Input: 256, Entropy Input: 320, Entropy Input | 384 | Nonce - Nonce: 128, Nonce: 64, Nonce: 96 | Personalization String Length - Personalization String | Length: 0 | Returned Bits - 1024, 512 | SP 800-90A | Rev. 1",
+      "ECDSA KeyGen | (FIPS186-4) | A3147 Curve - P-224, P-256, P-384, P-521 | Secret Generation Mode - Testing Candidates | FIPS 186-4",
+      "ECDSA SigGen | (FIPS186-4) | A3378 Component - Yes | Curve - P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-256, SHA2-384",
+      "SHA2-512 | FIPS 186-4",
+      "ECDSA SigVer | (FIPS186-4) | A3378 Component - Yes | Curve - P-256, P-384, P-521",
+      "Hash Algorithm - SHA-1, SHA2-224, SHA2-256, SHA2-",
+      "384, SHA2-512 | FIPS 186-4",
+      "HMAC-SHA2-256 A3147 MAC - MAC: 256 | Key Length - Key Length: 112-524288 Increment 8 | FIPS 198-1",
+      "KAS-ECC-SSC | Sp800-56Ar3 | A3378 Domain Parameter Generation Methods - P-256, P-384 | P-521 | Scheme - | ephemeralUnified - | KAS Role - initiator, responder | SP 800-56A | Rev. 3",
+      "RSA KeyGen | (FIPS186-4) | A3147 Key Generation Mode - B.3.3 | Modulo - 2048, 3072, 4096 | Primality Tests - Table C.2 | FIPS 186-4 | SUSE Linux Enterprise Libica Cryptographic Module | 13 of 55 | Info Generated By Server - No | Public Exponent Mode - Random | Private Key Format - Standard",
+      "SHA-1 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA2-224 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA2-256 A3147 Message Length - Message Length: 0-65536 Increment 8 FIPS 180-4",
+      "SHA2-256 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA2-384 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA2-512 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA2-512/224 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA2-512/256 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
+      "SHA3-224 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 202",
+      "SHA3-256 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 202",
+      "SHA3-384 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 202",
+      "SHA3-512 A3378 Message Length - Message Length: 8-65536 Increment 8 FIPS 202",
+      "SHAKE-128 A3378 Supports Bit-Oriented Messages - No | Supports Empty Message - Yes | Supports Bit-Oriented Output - No | Output Length - Output Length: 16-65536 Increment 8 | FIPS 202",
+      "SHAKE-256 A3378 Supports Bit-Oriented Messages - No | Supports Empty Message - Yes | Supports Bit-Oriented Output - No | Output Length - Output Length: 16-65536 Increment 8 | FIPS 202 | The following table lists the vendor-affirmed algorithms provided by the bound OpenSSL module. | SUSE Linux Enterprise Libica Cryptographic Module | 14 of 55 | Name Properties Implementation Reference | CKG N/A SP 800-133 Rev. 2 Section 4 Example 1 with V=0 | The module does not implement non-approved algorithms that are allowed in the approved mode of operation. | The module does not implement non-approved algorithms that are allowed in the approved mode of operation | with no security claimed. | The table below lists non-approved algorithms implemented in the Libica module that are not allowed in the | approved mode of operation. These algorithms are used by the non-approved services listed in Section 4.4. The | Libica module does not use any non-approved algorithm implemented in the bound OpenSSL module.",
+      "RSA modulus exponentiation primitive. Sign, verify, encrypt, and decrypt primitives.",
+      "DRBG Random Number Generation service"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5575.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 7,
+      "detailed_algorithm_count": 42,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5575.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

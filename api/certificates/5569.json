@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5569"
+  },
+  "certificate": {
+    "certificate_number": "5569",
+    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5569",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5569",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5569.pdf",
+    "vendor_name": "Private Machines Inc.",
+    "module_name": "ENFORCER R2",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipStand",
+    "overall_level": 4,
+    "validation_date": "11/9/2026",
+    "validation_dates": [
+      "11/9/2026"
+    ],
+    "sunset_date": "11/8/2031",
+    "caveat": "None",
+    "description": "The ENFORCER R2 provides a physically secure, Level 4 enclosure protecting CSPs and cryptographic data, a Key Management Interoperability Protocol service for key management to external users, and additional services for module management, module configuration, and for building higher-level application scenarios such as integration into cloud and data center environments.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5569.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/9/2026",
+        "type": "Initial",
+        "lab": "Penumbra Security, Inc."
+      }
+    ],
+    "vendor": {
+      "name": "Private Machines Inc.",
+      "website_url": "https://privatemachines.com/",
+      "address_lines": [
+        "164 20th Street",
+        "4th floor",
+        "Brooklyn, NY 11232",
+        "United States"
+      ],
+      "country": "United States",
+      "contact_name": "Sumeet Bajaj",
+      "contact_email": "sumeet@privatemachines.com",
+      "contact_phone": "631-731-1695"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "DRBG",
+      "DSA",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "KTS",
+      "RSA",
+      "SHA",
+      "TLS"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC, AES-CTR, AES-ECB A6061 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-ECB C1028 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A",
+      "AES-GCM A6061 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.2 | Key Length - 128, 192, 256 | SP 800-38D",
+      "DSA KeyGen (FIPS186-4) A6061 L - 2048, 3072 | N - 224, 256 | FIPS 186-4",
+      "ECDSA KeyGen (FIPS186-5) A6061 Curve - P-224, P-256, P-384, P-521 | Secret Generation Mode - extra bits | FIPS 186-5",
+      "ECDSA SigGen (FIPS186-5) A6061 Curve - P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-256",
+      "SHA2-384, SHA2-512 | Component - No | FIPS 186-5",
+      "ECDSA SigVer (FIPS186-5) A6061 Curve - P-224, P-256, P-384, P-521",
+      "SHA2-384, SHA2-512 | FIPS 186-5",
+      "ECDSA SigVer (FIPS186-5) A6063 Curve - P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-256, SHA2-384",
+      "SHA2-512 | FIPS 186-5",
+      "HMAC DRBG A6062 Prediction Resistance - No, Yes",
+      "Mode - SHA2-256 | SP 800-90A | Rev. 1",
+      "HMAC-SHA-1, HMAC-SHA2-224, HMAC-",
+      "SHA2-256, HMAC-SHA2-384, HMAC-",
+      "SHA2-512 | A6061 Key Length - Key Length: 8-2048 | Increment 8 | FIPS 198-1 | This document may be freely reproduced and distributed, but only in its entirety and without modification.",
+      "KAS-ECC-SSC Sp800-56Ar3 A6061 Domain Parameter Generation | Methods - P-224, P-256, P-384, P-521 | Scheme - | ephemeralUnified - | KAS Role - responder | SP 800-56A | Rev. 3",
+      "KAS-FFC-SSC Sp800-56Ar3 A6061 Domain Parameter Generation | Methods - ffdhe2048 | Scheme - | dhEphem - | KAS Role - responder | SP 800-56A | Rev. 3",
+      "KDF TLS (CVL) A6061 TLS Version - v1.2",
+      "Hash Algorithm - SHA2-384 | SP 800-135 | Rev. 1",
+      "KTS-IFC A6061 Modulo - 2048, 3072, 4096 | Key Generation Methods - rsakpg1- | prime-factor | Scheme -",
+      "KTS-OAEP-basic - | KAS Role - initiator, responder | Key Transport Method - | Key Length - 256 | SP 800-56B | Rev. 2",
+      "RSA KeyGen (FIPS186-5) A6061 Key Generation Mode - probable | Modulo - 2048, 3072, 4096 | Primality Tests - 2pow100 | Private Key Format - standard | FIPS 186-5",
+      "RSA SigGen (FIPS186-5), RSA SigVer | (FIPS186-5) | A6061 | A6063 | Modulo - 2048, 3072, 4096 | Signature Type - pkcs1v1.5, pss | FIPS 186-5",
+      "SHA-1, SHA2-224, SHA2-256, SHA2-384",
+      "SHA2-512 | A6061 Message Length - Message Length: 8- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-256, SHA2-384, SHA2-512 A6063 Message Length - Message Length: 0- | 65536 Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 180-4 | This document may be freely reproduced and distributed, but only in its entirety and without modification.",
+      "TLS v1.3 KDF (CVL) A6061 HMAC Algorithm - SHA2-384",
+      "KDF Running Modes - PSK | SP 800-135 | Rev. 1 | The module supports the following vendor affirmed algorithms. | Name Properties Implementation Reference | CKG Key Type:Symmetric and | Asymmetric | N/A NIST SP 800-133r2 Sections 4 example 1, 5.1 | 5.2, and 6.1. | N/A for this module. | N/A for this module. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5569.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 12,
+      "detailed_algorithm_count": 31,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5569.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

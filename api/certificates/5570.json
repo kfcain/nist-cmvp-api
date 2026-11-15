@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5570"
+  },
+  "certificate": {
+    "certificate_number": "5570",
+    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5570",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5570",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5570.pdf",
+    "vendor_name": "STMicroelectronics",
+    "module_name": "Trusted Platform Module ST33KTPM2XSPI / ST33KTPM2X / ST33KTPM2A / ST33KTPM2I",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/9/2026",
+    "validation_dates": [
+      "11/9/2026"
+    ],
+    "sunset_date": "7/24/2029",
+    "caveat": "When operated in approved mode; No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "description": "The ST33KTPM2X, ST33KTPM2XSPI, ST33KTPM2X, ST33KTPM2A, ST33KTPM2I Trusted Platform Module (TPM) are hardware cryptographic modules which implement the TPM2.0 standard as defined by the Trusted Computing Group. TPMs are used primarily for the generation, storage, and management of cryptographic keys, as well was for secure storage of digital certificates.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: Level 3",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5570.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/9/2026",
+        "type": "Initial",
+        "lab": "Penumbra Security, Inc."
+      }
+    ],
+    "vendor": {
+      "name": "STMicroelectronics",
+      "website_url": "http://www.st.com",
+      "address_lines": [
+        "10 Rue de Jouanet",
+        "Rennes 35700",
+        "France"
+      ],
+      "country": "France",
+      "contact_name": "Olivier Collart",
+      "contact_email": "olivier.collart@st.com",
+      "contact_phone": "3227245077"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "KTS",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A2553 Direction - Decrypt, Encrypt Key Length - 128, 192, 256 SP 800-38A",
+      "AES-CFB128 A2553 Direction - Decrypt, Encrypt Key Length - 128, 192, 256 SP 800-38A",
+      "AES-CTR A2553 Direction - Decrypt, Encrypt Key Length - 128, 192, 256 SP 800-38A",
+      "AES-ECB A2553 Direction - Decrypt, Encrypt Key Length - 128, 192, 256 SP 800-38A | Public Material – May be reproduced only in its original entirety (without revision).",
+      "AES-OFB A2553 Direction - Decrypt, Encrypt Key Length - 128, 192, 256 SP 800-38A",
+      "ECDSA KeyGen | (FIPS186-4) A2555 Curve - P-256, P-384 Secret Generation Mode - Extra Bits FIPS 186-4",
+      "ECDSA KeyVer | (FIPS186-4) A2555 Curve - P-256, P-384 FIPS 186-4",
+      "ECDSA SigGen | (FIPS186-4) A2555 | Component - No | Curve - P-256, P-384",
+      "Hash Algorithm - SHA2-256, SHA2-",
+      "384, SHA3-256, SHA3-384 | FIPS 186-4",
+      "ECDSA SigVer | (FIPS186-4) A2555 | Component - No | Curve - P-256, P-384",
+      "Hash DRBG A2547 Prediction Resistance - No Mode - SHA2-256 SP 800-90A Rev. 1",
+      "HMAC-SHA-1 A2551 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA-1 A2552 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA2-256 A2551 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA2-256 A2552 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA2-384 A2551 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA2-384 A2552 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA3-256 A2551 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA3-256 A2552 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA3-384 A2551 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "HMAC-SHA3-384 A2552 Key Length - Key Length: 8-8192 Increment 8 FIPS 198-1",
+      "KAS-ECC Sp800- | 56Ar3 A2555 | Domain Parameter Generation Methods | - P-256, P-384 | Function - Full Validation, Key Pair | Generation | Scheme - | fullUnified - | KAS Role - Initiator, Responder",
+      "KDF Methods - | SP 800-56A | Rev. 3 | Public Material – May be reproduced only in its original entirety (without revision). | oneStepKdf - | Key Length - 128 | onePassDh - | KAS Role - Initiator, Responder",
+      "KDF Methods - | oneStepKdf - | Key Length - 128",
+      "KDF SP800-108 A2550",
+      "KDF Mode - Counter | Supported Lengths - Supported Lengths | 160-512 Increment 8 | SP 800-108 | Rev. 1",
+      "KTS-IFC A2554 | Modulo - 2048, 3072, 4096 | Key Generation Methods - rsakpg1-basic | Scheme -",
+      "KTS-OAEP-basic - | KAS Role - initiator, responder | Key Transport Method - | Key Length - 256 | SP 800-56B | Rev. 2",
+      "RSA KeyGen | (FIPS186-4) A2554 | Key Generation Mode - B.3.3 | Modulo - 2048, 3072, 4096 | Primality Tests - Table C.3 | Private Key Format - Standard | FIPS 186-4",
+      "RSA SigGen | (FIPS186-4) A2554 Signature Type - PKCS 1.5, PKCSPSS Modulo - 2048, 3072, 4096 FIPS 186-4",
+      "RSA SigVer | (FIPS186-4) A2554 Signature Type - PKCS 1.5, PKCSPSS Modulo - 1024, 2048, 3072, 4096 FIPS 186-4",
+      "SHA-1 A2548 Message Length - Message Length: 160, 0-65528 Increment 8 FIPS 180-4",
+      "SHA-1 A2549 Message Length - Message Length: 160, 0-65528 Increment 8 FIPS 180-4",
+      "SHA2-256 A2548 Message Length - Message Length: 256, 0-65528 Increment 8 FIPS 180-4",
+      "SHA2-256 A2549 Message Length - Message Length: 256, 0-65528 Increment 8 FIPS 180-4",
+      "SHA2-384 A2548 Message Length - Message Length: 384, 0-65528 Increment 8 FIPS 180-4",
+      "SHA2-384 A2549 Message Length - Message Length: 384, 0-65528 Increment 8 FIPS 180-4",
+      "SHA3-256 A2548 Message Length - Message Length: 0- 65528 Increment 8 FIPS 202",
+      "SHA3-384 A2548 Message Length - Message Length: 0- 65528 Increment 8 FIPS 202 | Public Material – May be reproduced only in its original entirety (without revision). | The Module implements the Vendor Affirmed cryptographic algorithms listed. | Name Properties Implementation Reference | CKG Key Type:Symmetric and Asymmetric N/A NIST SP 800-133r2, Section 4 example 1, Sections 5.1, 5.2, and 6.1 | N/A for this module. | The Module implements the Non-Approved, Allowed cryptographic Algorithms with No Security | Claimed. | Name Caveat Use and Function | XOR | No security claimed per IG 2.4.A with the example of scenario #1. | The algorithm is not used except for this purpose, does not access",
+      "or share CSPs in a way that counters the requirements of the IG | not intended to be used as a security function, and can't be | confused for a security function. | Obfuscation of | input or output | data | The Module implements the Non-Approved, Not Allowed cryptographic algorithms listed. | ECC BN P-256 | (non-compliant) Key generation, digital signature generation based on ECC BN P-256 | ECC derived keys | (non-compliant) Secret exchange or digital signature generation/verification | ECDAA (non- | compliant) Key generation, digital signature generation",
+      "ECDSA (non- | compliant) | Digital signature with an ECC signing key generated with an | undetermined scheme (field inPublic.buffer.parameters.scheme.scheme = | TPM_ALG_NULL), derived from a derivation parent key, or a key | loaded in the NULL hierarchy | Public Material – May be reproduced only in its original entirety (without revision). | ECSchnorr (non- | compliant) Key generation, digital signature generation and verification",
+      "HMAC (non- | compliant) Key length < 112 bits for message authentication",
+      "KAS (non- | compliant) | Key agreement with an ECC key that has an undetermined scheme (field | inPublic.buffer.parameters.scheme.scheme = TPM_ALG_NULL)",
+      "KBKDF (non- | compliant) Non-Approved key derivation usage",
+      "KTS-IFC (non- | compliant)",
+      "Key encapsulation with an RSA decryption key that has an undetermined | scheme (field inPublic.buffer.parameters.scheme.scheme = | TPM_ALG_NULL)",
+      "RSA (non- | compliant)",
+      "1024-bit RSA digital signature generation or with a key loaded in the | Null hierarchy",
+      "RSA with no | padding mode | (null scheme) | (non-compliant) | RSAES-PKCS1- | v1_5 (non- | compliant)",
+      "SHA-1 (non- | compliant) Digital signature generation"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5570.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 9,
+      "detailed_algorithm_count": 51,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5570.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

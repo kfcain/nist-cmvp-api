@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5577"
+  },
+  "certificate": {
+    "certificate_number": "5577",
+    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5577",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5577",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
+    "vendor_name": "RigSec Technology Limited",
+    "module_name": "RIGFORT Pro Blockchain HSM",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipStand",
+    "overall_level": 3,
+    "validation_date": "11/10/2026",
+    "validation_dates": [
+      "11/10/2026"
+    ],
+    "sunset_date": "10/27/2029",
+    "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "The RIGFORT Pro Blockchain HSM is a Multiple-chip standalone cryptographic module. It is a security module that supports the encryption algorithm approved by FIPS 140-3 and with physical security protection measures, key management mechanisms, and security features to provide secured and applicable cryptographic services for customer systems. Specifically, the security features include key wrapping, message authentication code (MAC), message digest, data encryption and decryption, digital signature generation and verification, etc.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/10/2026",
+        "type": "Initial",
+        "lab": "Lightship Security, Inc."
+      }
+    ],
+    "vendor": {
+      "name": "RigSec Technology Limited",
+      "website_url": "https://rigsec.com",
+      "address_lines": [
+        "Room 8616, 86/F,",
+        "International Commerce Centre (ICC),",
+        "1 Austin Rd West,",
+        "Kowloon 105000",
+        "Hong Kong"
+      ],
+      "country": "Hong Kong",
+      "contact_name": "Infra Team",
+      "contact_email": "contact@rigsec.com",
+      "contact_phone": null
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KDF",
+      "KTS",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A2750 - SP 800-38A",
+      "AES-ECB A2750 - SP 800-38A",
+      "ECDSA KeyGen (FIPS186-4) A2750 - FIPS 186-4",
+      "ECDSA SigGen (FIPS186-4) A2750 - FIPS 186-4",
+      "ECDSA SigVer (FIPS186-4) A2750 - FIPS 186-4",
+      "Hash DRBG A2750 - SP 800-90A Rev. 1",
+      "HMAC-SHA2-256 A2750 - FIPS 198-1 | Amber Group Public Material – May be reproduced only in its original entirety (without revision). | RIGFORT Pro Blockchain HSM FIPS 140-3 | Security Policy",
+      "KDF SP800-108 A2750 - SP 800-108 Rev. 1",
+      "KTS-IFC A2750 - SP 800-56B Rev. 2",
+      "RSA KeyGen (FIPS186-4) A2750 - FIPS 186-4",
+      "RSA SigGen (FIPS186-4) A2750 - FIPS 186-4",
+      "RSA SigVer (FIPS186-4) A2750 - FIPS 186-4",
+      "SHA2-256 A2749 - FIPS 180-4",
+      "SHA2-256 A2750 - FIPS 180-4 | Name Properties Implementation Reference | CKG1 Key Type:Asymmetric and | Symmetric | N/A SP800-133rev2 Section 4 | Example 1 and IG D.H | N/A for this module. | ECDSA_secp256k1 Signature Algorithms of Blockchain | ed25519 Signature Algorithms of Blockchain | ripmd160 Message Digest algorithm of Blockchain",
+      "sha3-256 (FIPS | 202) | Message Digest algorithm of Blockchain | SM2 Chinese Elliptic Curve Digital Signature Algorithm (asymmetric | encryption/decryption, key agreement, signature | generation/verification) | SM3 Chinese Message Digest Algorithm (message digest) | SM4 Chinese Block Cipher Symmetric Algorithm (symmetric | encryption/decryption) | sr25519 Signature Algorithms of Blockchain"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 8,
+      "detailed_algorithm_count": 15,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

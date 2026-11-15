@@ -1,0 +1,144 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5576"
+  },
+  "certificate": {
+    "certificate_number": "5576",
+    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5576",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5576",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
+    "vendor_name": "Qualcomm Technologies, Inc.",
+    "module_name": "Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Software-hybrid",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/10/2026",
+    "validation_dates": [
+      "11/10/2026"
+    ],
+    "sunset_date": "9/22/2029",
+    "caveat": "When operated in approved mode and installed, initialized and configured as specified in Section 11.2 of the Security Policy with module Qualcomm® Pseudo Random Number Generator validated to FIPS 140-3 under Cert. #4778. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library provides various software cryptographic functionalities to the 64bit Qualcomm Trusted Execution Environment Trusted Applications.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Physical security: Level 2",
+      "Non-invasive security: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/10/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "Qualcomm Technologies, Inc.",
+      "website_url": "http://www.qualcomm.com",
+      "address_lines": [
+        "5775 Morehouse Dr",
+        "San Diego, CA 92121",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Qualcomm FIPS 140 officers",
+      "contact_email": "fips140officers@qti.qualcomm.com",
+      "contact_phone": "000-000-0000"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "DES",
+      "DRBG",
+      "ECDH",
+      "ECDSA",
+      "HMAC",
+      "KDF",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A2940 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CBC-CS2 A2940 Direction - decrypt, encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 256-65536 | Increment 8 | SP 800-38A",
+      "AES-CCM A2940 Key Length - 128, 192, 256 | Tag Length - 112, 128, 32, 48, 64, 80, 96 | IV Length - IV Length: 56, 64, 72, 80, 88, 96, 104 | Payload Length - Payload Length: 0-256 Increment | 8 | AAD Length - AAD Length: 0, 256, 65536 | SP 800-38C",
+      "AES-CFB128 A2940 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CTR A2940 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 8-128 Increment | SP 800-38A | Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library | 8 | Supports Counter larger than maximum value - No | Incremental Counter - Yes | Counter Tests Performed - Yes",
+      "AES-ECB A2940 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-OFB A2940 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-XTS Testing | Revision 2.0 | A2940 Direction - Decrypt, Encrypt | Key Length - 128, 256 | Payload Length - Payload Length: 128-65536 | Increment 128 | Tweak Mode - Hex | Data Unit Length Matches Payload Length - Yes | SP 800-38E",
+      "ECDSA KeyGen | (FIPS186-4) | A2940 Curve - P-224, P-256, P-384, P-521 | Secret Generation Mode - Testing Candidates | FIPS 186-4",
+      "ECDSA SigGen | (FIPS186-4) | A2940 Component - No, Yes | Curve - P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-256, SHA2-",
+      "384, SHA2-512 | FIPS 186-4",
+      "ECDSA SigVer | (FIPS186-4) | A2940 Component - No | Curve - P-192, P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA-1, SHA2-224, SHA2-256",
+      "SHA2-384, SHA2-512 | FIPS 186-4",
+      "Hash DRBG A2945 Prediction Resistance - No | Supports Reseed - No",
+      "Mode - SHA2-256 | Entropy Input - Entropy Input: 256 | Nonce - Nonce: 128 | Personalization String Length - Personalization | String Length: 0, 32 | Additional Input - Additional Input: 0, 0 | Returned Bits - 1024 | SP 800-90A | Rev. 1",
+      "HMAC-SHA-1 A2940 MAC - MAC: 160 | Key Length - Key Length: 8-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-224 A2940 MAC - MAC: 224 | Key Length - Key Length: 8-4096 Increment 8 | FIPS 198-1 | Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
+      "HMAC-SHA2-256 A2940 MAC - MAC: 256 | Key Length - Key Length: 8-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-384 A2940 MAC - MAC: 384 | Key Length - Key Length: 8-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-512 A2940 MAC - MAC: 512 | Key Length - Key Length: 8-4096 Increment 8 | FIPS 198-1",
+      "PBKDF A2940 Iteration Count - Iteration Count: 10-1000 | Increment 1 | HMAC Algorithm - SHA-1, SHA2-256, SHA2-512 | Password Length - Password Length: 8-128 | Increment 1 | Salt Length - Salt Length: 128-4096 Increment 8 | Key Data Length - Key Data Length: 128-4096 | Increment 8 | SP 800-132",
+      "RSA KeyGen (FIPS186- | 4) | A2940 Key Generation Mode - B.3.3 | Modulo - 2048, 3072, 4096 | Primality Tests - Table C.2 | Info Generated By Server - No | Public Exponent Mode - Random | Private Key Format - Standard | FIPS 186-4",
+      "RSA SigGen (FIPS186- | 4) | A2940 Signature Type - PKCS 1.5, PKCSPSS | Modulo - 2048, 3072, 4096 | Hash Pair -",
+      "Hash Algorithm - SHA2-224 | FIPS 186-4",
+      "RSA Signature",
+      "Primitive (CVL) | A2940 Private Key Format - standard | Public Exponent Mode - fixed | Fixed Public Exponent - 010001 | FIPS 186-5",
+      "RSA SigVer (FIPS186- | 4) | A2940 Signature Type - PKCS 1.5, PKCSPSS | Modulo - 1024, 2048, 3072, 4096 | Hash Pair -",
+      "Hash Algorithm - SHA-1 | Public Exponent Mode - Random | FIPS 186-4",
+      "SHA-1 A2940 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-224 A2940 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-256 A2940 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4 | Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
+      "SHA2-384 A2940 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-512 A2940 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4 | Name Properties Implementation Reference | CKG Key Type:Asymmetric",
+      "RSA modulus sizes:2048, 3072, 4096 | bits",
+      "ECDSA curves:P-224, P-256, P-384 | P-521 | N/A SP 800-133 Rev. 2 Section 4 Example 1 | with V=0 | N/A for this module. | N/A for this module.",
+      "DES Encryption, Decryption",
+      "Triple DES Encryption, Decryption | GCM/GMAC (external IV) Encryption, Decryption, Message Authentication",
+      "HMAC (key sizes below 112 bits) Message Authentication | RIPEMD-160 Hash | MD5 MD5 | SM2 Signature Generation, Signature Verification, Hybrid | Encryption, Hybrid Decryption | SM3 Hash | SM4 Encryption, Decryption",
+      "SHA-1, SHA-224 and SHA-256 (software) | (not CAVP tested) | Hash | Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
+      "ECDSA (secp160r1, P-192) ECDSA (secp160r1, P-192)",
+      "ECDSA (secp160r1) Signature Verification",
+      "ECDSA (P-192, P-224, P-256, P-384 and P- | 521) | Signature Verification - Component | Elliptic Curve Integrated Encryption | Scheme (ECIES) | Hybrid Encryption, Hybrid Decryption",
+      "RSA-OAEP (not CAVP tested) Key Encapsulation",
+      "RSA (1024 bit modulus) Key Pair Generation, Signature Generation | Ed25519 (not CAVP tested) Key Pair Generation, Signature Generation, Signature | Verification",
+      "ECDH (no key assurances) Shared Secret Computation",
+      "HKDF Key Derivation"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 10,
+      "detailed_algorithm_count": 48,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

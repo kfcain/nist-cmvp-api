@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-08T08:25:15.976897Z",
-    "total_modules": 739,
-    "total_historical_modules": 4811,
-    "total_modules_in_process": 189,
-    "total_certificates_with_algorithms": 1932,
-    "total_certificate_details": 5550,
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "total_modules": 748,
+    "total_historical_modules": 4820,
+    "total_modules_in_process": 180,
+    "total_certificates_with_algorithms": 1950,
+    "total_certificate_details": 5568,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 737,
-        "html_refreshed": 8,
+        "html_reused": 730,
+        "html_refreshed": 24,
         "html_failed": 0,
-        "pdf_reused": 737,
-        "pdf_refreshed": 2,
+        "pdf_reused": 730,
+        "pdf_refreshed": 18,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 737,
-        "algorithm_successes": 580,
+        "algorithm_cache_hits": 730,
+        "algorithm_successes": 598,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 2,
+        "algorithm_source_crawl4ai": 18,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -33,14 +33,14 @@
       },
       "historical": {
         "html_reused": 4811,
-        "html_refreshed": 1,
+        "html_refreshed": 10,
         "html_failed": 0,
-        "pdf_reused": 4811,
+        "pdf_reused": 4820,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4811,
+        "algorithm_cache_hits": 4820,
         "algorithm_successes": 1352,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5548,
-        "html_refreshed": 9,
+        "html_reused": 5541,
+        "html_refreshed": 34,
         "html_failed": 0,
-        "pdf_reused": 5548,
-        "pdf_refreshed": 2,
+        "pdf_reused": 5550,
+        "pdf_refreshed": 18,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5548,
-        "algorithm_successes": 1932,
+        "algorithm_cache_hits": 5550,
+        "algorithm_successes": 1950,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 2,
+        "algorithm_source_crawl4ai": 18,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -80,7 +80,7 @@
   "index": "standards",
   "field": "standard",
   "key_count": 3,
-  "entry_count": 5550,
+  "entry_count": 5568,
   "keys": {
     "FIPS 140-1": [
       {
@@ -47749,12 +47749,12 @@
       },
       {
         "certificate_number": "4727",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4727.json",
         "vendor_name": "SUSE, LLC",
         "module_name": "SUSE Linux Enterprise Kernel Crypto API Cryptographic Module",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -47799,12 +47799,12 @@
       },
       {
         "certificate_number": "4732",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4732.json",
         "vendor_name": "Qualcomm Technologies, Inc.",
         "module_name": "Qualcomm® Pseudo Random Number Generator",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -47839,12 +47839,12 @@
       },
       {
         "certificate_number": "4737",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4737.json",
         "vendor_name": "STMicroelectronics",
         "module_name": "Trusted Platform Module ST33KTPM2XSPI / ST33KTPM2X / ST33KTPM2A / ST33KTPM2I",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -47859,12 +47859,12 @@
       },
       {
         "certificate_number": "4739",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4739.json",
         "vendor_name": "Oracle Corporation",
         "module_name": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -48489,12 +48489,12 @@
       },
       {
         "certificate_number": "4809",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4809.json",
         "vendor_name": "Qualcomm Technologies, Inc.",
         "module_name": "Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -48829,12 +48829,12 @@
       },
       {
         "certificate_number": "4853",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4853.json",
         "vendor_name": "RigSec Technology Limited",
         "module_name": "RIGFORT Pro Blockchain HSM",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -48859,12 +48859,12 @@
       },
       {
         "certificate_number": "4857",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4857.json",
         "vendor_name": "Red Hat(R), Inc.",
         "module_name": "Red Hat Enterprise Linux 9 - OpenSSL FIPS Provider",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -49019,12 +49019,12 @@
       },
       {
         "certificate_number": "4880",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4880.json",
         "vendor_name": "Advanced Micro Devices (AMD), Microsoft Corporation",
         "module_name": "Pluton Security Processor ROM",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -49169,12 +49169,12 @@
       },
       {
         "certificate_number": "4896",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4896.json",
         "vendor_name": "Qualcomm Technologies, Inc.",
         "module_name": "Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -55586,6 +55586,186 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5569",
+        "dataset": "active",
+        "path": "/api/certificates/5569.json",
+        "vendor_name": "Private Machines Inc.",
+        "module_name": "ENFORCER R2",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 12
+      },
+      {
+        "certificate_number": "5570",
+        "dataset": "active",
+        "path": "/api/certificates/5570.json",
+        "vendor_name": "STMicroelectronics",
+        "module_name": "Trusted Platform Module ST33KTPM2XSPI / ST33KTPM2X / ST33KTPM2A / ST33KTPM2I",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5571",
+        "dataset": "active",
+        "path": "/api/certificates/5571.json",
+        "vendor_name": "Qualcomm Technologies, Inc.",
+        "module_name": "Qualcomm® Pseudo Random Number Generator",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
+      },
+      {
+        "certificate_number": "5572",
+        "dataset": "active",
+        "path": "/api/certificates/5572.json",
+        "vendor_name": "SUSE LLC",
+        "module_name": "SUSE Linux Enterprise Kernel Crypto API Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5573",
+        "dataset": "active",
+        "path": "/api/certificates/5573.json",
+        "vendor_name": "Red Hat(R), Inc.",
+        "module_name": "Red Hat Enterprise Linux 9 - OpenSSL FIPS Provider",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 12
+      },
+      {
+        "certificate_number": "5574",
+        "dataset": "active",
+        "path": "/api/certificates/5574.json",
+        "vendor_name": "Oracle Corporation",
+        "module_name": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 8
+      },
+      {
+        "certificate_number": "5575",
+        "dataset": "active",
+        "path": "/api/certificates/5575.json",
+        "vendor_name": "SUSE, LLC",
+        "module_name": "SUSE Linux Enterprise Libica Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5576",
+        "dataset": "active",
+        "path": "/api/certificates/5576.json",
+        "vendor_name": "Qualcomm Technologies, Inc.",
+        "module_name": "Qualcomm® Trusted Execution Environment (TEE) Software Cryptographic Library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5577",
+        "dataset": "active",
+        "path": "/api/certificates/5577.json",
+        "vendor_name": "RigSec Technology Limited",
+        "module_name": "RIGFORT Pro Blockchain HSM",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 8
+      },
+      {
+        "certificate_number": "5578",
+        "dataset": "active",
+        "path": "/api/certificates/5578.json",
+        "vendor_name": "Skydio, Inc.",
+        "module_name": "Skydio Cryptographic Module (based on OpenSSL 3)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5579",
+        "dataset": "active",
+        "path": "/api/certificates/5579.json",
+        "vendor_name": "Vindicator Technologies Inc.",
+        "module_name": "Vindicator FIPS Provider for OpenSSL 3",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5580",
+        "dataset": "active",
+        "path": "/api/certificates/5580.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking EX4400 Ethernet Switch",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 12
+      },
+      {
+        "certificate_number": "5581",
+        "dataset": "active",
+        "path": "/api/certificates/5581.json",
+        "vendor_name": "Geomys LLC",
+        "module_name": "Go Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5582",
+        "dataset": "active",
+        "path": "/api/certificates/5582.json",
+        "vendor_name": "Qualcomm Technologies, Inc.",
+        "module_name": "Qualcomm® Crypto Engine Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 4
+      },
+      {
+        "certificate_number": "5583",
+        "dataset": "active",
+        "path": "/api/certificates/5583.json",
+        "vendor_name": "Advanced Micro Devices (AMD)",
+        "module_name": "AMD ASP Cryptographic CoProcessor (\"Granite Ridge\")",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 3
+      },
+      {
+        "certificate_number": "5584",
+        "dataset": "active",
+        "path": "/api/certificates/5584.json",
+        "vendor_name": "Advanced Micro Devices (AMD)",
+        "module_name": "AMD ASP Cryptographic CoProcessor (\"Phoenix2\")",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 3
+      },
+      {
+        "certificate_number": "5585",
+        "dataset": "active",
+        "path": "/api/certificates/5585.json",
+        "vendor_name": "Google, LLC",
+        "module_name": "Tensor UFS Inline Storage Encryption Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 3
+      },
+      {
+        "certificate_number": "5586",
+        "dataset": "active",
+        "path": "/api/certificates/5586.json",
+        "vendor_name": "The OpenSSL Corporation",
+        "module_name": "OpenSSL FIPS Provider",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 17
       }
     ]
   }

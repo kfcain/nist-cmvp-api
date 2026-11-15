@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568"
   },
   "certificate": {
     "certificate_number": "5568",
     "dataset": "active",
-    "generated_at": "2026-11-08T08:25:15.976897Z",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
@@ -57,6 +57,18 @@
       "contact_name": "Guillaume CESBRON",
       "contact_email": "guillaume.cesbron@idemia.com",
       "contact_phone": "33685380183"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 9,
+      "detailed_algorithm_count": 49
     },
     "algorithms": [
       "AES",
@@ -119,25 +131,6 @@
       "SHA3- | 256 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202",
       "SHA3- | 384 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202",
       "SHA3- | 512 | A80 | 99 | Message Length - Message Length: 0-65528 Increment 8 FIPS | 202 | The module implements the vendor-affirmed algorithm in the table below. | Name Properties Implementation Reference | CKG Key Type:Symmetric and | Asymmetric | N/A SP800-133r2 section 4 | example 1 | N/A for this module. | FIPS Applet on RookySE FIPS 140-3 Non-Proprietary Security v2.3 | Revision Date: 10/28/2026 | 14/98 | Name Caveat Use and Function | CSPs obfuscation N/A CSPs obfuscation with a non-Approved algorithm | N/A for this module."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 9,
-      "detailed_algorithm_count": 49,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

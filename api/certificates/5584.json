@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5584"
+  },
+  "certificate": {
+    "certificate_number": "5584",
+    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5584",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5584",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5584.pdf",
+    "vendor_name": "Advanced Micro Devices (AMD)",
+    "module_name": "AMD ASP Cryptographic CoProcessor (\"Phoenix2\")",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/13/2026",
+    "validation_dates": [
+      "11/13/2026"
+    ],
+    "sunset_date": "11/12/2031",
+    "caveat": "When operated in approved mode.",
+    "description": "The AMD ASP Cryptographic CoProcessor provides cryptographic algorithm support for the Ryzen PRO 7000 and Ryzen PRO 8000 Series processors.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5584.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/13/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "Advanced Micro Devices (AMD)",
+      "website_url": "http://www.amd.com",
+      "address_lines": [
+        "2485 Augustine Drive",
+        "Santa Clara, CA 95054",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "FIPS Contact",
+      "contact_email": "FIPS@amd.com",
+      "contact_phone": "1408-749-4000"
+    },
+    "algorithms": [
+      "AES",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "RSA SigVer (FIPS186- | 5) | A8050 Hash Pair -",
+      "Hash Algorithm - SHA2-384 | Mask Function - mgf1 | Modulo - 4096 | Signature Type - pss | Fixed Public Exponent - 010001 | Public Exponent Mode - fixed | FIPS 186- | 5",
+      "RSA SigVer (FIPS186- | 5) | A8226 Hash Pair -",
+      "SHA2-384 A8050 Message Length - Message Length: 0-65536 Increment | 8 | FIPS 180- | 4",
+      "SHA2-384 A8226 Message Length - Message Length: 0-65536 Increment | 8 | FIPS 180- | 4 | N/A for this module. | N/A for this module. | N/A for this module.",
+      "AES ECB de-obfuscation De-obfuscation of firmware obfuscation keys",
+      "AES CBC de-obfuscation De-obfuscation of firmware images"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5584.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 3,
+      "detailed_algorithm_count": 7,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5584.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

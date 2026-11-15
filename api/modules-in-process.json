@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-08T08:25:15.976897Z",
-    "total_modules": 739,
-    "total_historical_modules": 4811,
-    "total_modules_in_process": 189,
-    "total_certificates_with_algorithms": 1932,
-    "total_certificate_details": 5550,
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "total_modules": 748,
+    "total_historical_modules": 4820,
+    "total_modules_in_process": 180,
+    "total_certificates_with_algorithms": 1950,
+    "total_certificate_details": 5568,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 737,
-        "html_refreshed": 8,
+        "html_reused": 730,
+        "html_refreshed": 24,
         "html_failed": 0,
-        "pdf_reused": 737,
-        "pdf_refreshed": 2,
+        "pdf_reused": 730,
+        "pdf_refreshed": 18,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 737,
-        "algorithm_successes": 580,
+        "algorithm_cache_hits": 730,
+        "algorithm_successes": 598,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 2,
+        "algorithm_source_crawl4ai": 18,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -33,14 +33,14 @@
       },
       "historical": {
         "html_reused": 4811,
-        "html_refreshed": 1,
+        "html_refreshed": 10,
         "html_failed": 0,
-        "pdf_reused": 4811,
+        "pdf_reused": 4820,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4811,
+        "algorithm_cache_hits": 4820,
         "algorithm_successes": 1352,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5548,
-        "html_refreshed": 9,
+        "html_reused": 5541,
+        "html_refreshed": 34,
         "html_failed": 0,
-        "pdf_reused": 5548,
-        "pdf_refreshed": 2,
+        "pdf_reused": 5550,
+        "pdf_refreshed": 18,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5548,
-        "algorithm_successes": 1932,
+        "algorithm_cache_hits": 5550,
+        "algorithm_successes": 1950,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 2,
+        "algorithm_source_crawl4ai": 18,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -93,20 +93,6 @@
       "Status": "Comment Resolution - Lab (7/7/2026)"
     },
     {
-      "Module Name": "AMD ASP Cryptographic CoProcessor (\"Granite Ridge\")",
-      "Vendor Name_url": "#d13776",
-      "Vendor Name": "Advanced Micro Devices (AMD) View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/15/2026)"
-    },
-    {
-      "Module Name": "AMD ASP Cryptographic CoProcessor (\"Phoenix2\")",
-      "Vendor Name_url": "#d13775",
-      "Vendor Name": "Advanced Micro Devices (AMD) View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/15/2026)"
-    },
-    {
       "Module Name": "Alibaba Cloud Crypto",
       "Vendor Name_url": "#d13532",
       "Vendor Name": "Alibaba Cloud Computing Ltd. View Contacts",
@@ -122,6 +108,13 @@
     },
     {
       "Module Name": "AWS Key Management Service HSM",
+      "Vendor Name_url": "#d13353",
+      "Vendor Name": "Amazon Web Services, Inc View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Review (11/10/2026)"
+    },
+    {
+      "Module Name": "AWS Key Management Service HSM",
       "Vendor Name_url": "#d-9000",
       "Vendor Name": "Amazon Web Services, Inc View Contacts",
       "Standard": "FIPS 140-3",
@@ -129,24 +122,17 @@
     },
     {
       "Module Name": "AWS Key Management Service HSM",
-      "Vendor Name_url": "#d13353",
-      "Vendor Name": "Amazon Web Services, Inc View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (11/2/2026)"
-    },
-    {
-      "Module Name": "AWS Key Management Service HSM",
       "Vendor Name_url": "#d13354",
       "Vendor Name": "Amazon Web Services, Inc View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (11/2/2026)"
+      "Status": "Pending Resubmission (11/10/2026)"
     },
     {
       "Module Name": "Amazon Linux 2023 Kernel Cryptographic API",
       "Vendor Name_url": "#d13485",
       "Vendor Name": "Amazon Web Services, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (9/14/2026)"
+      "Status": "Comment Resolution - Lab (11/13/2026)"
     },
     {
       "Module Name": "AWS-LC 4 Cryptographic Module (dynamic)",
@@ -209,14 +195,14 @@
       "Vendor Name_url": "#d-9000",
       "Vendor Name": "AudioCodes Ltd View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (10/27/2026)"
+      "Status": "Review (11/13/2026)"
     },
     {
       "Module Name": "Mediant Virtual Edition SBC and Cloud Edition SBC",
       "Vendor Name_url": "#d-9000",
       "Vendor Name": "AudioCodes Ltd View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (10/27/2026)"
+      "Status": "Review (11/13/2026)"
     },
     {
       "Module Name": "AC8025 HSM",
@@ -237,7 +223,7 @@
       "Vendor Name_url": "#d13046",
       "Vendor Name": "Barco n.v. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (8/14/2026)"
+      "Status": "Comment Resolution - CMVP (11/12/2026)"
     },
     {
       "Module Name": "Security Builder FIPS Java Module",
@@ -251,21 +237,21 @@
       "Vendor Name_url": "#d13373",
       "Vendor Name": "Blackberry Limited View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/7/2026)"
+      "Status": "Comment Resolution - CMVP (11/13/2026)"
     },
     {
       "Module Name": "Broadcom PGP Cryptographic Engine (Kernel Mode)",
       "Vendor Name_url": "#d13846",
       "Vendor Name": "Broadcom Inc View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (10/26/2026)"
+      "Status": "Pending Resubmission (11/12/2026)"
     },
     {
       "Module Name": "PGP Cryptographic Engine",
       "Vendor Name_url": "#d13307",
       "Vendor Name": "Broadcom Inc View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (10/26/2026)"
+      "Status": "Pending Resubmission (11/10/2026)"
     },
     {
       "Module Name": "BCM58202B1 CV4",
@@ -280,6 +266,13 @@
       "Vendor Name": "Broadcom Inc. View Contacts",
       "Standard": "FIPS 140-3",
       "Status": "Review (11/6/2026)"
+    },
+    {
+      "Module Name": "VMware's VPN Crypto Module",
+      "Vendor Name_url": "#d-9000",
+      "Vendor Name": "Broadcom Inc. View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Pending Review (11/12/2026)"
     },
     {
       "Module Name": "Canonical Ltd. Ubuntu 22.04 GnuTLS Cryptographic Module",
@@ -377,7 +370,7 @@
       "Vendor Name_url": "#d13683",
       "Vendor Name": "Codan DTC View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (10/28/2026)"
+      "Status": "Pending Review (11/12/2026)"
     },
     {
       "Module Name": "Code Siren Post-Quantum Cryptographic (PQC) Library for Desktop",
@@ -419,7 +412,7 @@
       "Vendor Name_url": "#d13542",
       "Vendor Name": "Ctrl IQ, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (9/20/2026)"
+      "Status": "Comment Resolution - CMVP (11/12/2026)"
     },
     {
       "Module Name": "Dell BSAFE Crypto Module for C 3.1",
@@ -433,14 +426,21 @@
       "Vendor Name_url": "#d13652",
       "Vendor Name": "DigiCert, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (10/19/2026)"
+      "Status": "Comment Resolution - Lab (11/9/2026)"
+    },
+    {
+      "Module Name": "DINAMO NG Hardware Security Module",
+      "Vendor Name_url": "#d13625",
+      "Vendor Name": "DINAMO Cyber Security Company View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Pending Review (11/6/2026)"
     },
     {
       "Module Name": "Entrust AuthorityTM Security Kernel",
       "Vendor Name_url": "#d13724",
       "Vendor Name": "Entrust Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (7/30/2026)"
+      "Status": "Comment Resolution - Lab (11/13/2026)"
     },
     {
       "Module Name": "nShield 5s Hardware Security Module",
@@ -506,18 +506,11 @@
       "Status": "Pending Review (10/28/2026)"
     },
     {
-      "Module Name": "Go Cryptographic Module",
-      "Vendor Name_url": "#d13601",
-      "Vendor Name": "Geomys LLC View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/29/2026)"
-    },
-    {
       "Module Name": "Geotab Cryptographic Module",
       "Vendor Name_url": "#d13787",
       "Vendor Name": "Geotab Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/21/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "Google CPA2601 Cryptolib",
@@ -531,7 +524,7 @@
       "Vendor Name_url": "#d13706",
       "Vendor Name": "Google LLC View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/22/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "Android Kernel Cryptographic Module",
@@ -542,10 +535,17 @@
     },
     {
       "Module Name": "BoringCrypto",
+      "Vendor Name_url": "#d13880",
+      "Vendor Name": "Google, LLC View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Pending Review (11/12/2026)"
+    },
+    {
+      "Module Name": "BoringCrypto",
       "Vendor Name_url": "#d13434",
       "Vendor Name": "Google, LLC View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/10/2026)"
+      "Status": "Comment Resolution - CMVP (11/10/2026)"
     },
     {
       "Module Name": "BoringCrypto",
@@ -569,18 +569,11 @@
       "Status": "Review (9/14/2026)"
     },
     {
-      "Module Name": "Google UFS Inline Storage Encryption Cryptographic Module",
-      "Vendor Name_url": "#d13770",
-      "Vendor Name": "Google, LLC View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (10/13/2026)"
-    },
-    {
       "Module Name": "Inline Crypto Engine (ICE)",
       "Vendor Name_url": "#d13599",
       "Vendor Name": "Google, LLC View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/6/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "Look-aside Cryptography and Compression Engine (LCE)",
@@ -604,6 +597,13 @@
       "Status": "Comment Resolution - CMVP (11/4/2026)"
     },
     {
+      "Module Name": "Hewlett Packard Enterprise OpenSSL 3 Provider",
+      "Vendor Name_url": "#d-9000",
+      "Vendor Name": "Hewlett Packard Enterprise View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Pending Review (11/9/2026)"
+    },
+    {
       "Module Name": "HPE Cryptographic Module",
       "Vendor Name_url": "#d13467",
       "Vendor Name": "Hewlett Packard Enterprise View Contacts",
@@ -615,7 +615,7 @@
       "Vendor Name_url": "#d13603",
       "Vendor Name": "Hewlett Packard Enterprise Development LP View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/30/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module",
@@ -653,18 +653,11 @@
       "Status": "Review (9/18/2026)"
     },
     {
-      "Module Name": "HPE Juniper Networking EX4400 Ethernet Switch",
-      "Vendor Name_url": "#d13774",
-      "Vendor Name": "HPE Juniper Networking View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Finalization (11/6/2026)"
-    },
-    {
       "Module Name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
       "Vendor Name_url": "#d13410",
       "Vendor Name": "HPE Juniper Networking View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/13/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "HPE Juniper Networking MX10004 and MX10008 Universal Routing Platform with MACsec and IPsec for Junos 26.2R1",
@@ -692,14 +685,14 @@
       "Vendor Name_url": "#d13251",
       "Vendor Name": "HPE Juniper Networking View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (8/3/2026)"
+      "Status": "Comment Resolution - Lab (11/13/2026)"
     },
     {
       "Module Name": "HPE Juniper Networking SRX2300/4120/4700 Services Gateways",
       "Vendor Name_url": "#d13560",
       "Vendor Name": "HPE Juniper Networking View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (8/12/2026)"
+      "Status": "Comment Resolution - Lab (11/9/2026)"
     },
     {
       "Module Name": "HPE Juniper Networking SRX380 SD-WAN Gateway",
@@ -720,7 +713,7 @@
       "Vendor Name_url": "#d13241",
       "Vendor Name": "HPE Juniper Networking View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (10/8/2026)"
+      "Status": "Comment Resolution - Lab (11/13/2026)"
     },
     {
       "Module Name": "IBM 4770-001 CCA Hardware Security Module",
@@ -832,7 +825,7 @@
       "Vendor Name_url": "#d13813",
       "Vendor Name": "Legion of the Bouncy Castle Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (9/4/2026)"
+      "Status": "Comment Resolution - Lab (11/10/2026)"
     },
     {
       "Module Name": "BC-FNA (Bouncy Castle FIPS .NET API)",
@@ -846,7 +839,7 @@
       "Vendor Name_url": "#d13642",
       "Vendor Name": "Marvell Semiconductor, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/15/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "Marvell LS2 HSM Family",
@@ -860,7 +853,7 @@
       "Vendor Name_url": "#d13682",
       "Vendor Name": "Micron Technology, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (10/16/2026)"
+      "Status": "Comment Resolution - CMVP (11/9/2026)"
     },
     {
       "Module Name": "SBP Cryptographic Module",
@@ -972,14 +965,14 @@
       "Vendor Name_url": "#d13739",
       "Vendor Name": "Oracle Communications View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (11/2/2026)"
+      "Status": "Pending Review (11/13/2026)"
     },
     {
       "Module Name": "Acme Packet 4600 and Acme Packet 6350",
       "Vendor Name_url": "#d13740",
       "Vendor Name": "Oracle Communications View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (11/2/2026)"
+      "Status": "Pending Review (11/13/2026)"
     },
     {
       "Module Name": "Acme Packet VME",
@@ -996,13 +989,6 @@
       "Status": "Pending Review (10/30/2026)"
     },
     {
-      "Module Name": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "Oracle Corporation View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (9/8/2026)"
-    },
-    {
       "Module Name": "Oracle OpenSSL FIPS Provider",
       "Vendor Name_url": "#d13544",
       "Vendor Name": "Oracle Corporation View Contacts",
@@ -1010,18 +996,25 @@
       "Status": "Comment Resolution - Lab (6/12/2026)"
     },
     {
+      "Module Name": "PAN-OS running on PA-400 Series, PA-500 Series, PA-1400 Series, PA-3400 Series, PA-5400 Series, PA-5450, PA-5500 Series, and PA-7500 NGFWs",
+      "Vendor Name_url": "#d13648",
+      "Vendor Name": "Palo Alto Networks, Inc. View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Pending Review (11/13/2026)"
+    },
+    {
       "Module Name": "Phison PASCARI D Series EDSFF NVMe TCG OPAL SSC Self-Encrypting Enterprise SSD",
       "Vendor Name_url": "#d13879",
       "Vendor Name": "Phison Electronics Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (10/12/2026)"
+      "Status": "Pending Review (11/12/2026)"
     },
     {
       "Module Name": "Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series",
       "Vendor Name_url": "#d13088",
       "Vendor Name": "Phison Electronics Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (10/5/2026)"
+      "Status": "Comment Resolution - CMVP (11/13/2026)"
     },
     {
       "Module Name": "X5 Postal Security Device (PSD)",
@@ -1035,14 +1028,7 @@
       "Vendor Name_url": "#d13598",
       "Vendor Name": "PQShield Ltd. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/5/2026)"
-    },
-    {
-      "Module Name": "ENFORCER R2",
-      "Vendor Name_url": "#d12936",
-      "Vendor Name": "Private Machines Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Finalization (11/6/2026)"
+      "Status": "Finalization (11/13/2026)"
     },
     {
       "Module Name": "Quadient Postal Security Device",
@@ -1057,13 +1043,6 @@
       "Vendor Name": "Qualcomm Technologies, Inc. View Contacts",
       "Standard": "FIPS 140-3",
       "Status": "Review (9/28/2026)"
-    },
-    {
-      "Module Name": "Qualcomm® Crypto Engine Core",
-      "Vendor Name_url": "#d13798",
-      "Vendor Name": "Qualcomm Technologies, Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/9/2026)"
     },
     {
       "Module Name": "Qualcomm® Crypto Engine Core",
@@ -1101,25 +1080,11 @@
       "Status": "Review (11/4/2026)"
     },
     {
-      "Module Name": "Qualcomm® Pseudo Random Number Generator",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "Qualcomm Technologies, Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (8/24/2026)"
-    },
-    {
       "Module Name": "Qualcomm® Snapdragon Guardian Crypto Engine",
       "Vendor Name_url": "#d13853",
       "Vendor Name": "Qualcomm Technologies, Inc. View Contacts",
       "Standard": "FIPS 140-3",
       "Status": "Review (9/28/2026)"
-    },
-    {
-      "Module Name": "Red Hat Enterprise Linux 9 - OpenSSL FIPS Provider",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "Red Hat(R), Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (9/3/2026)"
     },
     {
       "Module Name": "Red Hat Enterprise Linux 8 Kernel Cryptographic API",
@@ -1136,13 +1101,6 @@
       "Status": "Review (10/7/2026)"
     },
     {
-      "Module Name": "RIGFORT Pro Blockchain HSM",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "RigSec Technology Limited View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (8/24/2026)"
-    },
-    {
       "Module Name": "Riverbed Cryptographic Module",
       "Vendor Name_url": "#d13814",
       "Vendor Name": "Riverbed Technology LLC View Contacts",
@@ -1154,7 +1112,7 @@
       "Vendor Name_url": "#d13604",
       "Vendor Name": "SafeLogic, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/27/2026)"
+      "Status": "Comment Resolution - Lab (11/12/2026)"
     },
     {
       "Module Name": "Samsung Kernel Cryptographic Module",
@@ -1171,6 +1129,13 @@
       "Status": "Comment Resolution - Lab (10/16/2026)"
     },
     {
+      "Module Name": "Samsung NVMe TCG Opal SSC SEDs PM1743 Series",
+      "Vendor Name_url": "#d-9000",
+      "Vendor Name": "Samsung Electronics Co., Ltd. View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Pending Review (11/10/2026)"
+    },
+    {
       "Module Name": "Samsung SCrypto Cryptographic Module v2.9",
       "Vendor Name_url": "#d13554",
       "Vendor Name": "Samsung Electronics Co., Ltd. View Contacts",
@@ -1182,7 +1147,7 @@
       "Vendor Name_url": "#d13746",
       "Vendor Name": "SAP SE View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (10/23/2026)"
+      "Status": "Review (11/13/2026)"
     },
     {
       "Module Name": "SAP SE Garden Linux 1877 Kernel Cryptographic Module",
@@ -1203,7 +1168,7 @@
       "Vendor Name_url": "#d13531",
       "Vendor Name": "Securosys SA View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/30/2026)"
+      "Status": "Comment Resolution - Lab (11/10/2026)"
     },
     {
       "Module Name": "Silvus Streamcaster Series Mesh 4k Radio",
@@ -1276,32 +1241,11 @@
       "Status": "Pending Review (11/3/2026)"
     },
     {
-      "Module Name": "Trusted Platform Module ST33KTPM2XSPI / ST33KTPM2X / ST33KTPM2A / ST33KTPM2I",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "STMicroelectronics View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (9/10/2026)"
-    },
-    {
       "Module Name": "Trusted Platform Module ST33TPHF2XSPI / ST33TPHF2XI2C",
       "Vendor Name_url": "#d13831",
       "Vendor Name": "STMicroelectronics View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (8/27/2026)"
-    },
-    {
-      "Module Name": "SUSE Linux Enterprise Kernel Crypto API Cryptographic Module",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "SUSE LLC View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (8/25/2026)"
-    },
-    {
-      "Module Name": "SUSE Linux Enterprise Libica Cryptographic Module",
-      "Vendor Name_url": "#d-9000",
-      "Vendor Name": "SUSE, LLC View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (9/14/2026)"
+      "Status": "Comment Resolution - Lab (11/13/2026)"
     },
     {
       "Module Name": "iShield Key Module",
@@ -1322,21 +1266,21 @@
       "Vendor Name_url": "#d13772",
       "Vendor Name": "Thales View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (8/27/2026)"
+      "Status": "Comment Resolution - Lab (11/13/2026)"
     },
     {
       "Module Name": "IDPrime930C/3930C",
       "Vendor Name_url": "#d13743",
       "Vendor Name": "THALES View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (9/3/2026)"
+      "Status": "Comment Resolution - CMVP (11/10/2026)"
     },
     {
       "Module Name": "IDPrime930C/3930C FIDO2.1",
       "Vendor Name_url": "#d13742",
       "Vendor Name": "THALES View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (9/3/2026)"
+      "Status": "Comment Resolution - CMVP (11/10/2026)"
     },
     {
       "Module Name": "Thales Cryptovisor K7 Cryptographic Module",
@@ -1360,13 +1304,6 @@
       "Status": "Comment Resolution - Lab (4/30/2026)"
     },
     {
-      "Module Name": "OpenSSL FIPS Provider",
-      "Vendor Name_url": "#d13323",
-      "Vendor Name": "The OpenSSL Corporation View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (11/5/2026)"
-    },
-    {
       "Module Name": "ZENALTIS cryptographic PCIe board",
       "Vendor Name_url": "#d13890",
       "Vendor Name": "Toshiba Corporation View Contacts",
@@ -1378,7 +1315,7 @@
       "Vendor Name_url": "#d13620",
       "Vendor Name": "Utimaco IS GmbH View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/26/2026)"
+      "Status": "Comment Resolution - Lab (11/10/2026)"
     },
     {
       "Module Name": "Wind River eLxr Pro OpenSSL Cryptographic Module",
@@ -1399,7 +1336,7 @@
       "Vendor Name_url": "#d13170",
       "Vendor Name": "Zimperium, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/23/2026)"
+      "Status": "Finalization (11/13/2026)"
     }
   ]
 }

@@ -1,35 +1,40 @@
 {
   "metadata": {
-    "generated_at": "2026-11-08T08:25:15.976897Z",
-    "dataset": "active",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4732"
   },
   "certificate": {
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "cached",
-      "configured_source": "crawl4ai",
-      "source": "firecrawl",
-      "source_url": null,
-      "cached": true,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 0,
-      "detailed_algorithm_count": 0
-    },
-    "caveat": "Interim validation. The module generates random strings whose strengths are modified by available entropy.",
-    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4732",
     "certificate_number": "4732",
-    "dataset": "active",
-    "description": "Qualcomm® Pseudo Random Number Generator is a hardware random number generator that provides cryptographic functions through on-chip entropy sources and hash based DRBG. Pseudo Random Number Generator version 3.0.0 is supported by various Qualcomm platforms including Snapdragon® 8 Gen 1 Mobile Platform, Snapdragon 8+ Gen 1 Mobile Platform, Qualcomm QCM6490, Qualcomm QCS6490.",
-    "embodiment": "Single Chip",
-    "firmware_versions": null,
-    "generated_at": "2026-11-08T08:25:15.976897Z",
-    "hardware_versions": null,
-    "module_name": "Qualcomm® Pseudo Random Number Generator",
-    "module_type": "Firmware-hybrid",
+    "dataset": "historical",
+    "generated_at": "2026-11-15T08:41:45.030626Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4732",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4732",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4732.pdf",
+    "vendor_name": "Qualcomm Technologies, Inc.",
+    "module_name": "Qualcomm® Pseudo Random Number Generator",
+    "standard": "FIPS 140-3",
+    "status": "Historical",
+    "module_type": "Firmware-hybrid",
+    "embodiment": "Single Chip",
     "overall_level": 1,
+    "validation_date": "7/22/2024",
+    "validation_dates": [
+      "7/22/2024"
+    ],
+    "sunset_date": null,
+    "caveat": "Interim validation. The module generates random strings whose strengths are modified by available entropy.",
+    "description": "Qualcomm® Pseudo Random Number Generator is a hardware random number generator that provides cryptographic functions through on-chip entropy sources and hash based DRBG. Pseudo Random Number Generator version 3.0.0 is supported by various Qualcomm platforms including Snapdragon® 8 Gen 1 Mobile Platform, Snapdragon 8+ Gen 1 Mobile Platform, Qualcomm QCM6490, Qualcomm QCS6490.",
+    "software_versions": null,
+    "hardware_versions": "3.0.0",
+    "firmware_versions": "79f3650da911b60d69384fc282c3d366a1a31bb1d1 ad17855970b5655a491fadd258ddd44163c90afe68b 7a1766da625533f1f12e9819dade4cdf913dd7138d , 3baa04170e303e524a1d7b47675098e13bb84f3158c 559d0883ed6e8ab27fd5ddd258ddd44163c90afe68b 7a1766da625533f1f12e9819dade4cdf913dd7138d and b332427132413a158e4250ec1ad69a9ded524135369 2905b39b9a3e981e6f9a4dd258ddd44163c90afe68b7 a1766da625533f1f12e9819dade4cdf913dd7138d",
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Physical security: Level 2",
+      "Non-invasive security: N/A",
+      "Life-cycle assurance: Level 2",
+      "Mitigation of other attacks: N/A"
+    ],
     "related_files": [
       {
         "label": "Security Policy",
@@ -40,42 +45,49 @@
         "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/certificates/July 2024_010824_1146.pdf"
       }
     ],
-    "security_level_exceptions": [
-      "Operational environment: N/A",
-      "Physical security: Level 2",
-      "Non-invasive security: N/A",
-      "Life-cycle assurance: Level 2",
-      "Mitigation of other attacks: N/A"
-    ],
-    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4732.pdf",
-    "software_versions": null,
-    "standard": "FIPS 140-3",
-    "status": "Active",
-    "sunset_date": "7/21/2029",
-    "validation_date": "7/22/2024",
-    "validation_dates": [
-      "7/22/2024"
-    ],
     "validation_history": [
       {
         "date": "7/22/2024",
-        "lab": "atsec information security corporation",
-        "type": "Initial"
+        "type": "Initial",
+        "lab": "atsec information security corporation"
       }
     ],
     "vendor": {
+      "name": "Qualcomm Technologies, Inc.",
+      "website_url": "http://www.qualcomm.com",
       "address_lines": [
         "5775 Morehouse Dr",
         "San Diego, CA 92121",
         "USA"
       ],
-      "contact_email": "fips140officers@qti.qualcomm.com",
-      "contact_name": "Qualcomm FIPS 140 officers",
-      "contact_phone": "000-000-0000",
       "country": "USA",
-      "name": "Qualcomm Technologies, Inc.",
-      "website_url": "http://www.qualcomm.com"
+      "contact_name": "Qualcomm FIPS 140 officers",
+      "contact_email": "fips140officers@qti.qualcomm.com",
+      "contact_phone": "000-000-0000"
     },
-    "vendor_name": "Qualcomm Technologies, Inc."
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "firecrawl",
+      "source_url": null,
+      "cached": true,
+      "fallback_used": true,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 0,
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4732.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4732.pdf",
+          "status": "no_algorithms"
+        }
+      ]
+    }
   }
 }
