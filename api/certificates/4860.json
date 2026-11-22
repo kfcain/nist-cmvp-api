@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
-    "dataset": "historical",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4860"
   },
   "certificate": {
     "certificate_number": "4860",
-    "dataset": "historical",
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "dataset": "active",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4860",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4860",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4860.pdf",
     "vendor_name": "Nokia of America Corporation (Nokia)",
     "module_name": "Nokia 1830 Photonic Service Switch (PSS) & Nokia 1830 Photonic Service Interconnect- Line (PSI-L)",
     "standard": "FIPS 140-3",
-    "status": "Historical",
+    "status": "Active",
     "module_type": "Hardware",
     "embodiment": "Multi-Chip Stand Alone",
     "overall_level": 1,
@@ -22,7 +22,7 @@
     "validation_dates": [
       "10/31/2024"
     ],
-    "sunset_date": null,
+    "sunset_date": "10/30/2029",
     "caveat": "Interim validation. When operated in approved mode.",
     "description": "1830 Photonic Service Switch (PSS): Scalable optimized end-to-end optical transport solutions for metro, regional and long-haul networks. 1830 Photonic Service Switch - x( PSS -x): Scalable and efficient P-OTN switching for multi-protocol wholesale services. 1830 Photonic Service Interconnect -X (PSI-8L) is a scalable and modular shelf that provides a DataCenter form factor compatible option to deploy Photonic Line configuration.",
     "software_versions": null,
@@ -76,10 +76,22 @@
       "source": "firecrawl",
       "source_url": null,
       "cached": true,
-      "fallback_used": false,
+      "fallback_used": true,
       "cache_version": "2026-04-15-legacy-v1",
       "algorithm_count": 0,
-      "detailed_algorithm_count": 0
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4860.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4860.pdf",
+          "status": "no_algorithms"
+        }
+      ]
     }
   }
 }

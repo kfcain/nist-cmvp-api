@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
-    "total_modules": 748,
-    "total_historical_modules": 4820,
-    "total_modules_in_process": 180,
-    "total_certificates_with_algorithms": 1950,
-    "total_certificate_details": 5568,
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "total_modules": 758,
+    "total_historical_modules": 4822,
+    "total_modules_in_process": 174,
+    "total_certificates_with_algorithms": 1962,
+    "total_certificate_details": 5580,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,37 +13,37 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 730,
-        "html_refreshed": 24,
+        "html_reused": 744,
+        "html_refreshed": 21,
         "html_failed": 0,
-        "pdf_reused": 730,
-        "pdf_refreshed": 18,
+        "pdf_reused": 745,
+        "pdf_refreshed": 13,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 730,
-        "algorithm_successes": 598,
+        "algorithm_cache_hits": 745,
+        "algorithm_successes": 609,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 18,
+        "algorithm_source_crawl4ai": 13,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 6
+        "certificates_deferred": 7
       },
       "historical": {
-        "html_reused": 4811,
-        "html_refreshed": 10,
+        "html_reused": 4819,
+        "html_refreshed": 4,
         "html_failed": 0,
-        "pdf_reused": 4820,
-        "pdf_refreshed": 0,
+        "pdf_reused": 4821,
+        "pdf_refreshed": 1,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4820,
-        "algorithm_successes": 1352,
+        "algorithm_cache_hits": 4821,
+        "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 0,
+        "algorithm_source_crawl4ai": 1,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,23 +51,23 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5541,
-        "html_refreshed": 34,
+        "html_reused": 5563,
+        "html_refreshed": 25,
         "html_failed": 0,
-        "pdf_reused": 5550,
-        "pdf_refreshed": 18,
+        "pdf_reused": 5566,
+        "pdf_refreshed": 14,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5550,
-        "algorithm_successes": 1950,
+        "algorithm_cache_hits": 5566,
+        "algorithm_successes": 1962,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 18,
+        "algorithm_source_crawl4ai": 14,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 7
+        "certificates_deferred": 8
       },
       "concurrency": {
         "certificate_fetch": 8,
@@ -80,7 +80,7 @@
   "index": "algorithms",
   "field": "algorithms",
   "key_count": 19,
-  "entry_count": 17655,
+  "entry_count": 17774,
   "keys": {
     "AES": [
       {
@@ -12444,6 +12444,16 @@
         "algorithm_count": 3
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -17097,7 +17107,7 @@
         "certificate_number": "5474",
         "dataset": "active",
         "path": "/api/certificates/5474.json",
-        "vendor_name": "Google, Inc.",
+        "vendor_name": "Google, LLC.",
         "module_name": "Knuckle Cryptographic Module",
         "standard": "FIPS 140-3",
         "status": "Active",
@@ -18182,6 +18192,106 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5589",
+        "dataset": "active",
+        "path": "/api/certificates/5589.json",
+        "vendor_name": "Geotab Inc.",
+        "module_name": "Geotab Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 5
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5594",
+        "dataset": "active",
+        "path": "/api/certificates/5594.json",
+        "vendor_name": "Google, LLC",
+        "module_name": "Inline Crypto Engine (ICE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "CVL": [
@@ -23846,6 +23956,16 @@
         "algorithm_count": 12
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -27424,6 +27544,96 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "DES": [
@@ -36778,6 +36988,16 @@
         "algorithm_count": 5
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4891",
         "dataset": "historical",
         "path": "/api/certificates/4891.json",
@@ -39026,6 +39246,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
       }
     ],
     "DRBG": [
@@ -49011,13 +49241,13 @@
       },
       {
         "certificate_number": "4882",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4882.json",
         "vendor_name": "Juniper Networks, Inc.",
         "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
         "standard": "FIPS 140-3",
-        "status": "Active",
-        "algorithm_count": 3
+        "status": "Historical",
+        "algorithm_count": 12
       },
       {
         "certificate_number": "4885",
@@ -53313,7 +53543,7 @@
         "certificate_number": "5474",
         "dataset": "active",
         "path": "/api/certificates/5474.json",
-        "vendor_name": "Google, Inc.",
+        "vendor_name": "Google, LLC.",
         "module_name": "Knuckle Cryptographic Module",
         "standard": "FIPS 140-3",
         "status": "Active",
@@ -54248,6 +54478,106 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5589",
+        "dataset": "active",
+        "path": "/api/certificates/5589.json",
+        "vendor_name": "Geotab Inc.",
+        "module_name": "Geotab Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 5
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5599",
+        "dataset": "active",
+        "path": "/api/certificates/5599.json",
+        "vendor_name": "[email protected]",
+        "module_name": "Qualcomm® Pseudo Random Number Generator",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
       }
     ],
     "DSA": [
@@ -60632,6 +60962,16 @@
         "algorithm_count": 12
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -62840,6 +63180,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "ECDH": [
@@ -65339,6 +65689,16 @@
         "path": "/api/certificates/5581.json",
         "vendor_name": "Geomys LLC",
         "module_name": "Go Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 16
@@ -73626,6 +73986,16 @@
         "algorithm_count": 10
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -78404,6 +78774,96 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "EDDSA": [
@@ -80216,6 +80676,46 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
       }
     ],
     "HMAC": [
@@ -91091,13 +91591,13 @@
       },
       {
         "certificate_number": "4882",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4882.json",
         "vendor_name": "Juniper Networks, Inc.",
         "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
         "standard": "FIPS 140-3",
-        "status": "Active",
-        "algorithm_count": 3
+        "status": "Historical",
+        "algorithm_count": 12
       },
       {
         "certificate_number": "4885",
@@ -95493,7 +95993,7 @@
         "certificate_number": "5474",
         "dataset": "active",
         "path": "/api/certificates/5474.json",
-        "vendor_name": "Google, Inc.",
+        "vendor_name": "Google, LLC.",
         "module_name": "Knuckle Cryptographic Module",
         "standard": "FIPS 140-3",
         "status": "Active",
@@ -96458,6 +96958,106 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5589",
+        "dataset": "active",
+        "path": "/api/certificates/5589.json",
+        "vendor_name": "Geotab Inc.",
+        "module_name": "Geotab Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 5
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "KAS": [
@@ -100310,6 +100910,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 10
+      },
+      {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
       },
       {
         "certificate_number": "4885",
@@ -104670,6 +105280,86 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "KDF": [
@@ -110674,6 +111364,16 @@
         "algorithm_count": 10
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -114647,7 +115347,7 @@
         "certificate_number": "5474",
         "dataset": "active",
         "path": "/api/certificates/5474.json",
-        "vendor_name": "Google, Inc.",
+        "vendor_name": "Google, LLC.",
         "module_name": "Knuckle Cryptographic Module",
         "standard": "FIPS 140-3",
         "status": "Active",
@@ -115532,6 +116232,96 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5594",
+        "dataset": "active",
+        "path": "/api/certificates/5594.json",
+        "vendor_name": "Google, LLC",
+        "module_name": "Inline Crypto Engine (ICE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "KTS": [
@@ -121134,6 +121924,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
       }
     ],
     "ML-DSA": [
@@ -121246,6 +122046,46 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
       }
     ],
     "ML-KEM": [
@@ -121428,6 +122268,46 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
       }
     ],
     "RSA": [
@@ -132652,6 +133532,16 @@
         "algorithm_count": 10
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -136705,7 +137595,7 @@
         "certificate_number": "5474",
         "dataset": "active",
         "path": "/api/certificates/5474.json",
-        "vendor_name": "Google, Inc.",
+        "vendor_name": "Google, LLC.",
         "module_name": "Knuckle Cryptographic Module",
         "standard": "FIPS 140-3",
         "status": "Active",
@@ -137600,6 +138490,96 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5589",
+        "dataset": "active",
+        "path": "/api/certificates/5589.json",
+        "vendor_name": "Geotab Inc.",
+        "module_name": "Geotab Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 5
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "SHA": [
@@ -149735,13 +150715,13 @@
       },
       {
         "certificate_number": "4882",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4882.json",
         "vendor_name": "Juniper Networks, Inc.",
         "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
         "standard": "FIPS 140-3",
-        "status": "Active",
-        "algorithm_count": 3
+        "status": "Historical",
+        "algorithm_count": 12
       },
       {
         "certificate_number": "4885",
@@ -154387,7 +155367,7 @@
         "certificate_number": "5474",
         "dataset": "active",
         "path": "/api/certificates/5474.json",
-        "vendor_name": "Google, Inc.",
+        "vendor_name": "Google, LLC.",
         "module_name": "Knuckle Cryptographic Module",
         "standard": "FIPS 140-3",
         "status": "Active",
@@ -155422,6 +156402,116 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5589",
+        "dataset": "active",
+        "path": "/api/certificates/5589.json",
+        "vendor_name": "Geotab Inc.",
+        "module_name": "Geotab Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 5
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5592",
+        "dataset": "active",
+        "path": "/api/certificates/5592.json",
+        "vendor_name": "Zimperium, Inc.",
+        "module_name": "Zimperium zKeyBox white-box cryptography library",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5593",
+        "dataset": "active",
+        "path": "/api/certificates/5593.json",
+        "vendor_name": "Google LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5597",
+        "dataset": "active",
+        "path": "/api/certificates/5597.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "ID-One PIV 243 & FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5599",
+        "dataset": "active",
+        "path": "/api/certificates/5599.json",
+        "vendor_name": "[email protected]",
+        "module_name": "Qualcomm® Pseudo Random Number Generator",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
       }
     ],
     "SHS": [
@@ -165218,6 +166308,16 @@
         "algorithm_count": 10
       },
       {
+        "certificate_number": "4882",
+        "dataset": "historical",
+        "path": "/api/certificates/4882.json",
+        "vendor_name": "Juniper Networks, Inc.",
+        "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
+        "standard": "FIPS 140-3",
+        "status": "Historical",
+        "algorithm_count": 12
+      },
+      {
         "certificate_number": "4885",
         "dataset": "active",
         "path": "/api/certificates/4885.json",
@@ -167966,6 +169066,46 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5598",
+        "dataset": "active",
+        "path": "/api/certificates/5598.json",
+        "vendor_name": "HPE Juniper Networking",
+        "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "TLS": [
@@ -176668,6 +177808,56 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 17
+      },
+      {
+        "certificate_number": "5587",
+        "dataset": "active",
+        "path": "/api/certificates/5587.json",
+        "vendor_name": "PQShield Ltd.",
+        "module_name": "PQCryptoLib-Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5588",
+        "dataset": "active",
+        "path": "/api/certificates/5588.json",
+        "vendor_name": "Marvell Semiconductor, Inc.",
+        "module_name": "LS2 HSM Family module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5591",
+        "dataset": "active",
+        "path": "/api/certificates/5591.json",
+        "vendor_name": "Hewlett Packard Enterprise Development LP",
+        "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5595",
+        "dataset": "active",
+        "path": "/api/certificates/5595.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5596",
+        "dataset": "active",
+        "path": "/api/certificates/5596.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "AWS-LC 4 Cryptographic Module (static)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
       }
     ]
   }

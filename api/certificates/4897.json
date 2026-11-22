@@ -1,10 +1,69 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
-    "dataset": "active",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4897"
   },
   "certificate": {
+    "certificate_number": "4897",
+    "dataset": "historical",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4897",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4897",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf",
+    "vendor_name": "Corsec Security, Inc.",
+    "module_name": "CorSSL",
+    "standard": "FIPS 140-3",
+    "status": "Historical",
+    "module_type": "Software",
+    "embodiment": "Multi-Chip Stand Alone",
+    "overall_level": 1,
+    "validation_date": "11/21/2024",
+    "validation_dates": [
+      "11/21/2024"
+    ],
+    "sunset_date": null,
+    "caveat": "Interim validation. When operated in approved mode. When installed, initialized and configured as specified in Section 11 of the Security Policy. No assurance of the minimum strength of generated SSPs (e.g., keys)",
+    "description": "CorSSL offers symmetric encryption/decryption, digital signature generation/verification, hashing, cryptographic key generation, random number generation, message authentication, and key establishment functions to secure data. The libcrypto library provides the main cryptographic functionality for the module.",
+    "software_versions": "1.1.1s.005",
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf"
+      },
+      {
+        "label": "Consolidated Certificate",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/certificates/November 2024_021224_0125.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/21/2024",
+        "type": "Initial",
+        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+      }
+    ],
+    "vendor": {
+      "name": "Corsec Security, Inc.",
+      "website_url": "http://www.corsec.com",
+      "address_lines": [
+        "12600 Fair Lakes Circle",
+        "Suite 210",
+        "Fairfax, VA 22033",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Jake Nelson",
+      "contact_email": "marketing@corsec.com",
+      "contact_phone": "703-267-6050"
+    },
     "algorithm_extraction": {
       "schema_version": "1.0",
       "status": "cached",
@@ -12,65 +71,22 @@
       "source": "firecrawl",
       "source_url": null,
       "cached": true,
-      "fallback_used": false,
+      "fallback_used": true,
       "cache_version": "2026-04-15-legacy-v1",
       "algorithm_count": 0,
-      "detailed_algorithm_count": 0
-    },
-    "caveat": "Interim validation. When operated in approved mode. When installed, initialized and configured as specified in Section 11 of the Security Policy. No assurance of the minimum strength of generated SSPs (e.g., keys)",
-    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4897",
-    "certificate_number": "4897",
-    "dataset": "active",
-    "description": "CorSSL offers symmetric encryption/decryption, digital signature generation/verification, hashing, cryptographic key generation, random number generation, message authentication, and key establishment functions to secure data. The libcrypto library provides the main cryptographic functionality for the module.",
-    "embodiment": "Multi-Chip Stand Alone",
-    "firmware_versions": null,
-    "generated_at": "2026-11-15T08:41:45.030626Z",
-    "hardware_versions": null,
-    "module_name": "CorSSL",
-    "module_type": "Software",
-    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4897",
-    "overall_level": 1,
-    "related_files": [
-      {
-        "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf"
-      }
-    ],
-    "security_level_exceptions": [
-      "Physical security: N/A",
-      "Non-invasive security: N/A",
-      "Mitigation of other attacks: N/A"
-    ],
-    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf",
-    "software_versions": null,
-    "standard": "FIPS 140-3",
-    "status": "Active",
-    "sunset_date": "11/20/2026",
-    "validation_date": "11/21/2024",
-    "validation_dates": [
-      "11/21/2024"
-    ],
-    "validation_history": [
-      {
-        "date": "11/21/2024",
-        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab",
-        "type": "Initial"
-      }
-    ],
-    "vendor": {
-      "address_lines": [
-        "12600 Fair Lakes Circle",
-        "Suite 210",
-        "Fairfax, VA 22033",
-        "USA"
-      ],
-      "contact_email": "marketing@corsec.com",
-      "contact_name": "Jake Nelson",
-      "contact_phone": "703-267-6050",
-      "country": "USA",
-      "name": "Corsec Security, Inc.",
-      "website_url": "http://www.corsec.com"
-    },
-    "vendor_name": "Corsec Security, Inc."
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf",
+          "status": "no_algorithms"
+        }
+      ]
+    }
   }
 }

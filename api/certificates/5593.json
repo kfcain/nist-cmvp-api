@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5593"
+  },
+  "certificate": {
+    "certificate_number": "5593",
+    "dataset": "active",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5593",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5593",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5593.pdf",
+    "vendor_name": "Google LLC",
+    "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/19/2026",
+    "validation_dates": [
+      "11/19/2026"
+    ],
+    "sunset_date": "11/18/2031",
+    "caveat": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #xxxx operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN763 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5593.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/19/2026",
+        "type": "Initial",
+        "lab": "Acumen Security"
+      }
+    ],
+    "vendor": {
+      "name": "Google LLC",
+      "website_url": "http://www.google.com",
+      "address_lines": [
+        "1600 Amphitheatre Parkway",
+        "Mountain View, CA 94043",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "FIPS Crypto Officer",
+      "contact_email": "FIPS-crypto-officer@google.com",
+      "contact_phone": "650-253-0000"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "ECDSA",
+      "EDDSA",
+      "HMAC",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CMAC A7381 Direction - Generation | Key Length - 128, 192, 256 | MAC Length - MAC Length: 128 | Message Length - Message Length: 8-1024 | Increment 8 | SP 800-38B",
+      "AES-CTR A6137 Direction - Decrypt, Encrypt | Key Length - 128, 256 | Payload Length - Payload Length: 128 | Supports Counter larger than maximum value | - No | Incremental Counter - Yes | Counter Tests Performed - Yes | SP 800-38A",
+      "AES-ECB A6137 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-GCM A6137 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.1 | Key Length - 128, 256 | Tag Length - 128 | IV Length - IV Length: 96, 128 | Payload Length - Payload Length: 128, 192 | 256, 384, 512, 640, 1024, 2048, 4096, 65536 | AAD Length - AAD Length: 128, 256, 512 | 1024, 65536 | SP 800-38D",
+      "AES-GMAC A6137 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.1 | Key Length - 128, 256 | Tag Length - 128 | IV Length - IV Length: 96, 128 | AAD Length - AAD Length: 128, 192, 256 | 384, 512, 640, 768, 896, 1024, 1152, 1280 | 1408, 1536, 1664, 2048, 4096, 8192, 16384 | 32768, 65536 | SP 800-38D",
+      "AES-XTS Testing | Revision 2.0 | A6137 Direction - Decrypt, Encrypt | Key Length - 128, 256 | Payload Length - Payload Length: 128-32832 | Increment 8 | Tweak Mode - Hex | Data Unit Length Matches Payload Length - | Yes | SP 800-38E",
+      "ECDSA SigGen | (FIPS186-5) | A8016 Curve - P-384",
+      "Hash Algorithm - SHA2-384 | Component - Yes | FIPS 186-5",
+      "HMAC-SHA-1 A6137 MAC - MAC: 160 | Key Length - Key Length: 512 | FIPS 198-1",
+      "HMAC-SHA2-224 A6137 MAC - MAC: 224 | Key Length - Key Length: 512 | FIPS 198-1 | Google LLC 2026 Page 11 of 32 | Public Material – May be reproduced only in its original entirety (without revision).",
+      "HMAC-SHA2-256 A6137 MAC - MAC: 256 | Key Length - Key Length: 512 | FIPS 198-1",
+      "HMAC-SHA2-384 A6137 MAC - MAC: 384 | Key Length - Key Length: 1024 | FIPS 198-1",
+      "HMAC-SHA2-512 A6137 MAC - MAC: 512 | Key Length - Key Length: 1024 | FIPS 198-1",
+      "HMAC-SHA3-224 A6137 MAC - MAC: 224 | Key Length - Key Length: 1152 | FIPS 198-1",
+      "HMAC-SHA3-256 A6137 MAC - MAC: 256 | Key Length - Key Length: 1088 | FIPS 198-1",
+      "HMAC-SHA3-384 A6137 MAC - MAC: 384 | Key Length - Key Length: 832 | FIPS 198-1",
+      "HMAC-SHA3-512 A6137 MAC - MAC: 512 | Key Length - Key Length: 576 | FIPS 198-1",
+      "RSA Decryption | Primitive Sp800-",
+      "56Br2 (CVL) | A8016 Modulo - 3072 | Key Format - Standard | Public Exponent Mode - random | SP 800-56B | Rev. 2",
+      "SHA-1 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 180-4",
+      "SHA2-224 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 180-4",
+      "SHA2-256 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 180-4",
+      "SHA2-384 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 180-4",
+      "SHA2-512 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 180-4",
+      "SHA3-224 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 202",
+      "SHA3-256 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 202",
+      "SHA3-384 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 202",
+      "SHA3-512 A6137 Message Length - Message Length: 128- | 65408 Increment 32 | FIPS 202 | Google LLC 2026 Page 12 of 32 | Public Material – May be reproduced only in its original entirety (without revision). | Name Caveat Use and Function | Snappy No Security Claimed Compression Algorithm | zStandard No Security Claimed Compression Algorithm | CRC No Security Claimed Cyclic Redundancy Check",
+      "RSA | primitives",
+      "RSA signature generation/verification/encrypt/decrypt (DPA-resistant | implementation)",
+      "ECDSA | primitives",
+      "ECDSA verification (signature verification) and ECDSA signature | generation/verification (DPA-resistant implementation)",
+      "EdDSA | primitives",
+      "EdDSA signature generation/verification"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5593.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 7,
+      "detailed_algorithm_count": 34,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5593.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

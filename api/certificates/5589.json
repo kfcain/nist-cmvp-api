@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
+  },
+  "certificate": {
+    "certificate_number": "5589",
+    "dataset": "active",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
+    "vendor_name": "Geotab Inc.",
+    "module_name": "Geotab Cryptographic Module",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Firmware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/16/2026",
+    "validation_dates": [
+      "11/16/2026"
+    ],
+    "sunset_date": "11/15/2031",
+    "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "description": "The Geotab Cryptographic module is classified as Level 1 Firmware Module as per FIPS-140-3 guidelines executing within a non-modifiable operational environment. The module operates within a single-chip standalone module embodiment. The physical cryptographic boundary is a single-chip microcontroller which runs a modifiable operating environment such as a real-time operating system. The module is bundled with the firmware image used by the physical microcontrollers. The module performs no communication other than with the calling application via well-defined APIs that invoke the module.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/16/2026",
+        "type": "Initial",
+        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+      }
+    ],
+    "vendor": {
+      "name": "Geotab Inc.",
+      "website_url": "http://www.geotab.com",
+      "address_lines": [
+        "2440 Winston Park Drive",
+        "Oakville, Ontario L6H 7V2",
+        "Canada"
+      ],
+      "country": "Canada",
+      "contact_name": "Matthew Roffel",
+      "contact_email": "embeddedsecurity@geotab.com",
+      "contact_phone": "416-434-4309"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "HMAC",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A4203 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A",
+      "HMAC DRBG A4203 Prediction Resistance - No | Supports Reseed - No",
+      "Mode - SHA2-256 | Entropy Input - Entropy Input: 256 | Nonce - Nonce: 128 | Personalization String Length - | Personalization String Length: 0 | Additional Input - Additional Input: 0 | Returned Bits - 256 | SP 800-90A | Rev. 1",
+      "HMAC-SHA2-256 A4203 MAC - MAC: 256 | Key Length - Key Length: 256 | FIPS 198-1",
+      "RSA SigVer | (FIPS186-5) | A4203 Hash Pair -",
+      "Hash Algorithm - SHA2-256 | Modulo - 2048 | Signature Type - pkcs1v1.5 | FIPS 186-5 | ® denotes a trademark of Geotab Inc., which may be registered in certain countries | This document may freely be reproduced and distributed in its entirety. | Fixed Public Exponent - 010001 | Public Exponent Mode - fixed",
+      "SHA2-256 A4203 Message Length - Message Length: 0- | 51200 Increment 8",
+      "Function - SHA2 | FIPS 180-4 | Note: Only the algorithms specified in the table above are supported by the module in approved | mode of operation | Name Properties Implementation Reference | CKG Key Type:Symmetric N/A SP 800-133r2 Sections 4, Example 1 | Non-Approved security functions | The module does not support any of the following | “ | \"Non-Approved Algorithms Allowed in the Approved Mode of Operation with No Security Claimed\" | “ | N/A for this module. | N/A for this module. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 5,
+      "detailed_algorithm_count": 8,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

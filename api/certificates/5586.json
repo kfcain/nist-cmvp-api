@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586"
   },
   "certificate": {
     "certificate_number": "5586",
     "dataset": "active",
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5586.pdf",
@@ -60,6 +60,18 @@
       "contact_name": "OpenSSL Corporation",
       "contact_email": "corporation@openssl.org",
       "contact_phone": "877-673-6775"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5586.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 17,
+      "detailed_algorithm_count": 159
     },
     "algorithms": [
       "AES",
@@ -240,25 +252,6 @@
       "AES GCM encryption with | external IV | Encryption",
       "ML-KEM encapsulation | with user-provided | randomness | Key Encapsulation",
       "FIPS 186-2 RSA SigGen Provides < 112 bits of security, RSA signature generation per | FIPS 186-2"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5586.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 17,
-      "detailed_algorithm_count": 159,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5586.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

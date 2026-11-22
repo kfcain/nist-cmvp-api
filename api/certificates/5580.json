@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5580"
   },
   "certificate": {
     "certificate_number": "5580",
     "dataset": "active",
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5580",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5580",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5580.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Geetha Naik",
       "contact_email": "certs-team@hpe.com",
       "contact_phone": "408-745-2000"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5580.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 12,
+      "detailed_algorithm_count": 59
     },
     "algorithms": [
       "AES",
@@ -133,25 +145,6 @@
       "SHA2-512 A6929 Message Length - Message Length: 0-65536 Increment | 8 | FIPS 180-4",
       "SHA2-512 A6930 Message Length - Message Length: 0-65536 Increment | 8 | FIPS 180-4",
       "SHA2-512 A6931 Message Length - Message Length: 0-65536 Increment | 8 | FIPS 180-4 | Name Properties Implementation Reference | CKG - | OpenSSL | Key | Type:Asymmetric | Junos 24.2R2 - | openSSL | SP 800-133 Rev.2 Section 4 example 1 - Using the | Output of a Random Bit Generator | N/A for this module. | N/A for this module. | HPE Juniper Networking Non-Proprietary FIPS 140-3 Security Policy | N/A for this module. | Legacy Usage - The module supports the following implementations for legacy use/support per | NIST SP 800-131Ar2"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5580.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 12,
-      "detailed_algorithm_count": 59,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5580.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

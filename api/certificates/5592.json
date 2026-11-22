@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5592"
+  },
+  "certificate": {
+    "certificate_number": "5592",
+    "dataset": "active",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5592",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5592",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5592.pdf",
+    "vendor_name": "Zimperium, Inc.",
+    "module_name": "Zimperium zKeyBox white-box cryptography library",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Software",
+    "embodiment": "MultiChipStand",
+    "overall_level": 1,
+    "validation_date": "11/17/2026",
+    "validation_dates": [
+      "11/17/2026"
+    ],
+    "sunset_date": "11/16/2031",
+    "caveat": "No assurance of the minimum strength of generated SSPs (e.g., keys). No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "Zimperium zKeyBox whitebox cryptography library is a C/C++ library that provides cryptographic algorithms. zKeyBox's unique white-box implementation is specifically designed to hide and protect cryptographic keys at all times. It allows safe deployment in insecure environments.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5592.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/17/2026",
+        "type": "Initial",
+        "lab": "Acumen Security"
+      }
+    ],
+    "vendor": {
+      "name": "Zimperium, Inc.",
+      "website_url": "http://www.zimperium.com",
+      "address_lines": [
+        "4055 Valley View Lane",
+        "Ste# 300",
+        "Dallas, TX 75244",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Atis Straujums",
+      "contact_email": "atis.straujums@zimperium.com",
+      "contact_phone": "37129418149"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A4111 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CCM A4111 Key Length - 128, 192, 256 | Tag Length - 112, 128, 32, 48, 64, 80 | 96 | IV Length - IV Length: 56, 64, 72, 80 | 88, 96, 104 | Payload Length - Payload Length: 0- | 256 Increment 8 | AAD Length - AAD Length: 0-524288 | Increment 8 | SP 800-38C",
+      "AES-CMAC A4111 Direction - Generation, Verification | Key Length - 128, 192, 256 | MAC Length - MAC Length: 128 | Message Length - Message Length: 0- | 65536 Increment 8 | SP 800-38B",
+      "AES-CMAC A4112 Direction - Generation, Verification | Key Length - 128, 192, 256 | MAC Length - MAC Length: 128 | Message Length - Message Length: 0- | 65536 Increment 8 | SP 800-38B",
+      "AES-CTR A4111 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length: 8- | 128 Increment 8 | Supports Counter larger than | maximum value - Yes | Incremental Counter - Yes | Counter Tests Performed - Yes | SP 800-38A",
+      "AES-ECB A4111 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-ECB A4112 Direction - Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-ECB A4113 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-GCM A4111 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.2 | Key Length - 128, 192, 256 | Tag Length - 104, 112, 120, 128, 32 | 64, 96 | SP 800-38D | modification. | IV Length - IV Length: 96 | Payload Length - Payload Length: 0- | 65536 Increment 8 | AAD Length - AAD Length: 0-65536 | Increment 256",
+      "AES-GMAC A4111 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.2 | Key Length - 128, 192, 256 | Tag Length - 104, 112, 120, 128, 32 | 64, 96 | IV Length - IV Length: 96 | AAD Length - AAD Length: 256-65536 | Increment 256 | SP 800-38D",
+      "AES-KW A4111 Direction - Decrypt, Encrypt | Cipher - Cipher | Key Length - 128, 192, 256 | Payload Length - Payload Length: 128- | 4096 Increment 64 | SP 800-38F",
+      "ECDSA SigGen | (FIPS186-4) | A4111 Component - No | Curve - P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-",
+      "256, SHA2-384, SHA2-512 | FIPS 186-4",
+      "Hash DRBG A4111 Prediction Resistance - No | Supports Reseed - Yes",
+      "Mode - SHA2-256 | Entropy Input - Entropy Input: 256-512 | Increment 8 | Nonce - Nonce: 128-256 Increment 8 | Personalization String Length - | Personalization String Length: 0-256 | Increment 8 | Additional Input - Additional Input: 0 | Returned Bits - 256 | SP 800-90A | Rev. 1",
+      "HMAC-SHA2-224 A4111 MAC - MAC: 32-224 Increment 8 | Key Length - Key Length: 8-4096 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-256 A4111 MAC - MAC: 32-256 Increment 8 | Key Length - Key Length: 8-4096 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-384 A4111 MAC - MAC: 32-384 Increment 8 | Key Length - Key Length: 8-4096 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-512 A4111 MAC - MAC: 32-512 Increment 8 | Key Length - Key Length: 8-4096 | Increment 8 | FIPS 198-1 | modification.",
+      "KAS-ECC CDH- | Component SP800-",
+      "56Ar3 (CVL) | A4111 Curve - P-224, P-256, P-384, P-521 SP 800-56A | Rev. 3",
+      "KDF SP800-108 A4111 KDF Mode - Counter | MAC Mode - CMAC-AES128 | Supported Lengths - Supported | Lengths: 128-4096 Increment 128 | Fixed Data Order - Before Fixed Data | Counter Length - 8 | Supports Empty IV - No | Requires Empty IV - No | Custom Key In Length - 0 | SP 800-108 | Rev. 1",
+      "RSA SigGen (FIPS186- | 4) | A4111 Signature Type - PKCS 1.5, PKCSPSS | Modulo - 2048, 3072, 4096 | Hash Pair -",
+      "Hash Algorithm - SHA2-224 | FIPS 186-4",
+      "SHA2-224 A4111 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-224 A4112 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-256 A4111 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-256 A4112 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-384 A4111 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-384 A4112 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-512 A4111 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-512 A4112 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4 | Name Properties Implementation Reference | CKG Key | Type:Symmetric | N/A NIST SP 800-133 Rev. 2 (Section 4, Ex. 1) | Generation of Symmetric Keys | N/A for this module. | modification. | N/A for this module. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5592.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 9,
+      "detailed_algorithm_count": 33,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5592.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

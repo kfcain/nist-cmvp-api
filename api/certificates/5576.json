@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5576"
   },
   "certificate": {
     "certificate_number": "5576",
     "dataset": "active",
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5576",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5576",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Qualcomm FIPS 140 officers",
       "contact_email": "fips140officers@qti.qualcomm.com",
       "contact_phone": "000-000-0000"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 10,
+      "detailed_algorithm_count": 48
     },
     "algorithms": [
       "AES",
@@ -120,25 +132,6 @@
       "RSA (1024 bit modulus) Key Pair Generation, Signature Generation | Ed25519 (not CAVP tested) Key Pair Generation, Signature Generation, Signature | Verification",
       "ECDH (no key assurances) Shared Secret Computation",
       "HKDF Key Derivation"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 10,
-      "detailed_algorithm_count": 48,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5576.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

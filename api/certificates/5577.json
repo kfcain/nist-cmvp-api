@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5577"
   },
   "certificate": {
     "certificate_number": "5577",
     "dataset": "active",
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5577",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5577",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
@@ -61,6 +61,18 @@
       "contact_email": "contact@rigsec.com",
       "contact_phone": null
     },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 8,
+      "detailed_algorithm_count": 15
+    },
     "algorithms": [
       "AES",
       "DRBG",
@@ -87,25 +99,6 @@
       "SHA2-256 A2749 - FIPS 180-4",
       "SHA2-256 A2750 - FIPS 180-4 | Name Properties Implementation Reference | CKG1 Key Type:Asymmetric and | Symmetric | N/A SP800-133rev2 Section 4 | Example 1 and IG D.H | N/A for this module. | ECDSA_secp256k1 Signature Algorithms of Blockchain | ed25519 Signature Algorithms of Blockchain | ripmd160 Message Digest algorithm of Blockchain",
       "sha3-256 (FIPS | 202) | Message Digest algorithm of Blockchain | SM2 Chinese Elliptic Curve Digital Signature Algorithm (asymmetric | encryption/decryption, key agreement, signature | generation/verification) | SM3 Chinese Message Digest Algorithm (message digest) | SM4 Chinese Block Cipher Symmetric Algorithm (symmetric | encryption/decryption) | sr25519 Signature Algorithms of Blockchain"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 8,
-      "detailed_algorithm_count": 15,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5577.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

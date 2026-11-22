@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5085"
   },
@@ -24,7 +24,7 @@
     "description": "The AMD ASP Cryptographic CoProcessor cryptographic module defined as a sub-chip hardware module in a single chip embodiment, with hardware and firmware components implementing general purpose cryptographic algorithms.",
     "embodiment": "Single Chip",
     "firmware_versions": null,
-    "generated_at": "2026-11-15T08:41:45.030626Z",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
     "hardware_versions": null,
     "module_name": "AMD ASP Cryptographic CoProcessor (\"Turin\")",
     "module_type": "Hardware",

@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T08:41:45.030626Z",
-    "total_modules": 748,
-    "total_historical_modules": 4820,
-    "total_modules_in_process": 180,
-    "total_certificates_with_algorithms": 1950,
-    "total_certificate_details": 5568,
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "total_modules": 758,
+    "total_historical_modules": 4822,
+    "total_modules_in_process": 174,
+    "total_certificates_with_algorithms": 1962,
+    "total_certificate_details": 5580,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,37 +13,37 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 730,
-        "html_refreshed": 24,
+        "html_reused": 744,
+        "html_refreshed": 21,
         "html_failed": 0,
-        "pdf_reused": 730,
-        "pdf_refreshed": 18,
+        "pdf_reused": 745,
+        "pdf_refreshed": 13,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 730,
-        "algorithm_successes": 598,
+        "algorithm_cache_hits": 745,
+        "algorithm_successes": 609,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 18,
+        "algorithm_source_crawl4ai": 13,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 6
+        "certificates_deferred": 7
       },
       "historical": {
-        "html_reused": 4811,
-        "html_refreshed": 10,
+        "html_reused": 4819,
+        "html_refreshed": 4,
         "html_failed": 0,
-        "pdf_reused": 4820,
-        "pdf_refreshed": 0,
+        "pdf_reused": 4821,
+        "pdf_refreshed": 1,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4820,
-        "algorithm_successes": 1352,
+        "algorithm_cache_hits": 4821,
+        "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 0,
+        "algorithm_source_crawl4ai": 1,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,23 +51,23 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5541,
-        "html_refreshed": 34,
+        "html_reused": 5563,
+        "html_refreshed": 25,
         "html_failed": 0,
-        "pdf_reused": 5550,
-        "pdf_refreshed": 18,
+        "pdf_reused": 5566,
+        "pdf_refreshed": 14,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5550,
-        "algorithm_successes": 1950,
+        "algorithm_cache_hits": 5566,
+        "algorithm_successes": 1962,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 18,
+        "algorithm_source_crawl4ai": 14,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 7
+        "certificates_deferred": 8
       },
       "concurrency": {
         "certificate_fetch": 8,
@@ -78,8 +78,41 @@
     "version": "3.0"
   },
   "max_runs": 26,
-  "total_runs": 18,
+  "total_runs": 19,
   "runs": [
+    {
+      "generated_at": "2026-11-22T09:10:38.431677Z",
+      "added_active": [
+        "4860",
+        "5587",
+        "5588",
+        "5589",
+        "5591",
+        "5592",
+        "5593",
+        "5594",
+        "5595",
+        "5596",
+        "5597",
+        "5598",
+        "5599"
+      ],
+      "added_historical": [
+        "4882",
+        "4883",
+        "4897"
+      ],
+      "removed": [],
+      "changed": [
+        "5474"
+      ],
+      "counts": {
+        "added_active": 13,
+        "added_historical": 3,
+        "removed": 0,
+        "changed": 1
+      }
+    },
     {
       "generated_at": "2026-11-15T08:41:45.030626Z",
       "added_active": [

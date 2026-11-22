@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5587"
+  },
+  "certificate": {
+    "certificate_number": "5587",
+    "dataset": "active",
+    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5587",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5587",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
+    "vendor_name": "PQShield Ltd.",
+    "module_name": "PQCryptoLib-Core",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Software",
+    "embodiment": "MultiChipStand",
+    "overall_level": 1,
+    "validation_date": "11/16/2026",
+    "validation_dates": [
+      "11/16/2026"
+    ],
+    "sunset_date": "11/15/2031",
+    "caveat": "The module generates SSPs whose strengths are modified by available entropy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, , or of SSPs established with externally loaded SSPs.",
+    "description": "PQCryptoLib-Core is a general-purpose cryptographic library supporting traditional and post-quantum algorithms, designed for portability and integration into a wide range of OS-based computing platforms.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/16/2026",
+        "type": "Initial",
+        "lab": "Lightship Security, Inc."
+      }
+    ],
+    "vendor": {
+      "name": "PQShield Ltd.",
+      "website_url": "https://pqshield.com/",
+      "address_lines": [
+        "Prama House",
+        "267 Banbury Road",
+        "Oxford, Oxfordshire OX2 7HT",
+        "UK"
+      ],
+      "country": "UK",
+      "contact_name": "Certifications",
+      "contact_email": "certifications@pqshield.com",
+      "contact_phone": "000-000-0000"
+    },
+    "algorithms": [
+      "CVL",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "ML-DSA",
+      "ML-KEM",
+      "SHA",
+      "TLS"
+    ],
+    "algorithms_detailed": [
+      "ECDSA KeyGen | (FIPS186-5) | A7693 Curve - P-256 | Secret Generation Mode - testing candidates | FIPS 186-5",
+      "ECDSA SigGen | (FIPS186-5) | A7693 Curve - P-256",
+      "Hash Algorithm - SHA2-256 | FIPS 186-5",
+      "ECDSA SigVer A7693 Curve - P-256 FIPS 186-5 | Non-Proprietary | PQShield",
+      "(FIPS186-5) Hash Algorithm - SHA2-256",
+      "Hash DRBG A7693 Prediction Resistance - No | Supports Reseed - Yes",
+      "Mode - SHA2-256 | Entropy Input - Entropy Input: 256-2048 Increment 8 | Nonce - Nonce: 128-2048 Increment 8 | Personalization String Length - Personalization String | Length: 0-2048 Increment 8 | Additional Input - Additional Input: 0-2048 Increment | 8 | Returned Bits - 4096 | SP 800-90A | Rev. 1",
+      "HMAC-SHA2- | 224 | A7693 MAC - MAC: 32-224 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA2- | 256 | A7693 MAC - MAC: 32-256 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA2- | 384 | A7693 MAC - MAC: 32-384 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA2- | 512 | A7693 MAC - MAC: 32-512 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA3- | 224 | A7693 MAC - MAC: 32-224 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA3- | 256 | A7693 MAC - MAC: 32-256 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA3- | 384 | A7693 MAC - MAC: 32-384 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "HMAC-SHA3- | 512 | A7693 MAC - MAC: 32-512 Increment 8 | Key Length - Key Length: 112-524288 Increment 8 | Message Length - Message Length: 0-4096 Increment | 8 | FIPS 198-1",
+      "KAS-ECC-SSC | Sp800-56Ar3 | A7693 Domain Parameter Generation Methods - P-256 | Scheme - | ephemeralUnified - | KAS Role - initiator, responder | SP 800-56A | Rev. 3 | Non-Proprietary | PQShield",
+      "KDA HKDF | SP800-56Cr2 | A7693 Fixed Info Pattern - uPartyInfo||vPartyInfo||l | Fixed Info Encoding - concatenation | Derived Key Length - 1024 | Shared Secret Length - Shared Secret Length: 224- | 65336 Increment 8 | HMAC Algorithm - SHA2-224, SHA2-256, SHA2-384",
+      "SHA2-512, SHA3-224, SHA3-256, SHA3-384, SHA3-512 | Perform Multiple Expansion Tests - Yes",
+      "Uses Hybrid Shared Secret - Yes",
+      "Auxiliary Shared Secret Length - Auxiliary Shared | Secret Length: 112-65336 Increment 8 | SP 800-56C | Rev. 2",
+      "KDA TwoStep | SP800-56Cr2 | A7693 MAC Salting Methods - default, random | Fixed Info Pattern - uPartyInfo||vPartyInfo||l | Fixed Info Encoding - concatenation",
+      "KDF Mode - feedback",
+      "MAC Modes - HMAC-SHA2-224, HMAC-SHA2-256",
+      "HMAC-SHA2-384, HMAC-SHA2-512, HMAC-SHA3-224",
+      "HMAC-SHA3-256, HMAC-SHA3-384, HMAC-SHA3-512 | Fixed Data Order - afterFixedData | Counter Lengths - 8",
+      "The KDF supports an empty IV - No",
+      "The KDF requires an empty IV - No | Supported Lengths - Supported Lengths: 8-4096 | Increment 8 | Derived Key Length - 2048 | Shared Secret Length - Shared Secret Length: 224- | 65336 Increment 8 | Perform Multiple Expansion Tests - Yes",
+      "KDF SP800-108 A7693 KDF Mode - Feedback",
+      "MAC Mode - HMAC-SHA2-224, HMAC-SHA2-256, HMAC-",
+      "SHA2-384, HMAC-SHA2-512, HMAC-SHA3-224, HMAC-",
+      "SHA3-256, HMAC-SHA3-384, HMAC-SHA3-512 | Supported Lengths - Supported Lengths: 8-4096 | Increment 8 | Fixed Data Order - After Fixed Data, none | Counter Length - 0, 8 | Supports Empty IV - Yes | Custom Key In Length - 224 | SP 800-108 | Rev. 1",
+      "ML-DSA KeyGen A7693 Parameter Sets - ML-DSA-44, ML-DSA-65, ML-DSA-87 FIPS 204",
+      "ML-DSA SigGen A7693 Signature Interfaces - internal | Deterministic - Yes | External Mu - No",
+      "Parameter Sets - ML-DSA-44, ML-DSA-65, ML-DSA-87 | Message Length - Message Length: 8-65536 | Increment 8 | FIPS 204",
+      "ML-DSA SigVer A7693 Signature Interfaces - internal | External Mu - No | FIPS 204 | Non-Proprietary | PQShield",
+      "Parameter Sets - ML-DSA-44, ML-DSA-65, ML-DSA-87 | Message Length - Message Length: 8-65536 | Increment 8",
+      "ML-KEM | EncapDecap",
+      "A7693 Parameter Sets - ML-KEM-1024, ML-KEM-512, ML-KEM- | 768 | Functions - Decapsulation, Decapsulation Key Check | Encapsulation, Encapsulation Key Check | FIPS 203",
+      "ML-KEM | KeyGen",
+      "A7693 Parameter Sets - ML-KEM-1024, ML-KEM-512, ML-KEM- | 768 | FIPS 203",
+      "SHA2-224 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 180-4",
+      "SHA2-256 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 180-4",
+      "SHA2-384 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 180-4",
+      "SHA2-512 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 180-4",
+      "SHA3-224 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 202",
+      "SHA3-256 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 202",
+      "SHA3-384 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 202",
+      "SHA3-512 A7693 Message Length - Message Length: 0-65536 | Increment 8 | Large Message Sizes - 1, 2, 4, 8 | FIPS 202",
+      "SHAKE-128 A7693 Supports Bit-Oriented Messages - No | Supports Empty Message - Yes | Supports Bit-Oriented Output - No | Output Length - Output Length: 16-65536 Increment 8 | FIPS 202",
+      "SHAKE-256 A7693 Supports Bit-Oriented Messages - No | Supports Empty Message - Yes | Supports Bit-Oriented Output - No | Output Length - Output Length: 16-65536 Increment 8 | FIPS 202",
+      "TLS v1.3 KDF",
+      "(CVL)",
+      "A7693 HMAC Algorithm - SHA2-256, SHA2-384",
+      "KDF Running Modes - DHE, PSK-DHE | SP 800-135 | Rev. 1 | Non-Proprietary | PQShield | 2.5.2 Vendor-Affirmed Algorithms | Name Properties Implementation Reference | CKG Key type:Symmetric and asymmetric N/A SP 800-133r2 section 4 | NOTE: The Module does not implement any Non-Approved Algorithms. | Non-Proprietary | PQShield"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 10,
+      "detailed_algorithm_count": 54,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}
