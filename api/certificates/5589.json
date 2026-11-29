@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
   },
   "certificate": {
     "certificate_number": "5589",
     "dataset": "active",
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
@@ -58,6 +58,18 @@
       "contact_email": "embeddedsecurity@geotab.com",
       "contact_phone": "416-434-4309"
     },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 5,
+      "detailed_algorithm_count": 8
+    },
     "algorithms": [
       "AES",
       "DRBG",
@@ -74,25 +86,6 @@
       "Hash Algorithm - SHA2-256 | Modulo - 2048 | Signature Type - pkcs1v1.5 | FIPS 186-5 | ® denotes a trademark of Geotab Inc., which may be registered in certain countries | This document may freely be reproduced and distributed in its entirety. | Fixed Public Exponent - 010001 | Public Exponent Mode - fixed",
       "SHA2-256 A4203 Message Length - Message Length: 0- | 51200 Increment 8",
       "Function - SHA2 | FIPS 180-4 | Note: Only the algorithms specified in the table above are supported by the module in approved | mode of operation | Name Properties Implementation Reference | CKG Key Type:Symmetric N/A SP 800-133r2 Sections 4, Example 1 | Non-Approved security functions | The module does not support any of the following | “ | \"Non-Approved Algorithms Allowed in the Approved Mode of Operation with No Security Claimed\" | “ | N/A for this module. | N/A for this module. | N/A for this module."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 5,
-      "detailed_algorithm_count": 8,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

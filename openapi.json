@@ -187,7 +187,7 @@
         "operationId": "getModules",
         "responses": {
           "200": {
-            "description": "Currently 758 active validated modules with enriched details",
+            "description": "Currently 764 active validated modules with enriched details",
             "content": {
               "application/json": {
                 "schema": {
@@ -223,7 +223,7 @@
         "operationId": "getModulesInProcess",
         "responses": {
           "200": {
-            "description": "Currently 174 modules in process",
+            "description": "Currently 172 modules in process",
             "content": {
               "application/json": {
                 "schema": {
@@ -312,11 +312,11 @@
           "generated_at": {
             "type": "string",
             "format": "date-time",
-            "example": "2026-11-22T09:10:38.431677Z"
+            "example": "2026-11-29T09:42:24.301687Z"
           },
           "total_modules": {
             "type": "integer",
-            "example": 758
+            "example": 764
           },
           "total_historical_modules": {
             "type": "integer",
@@ -324,15 +324,15 @@
           },
           "total_modules_in_process": {
             "type": "integer",
-            "example": 174
+            "example": 172
           },
           "total_certificates_with_algorithms": {
             "type": "integer",
-            "example": 1962
+            "example": 1968
           },
           "total_certificate_details": {
             "type": "integer",
-            "example": 5580
+            "example": 5586
           },
           "source": {
             "type": "string",
@@ -370,39 +370,39 @@
         "properties": {
           "Certificate Number_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5599"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
           },
           "Certificate Number": {
             "type": "string",
-            "example": "5599"
+            "example": "5605"
           },
           "Vendor Name": {
             "type": "string",
-            "example": "Honeywell International Inc."
+            "example": "Google, LLC"
           },
           "Module Name": {
             "type": "string",
-            "example": "Qualcomm® Pseudo Random Number Generator"
+            "example": "Look-aside Cryptography and Compression Engine (LCE)"
           },
           "Module Type": {
             "type": "string",
-            "example": "Firmware-hybrid"
+            "example": "Hardware"
           },
           "Validation Date": {
             "type": "string",
-            "example": "11/20/2026"
+            "example": "11/26/2026"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5599.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5599"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
           },
           "module_name": {
             "type": "string",
-            "example": "Qualcomm® Pseudo Random Number Generator"
+            "example": "Look-aside Cryptography and Compression Engine (LCE)"
           },
           "standard": {
             "type": "string",
@@ -414,7 +414,7 @@
           },
           "sunset_date": {
             "type": "string",
-            "example": "7/21/2029"
+            "example": "11/25/2031"
           },
           "overall_level": {
             "type": "integer",
@@ -422,11 +422,11 @@
           },
           "caveat": {
             "type": "string",
-            "example": "The module generates random strings whose strengths are modified by available entropy."
+            "example": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #5550 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
           },
           "module_type": {
             "type": "string",
-            "example": "Firmware-hybrid"
+            "example": "Hardware"
           },
           "embodiment": {
             "type": "string",
@@ -434,7 +434,7 @@
           },
           "description": {
             "type": "string",
-            "example": "Qualcomm® Pseudo Random Number Generator is a hardware random number generator that provides cryptographic functions through on-chip entropy sources and hash based DRBG."
+            "example": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes."
           },
           "algorithms": {
             "type": "array",
@@ -442,8 +442,9 @@
               "type": "string"
             },
             "example": [
-              "DRBG",
-              "SHA"
+              "AES",
+              "ECDSA",
+              "EDDSA"
             ]
           },
           "algorithms_detailed": {
@@ -452,9 +453,9 @@
               "type": "string"
             },
             "example": [
-              "Hash DRBG A2753 Prediction Resistance - No",
-              "Mode - SHA2-256 | SP 800-90A Rev. 1",
-              "SHA2-256 A2753 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4"
+              "AES-CMAC A7461 Direction - Generation | Key Length - 128, 192, 256 | SP 800- | 38B",
+              "AES-CTR A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
+              "AES-ECB A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A"
             ]
           },
           "algorithm_extraction": {
@@ -879,7 +880,7 @@
         "properties": {
           "certificate_number": {
             "type": "string",
-            "example": "5574"
+            "example": "5589"
           },
           "dataset": {
             "type": "string",
@@ -887,27 +888,27 @@
           },
           "generated_at": {
             "type": "string",
-            "example": "2026-11-22T09:10:38.431677Z"
+            "example": "2026-11-29T09:42:24.301687Z"
           },
           "nist_page_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5574"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5574"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5574.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf"
           },
           "vendor_name": {
             "type": "string",
-            "example": "Oracle Corporation"
+            "example": "Geotab Inc."
           },
           "module_name": {
             "type": "string",
-            "example": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module"
+            "example": "Geotab Cryptographic Module"
           },
           "standard": {
             "type": "string",
@@ -919,11 +920,11 @@
           },
           "module_type": {
             "type": "string",
-            "example": "Software"
+            "example": "Firmware"
           },
           "embodiment": {
             "type": "string",
-            "example": "MultiChipStand"
+            "example": "SingleChip"
           },
           "overall_level": {
             "type": "integer",
@@ -931,7 +932,7 @@
           },
           "validation_date": {
             "type": "string",
-            "example": "11/9/2026"
+            "example": "11/16/2026"
           },
           "validation_dates": {
             "type": "array",
@@ -939,20 +940,20 @@
               "type": "string"
             },
             "example": [
-              "11/9/2026"
+              "11/16/2026"
             ]
           },
           "sunset_date": {
             "type": "string",
-            "example": "7/24/2029"
+            "example": "11/15/2031"
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode. When installed, initialized and configured as specified in section 11 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
+            "example": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
           },
           "description": {
             "type": "string",
-            "example": "Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) API provides a C language API for use by other (kernel space and user space) processes that require cryptographic functionality"
+            "example": "The Geotab Cryptographic module is classified as Level 1 Firmware Module as per FIPS-140-3 guidelines executing within a non-modifiable operational environment. The module operates within a single-chip standalone module embodiment. The physical cryptographic boundary is a single-chip microcontroller which runs a modifiable operating environment such as a real-time operating system. The module is bundled with the firmware image used by the physical microcontrollers. The module performs no communication other than with the calling application via well-defined APIs that invoke the module."
           },
           "software_versions": {
             "type": "string",
@@ -975,8 +976,8 @@
               "type": "string"
             },
             "example": [
-              "Physical security: N/A",
-              "Non-invasive security: N/A"
+              "Non-invasive security: N/A",
+              "Mitigation of other attacks: N/A"
             ]
           },
           "related_files": {
@@ -1009,7 +1010,7 @@
             "example": [
               "AES",
               "DRBG",
-              "ECDSA"
+              "HMAC"
             ]
           },
           "algorithms_detailed": {
@@ -1018,9 +1019,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CBC A3862, A3869, A3876, A3879, A3889, A3891, A3894 | A4162, A4169, A4176, A4178, A4179, A4183, A4191 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A | Oracle Linux 8 Unbreakable Enterprise Kernel (UEK7) Cryptographic Module and Oracle Linux 9 Unbreakable Enterprise Kernel (UEK7) Cryptographic | Module Security Policy",
-              "AES-CBC-CS3 A3866, A3874, A3884, A3889, A3891, A4166, A4174 | A4176, A4178, A4188 | Direction - decrypt, encrypt | Key Length - 128, 192, 256 | Payload Length - Payload Length | 128-65536 Increment 8 | SP 800-38A",
-              "AES-CCM A3862, A3869, A3879, A3889, A3891, A4176, A4178 | A4183 | Key Length - 128, 192, 256 | Tag Length - 112, 128, 32, 48, 64 | 80, 96 | IV Length - IV Length: 56, 64, 72 | 80, 88, 96, 104 | Payload Length - Payload Length | 0-256 Increment 8 | AAD Length - AAD Length: 0 | 256, 65536 | SP 800-38C"
+              "AES-CBC A4203 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A",
+              "HMAC DRBG A4203 Prediction Resistance - No | Supports Reseed - No",
+              "Mode - SHA2-256 | Entropy Input - Entropy Input: 256 | Nonce - Nonce: 128 | Personalization String Length - | Personalization String Length: 0 | Additional Input - Additional Input: 0 | Returned Bits - 256 | SP 800-90A | Rev. 1"
             ]
           }
         }

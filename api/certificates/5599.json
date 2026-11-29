@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5599"
   },
   "certificate": {
     "certificate_number": "5599",
     "dataset": "active",
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5599",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5599",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5599.pdf",
@@ -60,6 +60,18 @@
       "contact_email": "douglas.hinson@Honeywell.com",
       "contact_phone": "803-835-8180"
     },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5599.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 2,
+      "detailed_algorithm_count": 5
+    },
     "algorithms": [
       "DRBG",
       "SHA"
@@ -70,25 +82,6 @@
       "SHA2-256 A2753 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
       "SHA2-256 A2754 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4",
       "SHA2-256 A3327 Message Length - Message Length: 8-65536 Increment 8 FIPS 180-4 | N/A for this module. | N/A for this module. | N/A for this module. | N/A for this module. | Qualcomm® Pseudo Random Number Generator"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5599.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 2,
-      "detailed_algorithm_count": 5,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5599.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

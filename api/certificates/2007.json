@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/2007"
   },
@@ -24,7 +24,7 @@
     "description": "A digital cinema standalone integrated media block that is compliant with DCI specifications and SMPTE digital cinema standards. The supported features include JPEG2000 decoding, AES decryption, key management, and logging.",
     "embodiment": "Multi-chip embedded",
     "firmware_versions": null,
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "hardware_versions": null,
     "module_name": "Standalone IMB",
     "module_type": "Hardware",

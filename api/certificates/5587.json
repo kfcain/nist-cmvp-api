@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5587"
   },
   "certificate": {
     "certificate_number": "5587",
     "dataset": "active",
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5587",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5587",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
@@ -59,6 +59,18 @@
       "contact_name": "Certifications",
       "contact_email": "certifications@pqshield.com",
       "contact_phone": "000-000-0000"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 10,
+      "detailed_algorithm_count": 54
     },
     "algorithms": [
       "CVL",
@@ -127,25 +139,6 @@
       "(CVL)",
       "A7693 HMAC Algorithm - SHA2-256, SHA2-384",
       "KDF Running Modes - DHE, PSK-DHE | SP 800-135 | Rev. 1 | Non-Proprietary | PQShield | 2.5.2 Vendor-Affirmed Algorithms | Name Properties Implementation Reference | CKG Key type:Symmetric and asymmetric N/A SP 800-133r2 section 4 | NOTE: The Module does not implement any Non-Approved Algorithms. | Non-Proprietary | PQShield"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 10,
-      "detailed_algorithm_count": 54,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5587.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

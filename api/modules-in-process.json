@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
-    "total_modules": 758,
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "total_modules": 764,
     "total_historical_modules": 4822,
-    "total_modules_in_process": 174,
-    "total_certificates_with_algorithms": 1962,
-    "total_certificate_details": 5580,
+    "total_modules_in_process": 172,
+    "total_certificates_with_algorithms": 1968,
+    "total_certificate_details": 5586,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 744,
-        "html_refreshed": 21,
+        "html_reused": 758,
+        "html_refreshed": 13,
         "html_failed": 0,
-        "pdf_reused": 745,
-        "pdf_refreshed": 13,
+        "pdf_reused": 758,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 745,
-        "algorithm_successes": 609,
+        "algorithm_cache_hits": 758,
+        "algorithm_successes": 615,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 13,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,18 +32,18 @@
         "certificates_deferred": 7
       },
       "historical": {
-        "html_reused": 4819,
-        "html_refreshed": 4,
+        "html_reused": 4822,
+        "html_refreshed": 1,
         "html_failed": 0,
-        "pdf_reused": 4821,
-        "pdf_refreshed": 1,
+        "pdf_reused": 4822,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4821,
+        "algorithm_cache_hits": 4822,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 1,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5563,
-        "html_refreshed": 25,
+        "html_reused": 5580,
+        "html_refreshed": 14,
         "html_failed": 0,
-        "pdf_reused": 5566,
-        "pdf_refreshed": 14,
+        "pdf_reused": 5580,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5566,
-        "algorithm_successes": 1962,
+        "algorithm_cache_hits": 5580,
+        "algorithm_successes": 1968,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -97,7 +97,7 @@
       "Vendor Name_url": "#d13532",
       "Vendor Name": "Alibaba Cloud Computing Ltd. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (10/22/2026)"
+      "Status": "Pending Review (11/22/2026)"
     },
     {
       "Module Name": "Schlage Wireless Cryptographic Module",
@@ -153,14 +153,7 @@
       "Vendor Name_url": "#d13591",
       "Vendor Name": "Apple Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (10/26/2026)"
-    },
-    {
-      "Module Name": "Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3]",
-      "Vendor Name_url": "#d13592",
-      "Vendor Name": "Apple Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Review (10/9/2026)"
+      "Status": "Comment Resolution - CMVP (11/25/2026)"
     },
     {
       "Module Name": "Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3]",
@@ -170,11 +163,18 @@
       "Status": "Review (10/16/2026)"
     },
     {
+      "Module Name": "Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3]",
+      "Vendor Name_url": "#d13592",
+      "Vendor Name": "Apple Inc. View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Review (10/9/2026)"
+    },
+    {
       "Module Name": "Apple corecrypto Module OS 26 [Apple silicon, User, Software, SL1]",
       "Vendor Name_url": "#d13590",
       "Vendor Name": "Apple Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (10/26/2026)"
+      "Status": "Comment Resolution - CMVP (11/25/2026)"
     },
     {
       "Module Name": "Mediant 800 Session Border Controller/Media Gateway, Mediant 2600/4000B/9080B Session Border Controllers, and MediaPack 1288 Media Gateway",
@@ -223,7 +223,7 @@
       "Vendor Name_url": "#d13373",
       "Vendor Name": "Blackberry Limited View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/13/2026)"
+      "Status": "Finalization (11/23/2026)"
     },
     {
       "Module Name": "Broadcom PGP Cryptographic Engine (Kernel Mode)",
@@ -286,7 +286,7 @@
       "Vendor Name_url": "#d13797",
       "Vendor Name": "Canonical Ltd. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/19/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "Canonical Ltd. Ubuntu 22.04 Strongswan Cryptographic Module",
@@ -314,14 +314,14 @@
       "Vendor Name_url": "#d13801",
       "Vendor Name": "Check Point Software Technologies View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (10/14/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "Check Point Gaia OS R82.20 Cryptography Module running on Check Point Firewall models MHO140, MHO175, 3920, 3950, 3970, 3980, 9100, 9200, 9300, 9400, 9700, 9800, 19100, 19200, 29100, 29200, 700S, 700M, 7000L, 7000XL, 7000Ultra, and Cloud Firewall and Cloud Management series VM with VMware ESXi 8.0.0",
       "Vendor Name_url": "#d13834",
       "Vendor Name": "Check Point Software Technologies View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (10/14/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "WaveLogic 5 Extreme Encryption Modem",
@@ -342,7 +342,7 @@
       "Vendor Name_url": "#d13231",
       "Vendor Name": "Cisco Systems, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/16/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "Cisco 8800 Series Routers without MACsec",
@@ -398,14 +398,7 @@
       "Vendor Name_url": "#d13751",
       "Vendor Name": "Ctrl IQ, Inc View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (9/1/2026)"
-    },
-    {
-      "Module Name": "Rocky Linux 9 NSS Cryptographic Module",
-      "Vendor Name_url": "#d13542",
-      "Vendor Name": "Ctrl IQ, Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/12/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "Dell BSAFE Crypto Module for C 3.1",
@@ -426,7 +419,7 @@
       "Vendor Name_url": "#d-9000",
       "Vendor Name": "Digital.ai Software, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Review (11/20/2026)"
+      "Status": "Review (11/24/2026)"
     },
     {
       "Module Name": "DINAMO NG Hardware Security Module",
@@ -440,7 +433,7 @@
       "Vendor Name_url": "#d13724",
       "Vendor Name": "Entrust Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (11/13/2026)"
+      "Status": "Comment Resolution - CMVP (11/24/2026)"
     },
     {
       "Module Name": "nShield 5s Hardware Security Module",
@@ -489,7 +482,7 @@
       "Vendor Name_url": "#d13616",
       "Vendor Name": "Fortinet, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (11/20/2026)"
+      "Status": "Pending Review (11/25/2026)"
     },
     {
       "Module Name": "FUJIFILM BI Cryptographic Kernel Module for WRL",
@@ -555,13 +548,6 @@
       "Status": "Review (9/14/2026)"
     },
     {
-      "Module Name": "Look-aside Cryptography and Compression Engine (LCE)",
-      "Vendor Name_url": "#d13498",
-      "Vendor Name": "Google, LLC View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/20/2026)"
-    },
-    {
       "Module Name": "River Cryptographic Module",
       "Vendor Name_url": "#d13424",
       "Vendor Name": "Google, LLC. View Contacts",
@@ -594,7 +580,7 @@
       "Vendor Name_url": "#d13805",
       "Vendor Name": "Hitachi Vantara, Ltd. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/20/2026)"
+      "Status": "Comment Resolution - Lab (11/23/2026)"
     },
     {
       "Module Name": "HP Inc. Linux KCAPI FIPS Module",
@@ -678,7 +664,7 @@
       "Vendor Name_url": "#d13241",
       "Vendor Name": "HPE Juniper Networking View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (11/13/2026)"
+      "Status": "Comment Resolution - CMVP (11/23/2026)"
     },
     {
       "Module Name": "IBM 4770-001 CCA Hardware Security Module",
@@ -814,11 +800,11 @@
       "Status": "Comment Resolution - Lab (11/16/2026)"
     },
     {
-      "Module Name": "Micron® MSA12-P5 Controller Sub Chip Security Subsystem",
-      "Vendor Name_url": "#d13682",
-      "Vendor Name": "Micron Technology, Inc. View Contacts",
+      "Module Name": "DPU FunOS Cryptolib",
+      "Vendor Name_url": "#d13548",
+      "Vendor Name": "Microsoft Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Finalization (11/19/2026)"
+      "Status": "Review (10/28/2026)"
     },
     {
       "Module Name": "SBP Cryptographic Module",
@@ -979,7 +965,7 @@
       "Vendor Name_url": "#d13088",
       "Vendor Name": "Phison Electronics Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/13/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "X5 Postal Security Device (PSD)",
@@ -1003,18 +989,11 @@
       "Status": "Review (9/28/2026)"
     },
     {
-      "Module Name": "Qualcomm® Crypto Engine Core",
-      "Vendor Name_url": "#d13806",
-      "Vendor Name": "Qualcomm Technologies, Inc. View Contacts",
-      "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/19/2026)"
-    },
-    {
       "Module Name": "Qualcomm® Inline Crypto Engine (NVMe)",
       "Vendor Name_url": "#d13849",
       "Vendor Name": "Qualcomm Technologies, Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Review (9/16/2026)"
+      "Status": "Comment Resolution - CMVP (11/25/2026)"
     },
     {
       "Module Name": "Qualcomm® Inline Crypto Engine (UFS)",
@@ -1102,6 +1081,13 @@
     },
     {
       "Module Name": "Samsung TCG Opal SSC Cryptographic Sub-Chip Evan",
+      "Vendor Name_url": "#d13903",
+      "Vendor Name": "Samsung Electronics Co., Ltd. View Contacts",
+      "Standard": "FIPS 140-3",
+      "Status": "Cost Recovery (11/24/2026)"
+    },
+    {
+      "Module Name": "Samsung TCG Opal SSC Cryptographic Sub-Chip Evan",
       "Vendor Name_url": "#d13900",
       "Vendor Name": "Samsung Electronics Co., Ltd. View Contacts",
       "Standard": "FIPS 140-3",
@@ -1119,7 +1105,7 @@
       "Vendor Name_url": "#d13744",
       "Vendor Name": "SAP SE View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (10/21/2026)"
+      "Status": "Comment Resolution - Lab (11/24/2026)"
     },
     {
       "Module Name": "SAP SE Garden Linux OpenSSL Cryptographic Module",
@@ -1140,7 +1126,7 @@
       "Vendor Name_url": "#d13589",
       "Vendor Name": "Silvus Technologies View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - CMVP (11/19/2026)"
+      "Status": "Finalization (11/25/2026)"
     },
     {
       "Module Name": "Silvus Streamcaster Series Mesh SL5200 OEM",
@@ -1185,18 +1171,18 @@
       "Status": "Pending Review (11/25/2025)"
     },
     {
-      "Module Name": "Solidigm™ P5336 SSD (ADP-RRR VE)",
+      "Module Name": "Solidigm™ P5336 SSD",
       "Vendor Name_url": "#d13680",
       "Vendor Name": "Solidigm Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (9/28/2026)"
+      "Status": "Comment Resolution - Lab (11/26/2026)"
     },
     {
-      "Module Name": "Solidigm™ P5430 SSD (ADP-RRR EE)",
+      "Module Name": "Solidigm™ P5430 SSD",
       "Vendor Name_url": "#d13575",
       "Vendor Name": "Solidigm Inc. View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (9/28/2026)"
+      "Status": "Comment Resolution - Lab (11/26/2026)"
     },
     {
       "Module Name": "SonicWall Gen8.2 TZ and NSa Series",
@@ -1231,7 +1217,7 @@
       "Vendor Name_url": "#d13772",
       "Vendor Name": "Thales View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Comment Resolution - Lab (11/13/2026)"
+      "Status": "Comment Resolution - CMVP (11/24/2026)"
     },
     {
       "Module Name": "IDPrime930C/3930C",
@@ -1273,7 +1259,7 @@
       "Vendor Name_url": "#d13890",
       "Vendor Name": "Toshiba Corporation View Contacts",
       "Standard": "FIPS 140-3",
-      "Status": "Pending Resubmission (11/20/2026)"
+      "Status": "Pending Review (11/24/2026)"
     },
     {
       "Module Name": "u.trust Anchor CSe",

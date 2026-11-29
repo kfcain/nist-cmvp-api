@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
-    "total_modules": 758,
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "total_modules": 764,
     "total_historical_modules": 4822,
-    "total_modules_in_process": 174,
-    "total_certificates_with_algorithms": 1962,
-    "total_certificate_details": 5580,
+    "total_modules_in_process": 172,
+    "total_certificates_with_algorithms": 1968,
+    "total_certificate_details": 5586,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 744,
-        "html_refreshed": 21,
+        "html_reused": 758,
+        "html_refreshed": 13,
         "html_failed": 0,
-        "pdf_reused": 745,
-        "pdf_refreshed": 13,
+        "pdf_reused": 758,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 745,
-        "algorithm_successes": 609,
+        "algorithm_cache_hits": 758,
+        "algorithm_successes": 615,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 13,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,18 +32,18 @@
         "certificates_deferred": 7
       },
       "historical": {
-        "html_reused": 4819,
-        "html_refreshed": 4,
+        "html_reused": 4822,
+        "html_refreshed": 1,
         "html_failed": 0,
-        "pdf_reused": 4821,
-        "pdf_refreshed": 1,
+        "pdf_reused": 4822,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4821,
+        "algorithm_cache_hits": 4822,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 1,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5563,
-        "html_refreshed": 25,
+        "html_reused": 5580,
+        "html_refreshed": 14,
         "html_failed": 0,
-        "pdf_reused": 5566,
-        "pdf_refreshed": 14,
+        "pdf_reused": 5580,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5566,
-        "algorithm_successes": 1962,
+        "algorithm_cache_hits": 5580,
+        "algorithm_successes": 1968,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -77,7 +77,7 @@
     },
     "version": "3.0"
   },
-  "total_certificates": 5580,
+  "total_certificates": 5586,
   "certificate_paths": {
     "1": "/api/certificates/1.json",
     "2": "/api/certificates/2.json",
@@ -5658,7 +5658,13 @@
     "5596": "/api/certificates/5596.json",
     "5597": "/api/certificates/5597.json",
     "5598": "/api/certificates/5598.json",
-    "5599": "/api/certificates/5599.json"
+    "5599": "/api/certificates/5599.json",
+    "5600": "/api/certificates/5600.json",
+    "5601": "/api/certificates/5601.json",
+    "5602": "/api/certificates/5602.json",
+    "5603": "/api/certificates/5603.json",
+    "5604": "/api/certificates/5604.json",
+    "5605": "/api/certificates/5605.json"
   },
   "certificates": [
     {
@@ -141079,7 +141085,7 @@
         "SSH"
       ],
       "algorithm_count": 12,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -160669,7 +160675,7 @@
         "SHA"
       ],
       "algorithm_count": 6,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164505,7 +164511,7 @@
         "TLS"
       ],
       "algorithm_count": 10,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164546,7 +164552,7 @@
         "TLS"
       ],
       "algorithm_count": 16,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164576,7 +164582,7 @@
         "SHA"
       ],
       "algorithm_count": 5,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164612,7 +164618,7 @@
         "TLS"
       ],
       "algorithm_count": 11,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164646,7 +164652,7 @@
         "SHA"
       ],
       "algorithm_count": 9,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164678,7 +164684,7 @@
         "SHA"
       ],
       "algorithm_count": 7,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164705,7 +164711,7 @@
         "KDF"
       ],
       "algorithm_count": 2,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164744,7 +164750,7 @@
         "TLS"
       ],
       "algorithm_count": 14,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164783,7 +164789,7 @@
         "TLS"
       ],
       "algorithm_count": 14,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164817,7 +164823,7 @@
         "SHA"
       ],
       "algorithm_count": 9,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164853,7 +164859,7 @@
         "SSH"
       ],
       "algorithm_count": 11,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164880,6 +164886,200 @@
         "SHA"
       ],
       "algorithm_count": 2,
+      "algorithm_extraction_status": "cached",
+      "algorithm_source": "crawl4ai",
+      "detail_available": true
+    },
+    {
+      "certificate_number": "5600",
+      "dataset": "active",
+      "path": "/api/certificates/5600.json",
+      "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5600",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5600",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5600.pdf",
+      "vendor_name": "NVIDIA Corporation",
+      "module_name": "NVIDIA Vera PSC Cryptographic Module",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "module_type": "Hardware",
+      "overall_level": 1,
+      "validation_date": "11/23/2026",
+      "validation_dates": [
+        "11/23/2026"
+      ],
+      "sunset_date": "11/22/2031",
+      "algorithms": [
+        "ECDSA",
+        "SHA"
+      ],
+      "algorithm_count": 2,
+      "algorithm_extraction_status": "parsed",
+      "algorithm_source": "crawl4ai",
+      "detail_available": true
+    },
+    {
+      "certificate_number": "5601",
+      "dataset": "active",
+      "path": "/api/certificates/5601.json",
+      "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
+      "vendor_name": "Ctrl IQ, Inc.",
+      "module_name": "Rocky Linux 9 NSS Cryptographic Module",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "module_type": "Software",
+      "overall_level": 1,
+      "validation_date": "11/23/2026",
+      "validation_dates": [
+        "11/23/2026"
+      ],
+      "sunset_date": "11/22/2031",
+      "algorithms": [
+        "AES",
+        "CVL",
+        "DES",
+        "DRBG",
+        "DSA",
+        "ECDSA",
+        "HMAC",
+        "KAS",
+        "KDF",
+        "KTS",
+        "ML-DSA",
+        "ML-KEM",
+        "RSA",
+        "SHA",
+        "TLS"
+      ],
+      "algorithm_count": 15,
+      "algorithm_extraction_status": "parsed",
+      "algorithm_source": "crawl4ai",
+      "detail_available": true
+    },
+    {
+      "certificate_number": "5602",
+      "dataset": "active",
+      "path": "/api/certificates/5602.json",
+      "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5602",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5602",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5602.pdf",
+      "vendor_name": "Securemetric Technology Sdn. Bhd.",
+      "module_name": "ST3 Ace Cryptographic Module",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "module_type": "Hardware",
+      "overall_level": 3,
+      "validation_date": "11/23/2026",
+      "validation_dates": [
+        "11/23/2026"
+      ],
+      "sunset_date": "1/27/2031",
+      "algorithms": [
+        "AES",
+        "DRBG",
+        "ECDSA",
+        "HMAC",
+        "KAS",
+        "KDF",
+        "RSA",
+        "SHA"
+      ],
+      "algorithm_count": 8,
+      "algorithm_extraction_status": "parsed",
+      "algorithm_source": "crawl4ai",
+      "detail_available": true
+    },
+    {
+      "certificate_number": "5603",
+      "dataset": "active",
+      "path": "/api/certificates/5603.json",
+      "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5603",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5603",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5603.pdf",
+      "vendor_name": "Micron Technology, Inc.",
+      "module_name": "Micron® MSA12-P5 Controller Sub Chip Security Subsystem",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "module_type": "Hardware",
+      "overall_level": 2,
+      "validation_date": "11/24/2026",
+      "validation_dates": [
+        "11/24/2026"
+      ],
+      "sunset_date": "11/23/2031",
+      "algorithms": [
+        "AES",
+        "DRBG",
+        "ECDSA",
+        "HMAC",
+        "KAS",
+        "KDF",
+        "KTS",
+        "RSA",
+        "SHA"
+      ],
+      "algorithm_count": 9,
+      "algorithm_extraction_status": "parsed",
+      "algorithm_source": "crawl4ai",
+      "detail_available": true
+    },
+    {
+      "certificate_number": "5604",
+      "dataset": "active",
+      "path": "/api/certificates/5604.json",
+      "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5604",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5604",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf",
+      "vendor_name": "Qualcomm Technologies, Inc.",
+      "module_name": "Qualcomm® Crypto Engine Core",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "module_type": "Hardware",
+      "overall_level": 1,
+      "validation_date": "11/25/2026",
+      "validation_dates": [
+        "11/25/2026"
+      ],
+      "sunset_date": "11/24/2031",
+      "algorithms": [
+        "AES",
+        "DES",
+        "HMAC",
+        "SHA"
+      ],
+      "algorithm_count": 4,
+      "algorithm_extraction_status": "parsed",
+      "algorithm_source": "crawl4ai",
+      "detail_available": true
+    },
+    {
+      "certificate_number": "5605",
+      "dataset": "active",
+      "path": "/api/certificates/5605.json",
+      "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
+      "vendor_name": "Google, LLC",
+      "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "module_type": "Hardware",
+      "overall_level": 1,
+      "validation_date": "11/26/2026",
+      "validation_dates": [
+        "11/26/2026"
+      ],
+      "sunset_date": "11/25/2031",
+      "algorithms": [
+        "AES",
+        "ECDSA",
+        "EDDSA",
+        "HMAC",
+        "RSA",
+        "SHA"
+      ],
+      "algorithm_count": 6,
       "algorithm_extraction_status": "parsed",
       "algorithm_source": "crawl4ai",
       "detail_available": true

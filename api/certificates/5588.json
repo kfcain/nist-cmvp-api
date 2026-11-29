@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5588"
   },
   "certificate": {
     "certificate_number": "5588",
     "dataset": "active",
-    "generated_at": "2026-11-22T09:10:38.431677Z",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5588",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5588",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5588.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Dhanalakshmi Saravanan",
       "contact_email": "rdhana@marvell.com",
       "contact_phone": "408-222-2500"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5588.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 16,
+      "detailed_algorithm_count": 204
     },
     "algorithms": [
       "AES",
@@ -282,25 +294,6 @@
       "SW-TDES-ECB | [192-bit] (non- | compliant)",
       "SW-TDES-KW | (non-compliant)",
       "Key wrap (TR31/TR34/TDES, wrap/unwrap) | The cryptographic module supports the above non-Approved algorithms available only in non- | Approved mode of operation."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5588.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 16,
-      "detailed_algorithm_count": 204,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5588.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

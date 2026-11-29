@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
-    "total_modules": 758,
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "total_modules": 764,
     "total_historical_modules": 4822,
-    "total_modules_in_process": 174,
-    "total_certificates_with_algorithms": 1962,
-    "total_certificate_details": 5580,
+    "total_modules_in_process": 172,
+    "total_certificates_with_algorithms": 1968,
+    "total_certificate_details": 5586,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 744,
-        "html_refreshed": 21,
+        "html_reused": 758,
+        "html_refreshed": 13,
         "html_failed": 0,
-        "pdf_reused": 745,
-        "pdf_refreshed": 13,
+        "pdf_reused": 758,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 745,
-        "algorithm_successes": 609,
+        "algorithm_cache_hits": 758,
+        "algorithm_successes": 615,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 13,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,18 +32,18 @@
         "certificates_deferred": 7
       },
       "historical": {
-        "html_reused": 4819,
-        "html_refreshed": 4,
+        "html_reused": 4822,
+        "html_refreshed": 1,
         "html_failed": 0,
-        "pdf_reused": 4821,
-        "pdf_refreshed": 1,
+        "pdf_reused": 4822,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4821,
+        "algorithm_cache_hits": 4822,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 1,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5563,
-        "html_refreshed": 25,
+        "html_reused": 5580,
+        "html_refreshed": 14,
         "html_failed": 0,
-        "pdf_reused": 5566,
-        "pdf_refreshed": 14,
+        "pdf_reused": 5580,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5566,
-        "algorithm_successes": 1962,
+        "algorithm_cache_hits": 5580,
+        "algorithm_successes": 1968,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -79,30 +79,30 @@
   },
   "summary": {
     "misses": 0,
-    "refreshed_records": 17,
-    "fallback_usage": 3,
-    "changed_certificates": 17,
+    "refreshed_records": 6,
+    "fallback_usage": 0,
+    "changed_certificates": 6,
     "deferred": 8
   },
   "update_monitor": {
     "status": "pass",
     "schedule": "0 2 * * 0",
     "schedule_description": "Weekly on Sunday at 02:00 UTC",
-    "latest_run_generated_at": "2026-11-22T09:10:38.431677Z",
-    "next_scheduled_run": "2026-11-29T02:00:00Z",
+    "latest_run_generated_at": "2026-11-29T09:42:24.301687Z",
+    "next_scheduled_run": "2026-12-06T02:00:00Z",
     "latest_run_metrics": {
-      "html_reused": 5563,
-      "html_refreshed": 25,
+      "html_reused": 5580,
+      "html_refreshed": 14,
       "html_failed": 0,
-      "pdf_reused": 5566,
-      "pdf_refreshed": 14,
+      "pdf_reused": 5580,
+      "pdf_refreshed": 6,
       "pdf_failed": 0,
       "pdf_cache_hits": 0,
       "algorithm_misses": 0,
-      "algorithm_cache_hits": 5566,
-      "algorithm_successes": 1962,
+      "algorithm_cache_hits": 5580,
+      "algorithm_successes": 1968,
       "algorithm_fallbacks": 0,
-      "algorithm_source_crawl4ai": 14,
+      "algorithm_source_crawl4ai": 6,
       "algorithm_source_security_policy_pdf": 0,
       "algorithm_source_database": 0,
       "algorithm_source_none": 0,
@@ -113,7 +113,7 @@
       {
         "name": "html_cache_reuse_rate",
         "status": "pass",
-        "value": 0.995526,
+        "value": 0.997497,
         "threshold": 0.9
       },
       {
@@ -148,12 +148,12 @@
     ]
   },
   "algorithm_coverage": {
-    "total_certificates": 5580,
-    "certificates_with_algorithms": 1962,
-    "coverage_rate": 0.351613,
+    "total_certificates": 5586,
+    "certificates_with_algorithms": 1968,
+    "coverage_rate": 0.352309,
     "zero_algorithm_certificates": {
-      "cached_no_attempts": 3585,
-      "explicit_no_algorithms": 3,
+      "cached_no_attempts": 3588,
+      "explicit_no_algorithms": 0,
       "source_none": 30,
       "other": 0
     }
@@ -163,22 +163,10 @@
       "certificate_number": "5590",
       "dataset": "active",
       "reason": "algorithm_unavailable",
-      "repeat": false
+      "repeat": true
     },
     {
       "certificate_number": "5501",
-      "dataset": "active",
-      "reason": "algorithm_unavailable",
-      "repeat": true
-    },
-    {
-      "certificate_number": "5285",
-      "dataset": "active",
-      "reason": "algorithm_unavailable",
-      "repeat": true
-    },
-    {
-      "certificate_number": "5440",
       "dataset": "active",
       "reason": "algorithm_unavailable",
       "repeat": true
@@ -191,6 +179,18 @@
     },
     {
       "certificate_number": "5331",
+      "dataset": "active",
+      "reason": "algorithm_unavailable",
+      "repeat": true
+    },
+    {
+      "certificate_number": "5440",
+      "dataset": "active",
+      "reason": "algorithm_unavailable",
+      "repeat": true
+    },
+    {
+      "certificate_number": "5285",
       "dataset": "active",
       "reason": "algorithm_unavailable",
       "repeat": true
@@ -211,433 +211,126 @@
   "misses": [],
   "refreshed_records": [
     {
-      "certificate_number": "5599",
+      "certificate_number": "5605",
       "dataset": "active",
-      "path": "/api/certificates/5599.json",
-      "vendor_name": "[email protected]",
-      "module_name": "Qualcomm® Pseudo Random Number Generator",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5598",
-      "dataset": "active",
-      "path": "/api/certificates/5598.json",
-      "vendor_name": "HPE Juniper Networking",
-      "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5597",
-      "dataset": "active",
-      "path": "/api/certificates/5597.json",
-      "vendor_name": "IDEMIA",
-      "module_name": "ID-One PIV 243 & FIDO 213",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5596",
-      "dataset": "active",
-      "path": "/api/certificates/5596.json",
-      "vendor_name": "Amazon Web Services, Inc.",
-      "module_name": "AWS-LC 4 Cryptographic Module (static)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5595",
-      "dataset": "active",
-      "path": "/api/certificates/5595.json",
-      "vendor_name": "Amazon Web Services, Inc.",
-      "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5594",
-      "dataset": "active",
-      "path": "/api/certificates/5594.json",
+      "path": "/api/certificates/5605.json",
       "vendor_name": "Google, LLC",
-      "module_name": "Inline Crypto Engine (ICE)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5593",
-      "dataset": "active",
-      "path": "/api/certificates/5593.json",
-      "vendor_name": "Google LLC",
       "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5592",
+      "certificate_number": "5604",
       "dataset": "active",
-      "path": "/api/certificates/5592.json",
-      "vendor_name": "Zimperium, Inc.",
-      "module_name": "Zimperium zKeyBox white-box cryptography library",
+      "path": "/api/certificates/5604.json",
+      "vendor_name": "Qualcomm Technologies, Inc.",
+      "module_name": "Qualcomm® Crypto Engine Core",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5591",
+      "certificate_number": "5603",
       "dataset": "active",
-      "path": "/api/certificates/5591.json",
-      "vendor_name": "Hewlett Packard Enterprise Development LP",
-      "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+      "path": "/api/certificates/5603.json",
+      "vendor_name": "Micron Technology, Inc.",
+      "module_name": "Micron® MSA12-P5 Controller Sub Chip Security Subsystem",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5589",
+      "certificate_number": "5602",
       "dataset": "active",
-      "path": "/api/certificates/5589.json",
-      "vendor_name": "Geotab Inc.",
-      "module_name": "Geotab Cryptographic Module",
+      "path": "/api/certificates/5602.json",
+      "vendor_name": "Securemetric Technology Sdn. Bhd.",
+      "module_name": "ST3 Ace Cryptographic Module",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5588",
+      "certificate_number": "5601",
       "dataset": "active",
-      "path": "/api/certificates/5588.json",
-      "vendor_name": "Marvell Semiconductor, Inc.",
-      "module_name": "LS2 HSM Family module",
+      "path": "/api/certificates/5601.json",
+      "vendor_name": "Ctrl IQ, Inc.",
+      "module_name": "Rocky Linux 9 NSS Cryptographic Module",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5587",
+      "certificate_number": "5600",
       "dataset": "active",
-      "path": "/api/certificates/5587.json",
-      "vendor_name": "PQShield Ltd.",
-      "module_name": "PQCryptoLib-Core",
+      "path": "/api/certificates/5600.json",
+      "vendor_name": "NVIDIA Corporation",
+      "module_name": "NVIDIA Vera PSC Cryptographic Module",
       "standard": "FIPS 140-3",
       "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5474",
-      "dataset": "active",
-      "path": "/api/certificates/5474.json",
-      "vendor_name": "Google, LLC.",
-      "module_name": "Knuckle Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "summary_changed",
-      "changed_fields": [
-        {
-          "field": "Vendor Name",
-          "previous": "Google, Inc.",
-          "current": "Google, LLC."
-        }
-      ]
-    },
-    {
-      "certificate_number": "4860",
-      "dataset": "active",
-      "path": "/api/certificates/4860.json",
-      "vendor_name": "Nokia of America Corporation (Nokia)",
-      "module_name": "Nokia 1830 Photonic Service Switch (PSS) & Nokia 1830 Photonic Service Interconnect- Line (PSI-L)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4897",
-      "dataset": "historical",
-      "path": "/api/certificates/4897.json",
-      "vendor_name": "Corsec Security, Inc.",
-      "module_name": "CorSSL",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4883",
-      "dataset": "historical",
-      "path": "/api/certificates/4883.json",
-      "vendor_name": "F5, Inc.",
-      "module_name": "F5OS-A Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4882",
-      "dataset": "historical",
-      "path": "/api/certificates/4882.json",
-      "vendor_name": "Juniper Networks, Inc.",
-      "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
       "reason": "new_certificate"
     }
   ],
-  "fallback_usage": [
-    {
-      "certificate_number": "4860",
-      "dataset": "active",
-      "path": "/api/certificates/4860.json",
-      "vendor_name": "Nokia of America Corporation (Nokia)",
-      "module_name": "Nokia 1830 Photonic Service Switch (PSS) & Nokia 1830 Photonic Service Interconnect- Line (PSI-L)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "algorithm_extraction_fallback",
-      "source": "firecrawl",
-      "source_url": null,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4860.pdf",
-          "status": "no_algorithms"
-        },
-        {
-          "source": "security_policy_pdf",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4860.pdf",
-          "status": "no_algorithms"
-        }
-      ]
-    },
-    {
-      "certificate_number": "4897",
-      "dataset": "historical",
-      "path": "/api/certificates/4897.json",
-      "vendor_name": "Corsec Security, Inc.",
-      "module_name": "CorSSL",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "algorithm_extraction_fallback",
-      "source": "firecrawl",
-      "source_url": null,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf",
-          "status": "no_algorithms"
-        },
-        {
-          "source": "security_policy_pdf",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4897.pdf",
-          "status": "no_algorithms"
-        }
-      ]
-    },
-    {
-      "certificate_number": "4883",
-      "dataset": "historical",
-      "path": "/api/certificates/4883.json",
-      "vendor_name": "F5, Inc.",
-      "module_name": "F5OS-A Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "algorithm_extraction_fallback",
-      "source": "firecrawl",
-      "source_url": null,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4883.pdf",
-          "status": "no_algorithms"
-        },
-        {
-          "source": "security_policy_pdf",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4883.pdf",
-          "status": "no_algorithms"
-        }
-      ]
-    }
-  ],
+  "fallback_usage": [],
   "changed_certificates": [
     {
-      "certificate_number": "5599",
+      "certificate_number": "5605",
       "dataset": "active",
-      "path": "/api/certificates/5599.json",
-      "vendor_name": "[email protected]",
-      "module_name": "Qualcomm® Pseudo Random Number Generator",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5598",
-      "dataset": "active",
-      "path": "/api/certificates/5598.json",
-      "vendor_name": "HPE Juniper Networking",
-      "module_name": "HPE Juniper Networking Junos 24.4R1 MX240/480/960 series and EX9204/9208/9214 Series Routing and Switching platforms with MACsec capability",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5597",
-      "dataset": "active",
-      "path": "/api/certificates/5597.json",
-      "vendor_name": "IDEMIA",
-      "module_name": "ID-One PIV 243 & FIDO 213",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5596",
-      "dataset": "active",
-      "path": "/api/certificates/5596.json",
-      "vendor_name": "Amazon Web Services, Inc.",
-      "module_name": "AWS-LC 4 Cryptographic Module (static)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5595",
-      "dataset": "active",
-      "path": "/api/certificates/5595.json",
-      "vendor_name": "Amazon Web Services, Inc.",
-      "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5594",
-      "dataset": "active",
-      "path": "/api/certificates/5594.json",
+      "path": "/api/certificates/5605.json",
       "vendor_name": "Google, LLC",
-      "module_name": "Inline Crypto Engine (ICE)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5593",
-      "dataset": "active",
-      "path": "/api/certificates/5593.json",
-      "vendor_name": "Google LLC",
       "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5592",
+      "certificate_number": "5604",
       "dataset": "active",
-      "path": "/api/certificates/5592.json",
-      "vendor_name": "Zimperium, Inc.",
-      "module_name": "Zimperium zKeyBox white-box cryptography library",
+      "path": "/api/certificates/5604.json",
+      "vendor_name": "Qualcomm Technologies, Inc.",
+      "module_name": "Qualcomm® Crypto Engine Core",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5591",
+      "certificate_number": "5603",
       "dataset": "active",
-      "path": "/api/certificates/5591.json",
-      "vendor_name": "Hewlett Packard Enterprise Development LP",
-      "module_name": "iLO 5 & iLO 6 Cryptographic Module",
+      "path": "/api/certificates/5603.json",
+      "vendor_name": "Micron Technology, Inc.",
+      "module_name": "Micron® MSA12-P5 Controller Sub Chip Security Subsystem",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5589",
+      "certificate_number": "5602",
       "dataset": "active",
-      "path": "/api/certificates/5589.json",
-      "vendor_name": "Geotab Inc.",
-      "module_name": "Geotab Cryptographic Module",
+      "path": "/api/certificates/5602.json",
+      "vendor_name": "Securemetric Technology Sdn. Bhd.",
+      "module_name": "ST3 Ace Cryptographic Module",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5588",
+      "certificate_number": "5601",
       "dataset": "active",
-      "path": "/api/certificates/5588.json",
-      "vendor_name": "Marvell Semiconductor, Inc.",
-      "module_name": "LS2 HSM Family module",
+      "path": "/api/certificates/5601.json",
+      "vendor_name": "Ctrl IQ, Inc.",
+      "module_name": "Rocky Linux 9 NSS Cryptographic Module",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5587",
+      "certificate_number": "5600",
       "dataset": "active",
-      "path": "/api/certificates/5587.json",
-      "vendor_name": "PQShield Ltd.",
-      "module_name": "PQCryptoLib-Core",
+      "path": "/api/certificates/5600.json",
+      "vendor_name": "NVIDIA Corporation",
+      "module_name": "NVIDIA Vera PSC Cryptographic Module",
       "standard": "FIPS 140-3",
       "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5474",
-      "dataset": "active",
-      "path": "/api/certificates/5474.json",
-      "vendor_name": "Google, LLC.",
-      "module_name": "Knuckle Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "summary_changed",
-      "changed_fields": [
-        {
-          "field": "Vendor Name",
-          "previous": "Google, Inc.",
-          "current": "Google, LLC."
-        }
-      ]
-    },
-    {
-      "certificate_number": "4860",
-      "dataset": "active",
-      "path": "/api/certificates/4860.json",
-      "vendor_name": "Nokia of America Corporation (Nokia)",
-      "module_name": "Nokia 1830 Photonic Service Switch (PSS) & Nokia 1830 Photonic Service Interconnect- Line (PSI-L)",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4897",
-      "dataset": "historical",
-      "path": "/api/certificates/4897.json",
-      "vendor_name": "Corsec Security, Inc.",
-      "module_name": "CorSSL",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4883",
-      "dataset": "historical",
-      "path": "/api/certificates/4883.json",
-      "vendor_name": "F5, Inc.",
-      "module_name": "F5OS-A Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4882",
-      "dataset": "historical",
-      "path": "/api/certificates/4882.json",
-      "vendor_name": "Juniper Networks, Inc.",
-      "module_name": "Juniper Networks QFX10002, QFX10008 and QFX10016",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
       "reason": "new_certificate"
     }
   ]

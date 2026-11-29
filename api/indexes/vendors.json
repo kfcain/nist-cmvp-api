@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-11-22T09:10:38.431677Z",
-    "total_modules": 758,
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "total_modules": 764,
     "total_historical_modules": 4822,
-    "total_modules_in_process": 174,
-    "total_certificates_with_algorithms": 1962,
-    "total_certificate_details": 5580,
+    "total_modules_in_process": 172,
+    "total_certificates_with_algorithms": 1968,
+    "total_certificate_details": 5586,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 744,
-        "html_refreshed": 21,
+        "html_reused": 758,
+        "html_refreshed": 13,
         "html_failed": 0,
-        "pdf_reused": 745,
-        "pdf_refreshed": 13,
+        "pdf_reused": 758,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 745,
-        "algorithm_successes": 609,
+        "algorithm_cache_hits": 758,
+        "algorithm_successes": 615,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 13,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,18 +32,18 @@
         "certificates_deferred": 7
       },
       "historical": {
-        "html_reused": 4819,
-        "html_refreshed": 4,
+        "html_reused": 4822,
+        "html_refreshed": 1,
         "html_failed": 0,
-        "pdf_reused": 4821,
-        "pdf_refreshed": 1,
+        "pdf_reused": 4822,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4821,
+        "algorithm_cache_hits": 4822,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 1,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5563,
-        "html_refreshed": 25,
+        "html_reused": 5580,
+        "html_refreshed": 14,
         "html_failed": 0,
-        "pdf_reused": 5566,
-        "pdf_refreshed": 14,
+        "pdf_reused": 5580,
+        "pdf_refreshed": 6,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5566,
-        "algorithm_successes": 1962,
+        "algorithm_cache_hits": 5580,
+        "algorithm_successes": 1968,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 6,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -79,8 +79,8 @@
   },
   "index": "vendors",
   "field": "vendor_name",
-  "key_count": 1160,
-  "entry_count": 5469,
+  "key_count": 1162,
+  "entry_count": 5475,
   "keys": {
     "128 Technology": [
       {
@@ -14346,6 +14346,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 12
+      },
+      {
+        "certificate_number": "5601",
+        "dataset": "active",
+        "path": "/api/certificates/5601.json",
+        "vendor_name": "Ctrl IQ, Inc.",
+        "module_name": "Rocky Linux 9 NSS Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "Cubic Corporation": [
@@ -22202,6 +22212,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 2
+      },
+      {
+        "certificate_number": "5605",
+        "dataset": "active",
+        "path": "/api/certificates/5605.json",
+        "vendor_name": "Google, LLC",
+        "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 6
       }
     ],
     "Google, LLC.": [
@@ -31902,6 +31922,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5603",
+        "dataset": "active",
+        "path": "/api/certificates/5603.json",
+        "vendor_name": "Micron Technology, Inc.",
+        "module_name": "Micron® MSA12-P5 Controller Sub Chip Security Subsystem",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "Micron Technology, LLC": [
@@ -38274,6 +38304,18 @@
         "algorithm_count": 8
       }
     ],
+    "NVIDIA Corporation": [
+      {
+        "certificate_number": "5600",
+        "dataset": "active",
+        "path": "/api/certificates/5600.json",
+        "vendor_name": "NVIDIA Corporation",
+        "module_name": "NVIDIA Vera PSC Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
+      }
+    ],
     "NXP Semiconductors": [
       {
         "certificate_number": "1953",
@@ -42449,6 +42491,16 @@
         "certificate_number": "5582",
         "dataset": "active",
         "path": "/api/certificates/5582.json",
+        "vendor_name": "Qualcomm Technologies, Inc.",
+        "module_name": "Qualcomm® Crypto Engine Core",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 4
+      },
+      {
+        "certificate_number": "5604",
+        "dataset": "active",
+        "path": "/api/certificates/5604.json",
         "vendor_name": "Qualcomm Technologies, Inc.",
         "module_name": "Qualcomm® Crypto Engine Core",
         "standard": "FIPS 140-3",
@@ -48506,6 +48558,18 @@
         "standard": "FIPS 140-2",
         "status": "Historical",
         "algorithm_count": 5
+      }
+    ],
+    "Securemetric Technology Sdn. Bhd.": [
+      {
+        "certificate_number": "5602",
+        "dataset": "active",
+        "path": "/api/certificates/5602.json",
+        "vendor_name": "Securemetric Technology Sdn. Bhd.",
+        "module_name": "ST3 Ace Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 8
       }
     ],
     "Securit-e-Doc, Inc.": [

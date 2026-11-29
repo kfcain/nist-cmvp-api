@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5604"
+  },
+  "certificate": {
+    "certificate_number": "5604",
+    "dataset": "active",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5604",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5604",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf",
+    "vendor_name": "Qualcomm Technologies, Inc.",
+    "module_name": "Qualcomm® Crypto Engine Core",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/25/2026",
+    "validation_dates": [
+      "11/25/2026"
+    ],
+    "sunset_date": "11/24/2031",
+    "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g. keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "Qualcomm Crypto Engine Core is a general purpose cryptographic hardware engine capable of securely processing various confidentiality and integrity algorithms across multiple execution environments.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Software/Firmware security: N/A",
+      "Operational environment: N/A",
+      "Physical security: Level 2",
+      "Non-invasive security: N/A",
+      "Life-cycle assurance: Level 2",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/25/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "Qualcomm Technologies, Inc.",
+      "website_url": "http://www.qualcomm.com",
+      "address_lines": [
+        "5775 Morehouse Dr",
+        "San Diego, CA 92121",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Qualcomm FIPS 140 officers",
+      "contact_email": "fips140officers@qti.qualcomm.com",
+      "contact_phone": "000-000-0000"
+    },
+    "algorithms": [
+      "AES",
+      "DES",
+      "HMAC",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A7988, A7989 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-CBC-CS2 A7988, A7989 Direction - decrypt, encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-CCM A7988 Key Length - 128, 256 SP 800-38C",
+      "AES-CMAC A7988 Direction - Generation | Key Length - 128, 256 | SP 800-38B",
+      "AES-CTR A7988, A7989 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-ECB A7988, A7989 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-XTS Testing Revision | 2.0 | A7988 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38E",
+      "HMAC-SHA-1 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "HMAC-SHA2-256 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "HMAC-SHA2-384 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1 | Qualcomm® Crypto Engine Core",
+      "HMAC-SHA2-512 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "HMAC-SHA3-224 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "HMAC-SHA3-256 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "HMAC-SHA3-384 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "HMAC-SHA3-512 A7988 Key Length - Key Length: 128, 224, 256, 384 | 448, 512 | FIPS 198-1",
+      "SHA-1 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-256 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-384 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-512 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA3-224 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 202",
+      "SHA3-256 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 202",
+      "SHA3-384 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 202",
+      "SHA3-512 A7988 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 202",
+      "SHAKE-128 A7988 Output Length - Output Length: 16-65536 | Increment 8 | FIPS 202",
+      "SHAKE-256 A7988 Output Length - Output Length: 16-65536 | Increment 8 | FIPS 202",
+      "TDES-CBC A7988 Direction - Decrypt, Encrypt SP 800-67 Rev. | 2",
+      "TDES-ECB A7988 Direction - Decrypt, Encrypt SP 800-67 Rev. | 2 | N/A for this module. | Qualcomm® Crypto Engine Core | N/A for this module. | N/A for this module.",
+      "AES-GCM encryption, decryption (non-approved due to non-compliance with IV | requirements)",
+      "AES-SIV encryption, decryption",
+      "DES-CBC encryption, decryption",
+      "DES-ECB encryption, decryption",
+      "TDES (two independent keys) encryption, decryption",
+      "TDES Encryption (three independent | keys) | encryption",
+      "AEAD-SHA-1 AES-CBC encryption, decryption (with message authentication code)",
+      "AEAD-SHA-1 AES-CTR encryption, decryption (with message authentication code)",
+      "AEAD-SHA-1 DES-CBC encryption, decryption (with message authentication code)",
+      "AEAD-SHA-1 TDES-CBC encryption, decryption (with message authentication code) | SM3 hashing | SM4 encryption, decryption | cSHAKE extendable output function (non-approved due to no CAVP certificate) | KMAC message authentication code (non-approved due to no CAVP | certificate)"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 4,
+      "detailed_algorithm_count": 37,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

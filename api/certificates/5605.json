@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
+  },
+  "certificate": {
+    "certificate_number": "5605",
+    "dataset": "active",
+    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
+    "vendor_name": "Google, LLC",
+    "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "11/26/2026",
+    "validation_dates": [
+      "11/26/2026"
+    ],
+    "sunset_date": "11/25/2031",
+    "caveat": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #5550 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "11/26/2026",
+        "type": "Initial",
+        "lab": "Acumen Security"
+      }
+    ],
+    "vendor": {
+      "name": "Google, LLC",
+      "website_url": "http://www.google.com",
+      "address_lines": [
+        "1600 Amphitheatre Parkway",
+        "Mountain View, CA 94043",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "FIPS Crypto Officer",
+      "contact_email": "FIPS-crypto-officer@google.com",
+      "contact_phone": "650-253-0000"
+    },
+    "algorithms": [
+      "AES",
+      "ECDSA",
+      "EDDSA",
+      "HMAC",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CMAC A7461 Direction - Generation | Key Length - 128, 192, 256 | SP 800- | 38B",
+      "AES-CTR A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
+      "AES-ECB A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
+      "AES-GCM A683 Direction - Decrypt, Encrypt | IV Generation - External | IV Generation Mode - 8.2.1 | Key Length - 128, 256 | SP 800- | 38D",
+      "AES-GMAC A683 Direction - Decrypt, Encrypt | IV Generation - External | IV Generation Mode - 8.2.1 | Key Length - 128, 256 | SP 800- | 38D",
+      "AES-XTS A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38E",
+      "HMAC-SHA-1 A683 Key Length - Key Length: 512 FIPS 198-1",
+      "HMAC-SHA2- | 224 | A683 Key Length - Key Length: 512 FIPS 198-1",
+      "HMAC-SHA2- | 256 | A683 Key Length - Key Length: 512 FIPS 198-1",
+      "HMAC-SHA2- | 384 | A683 Key Length - Key Length: 1024 FIPS 198-1",
+      "HMAC-SHA2- | 512 | A683 Key Length - Key Length: 1024 FIPS 198-1",
+      "HMAC-SHA3- | 224 | A683 Key Length - Key Length: 1152 FIPS 198-1",
+      "HMAC-SHA3- | 256 | A683 Key Length - Key Length: 1088 FIPS 198-1",
+      "HMAC-SHA3- | 384 | A683 Key Length - Key Length: 832 FIPS 198-1",
+      "HMAC-SHA3- | 512 | A683 Key Length - Key Length: 576 FIPS 198-1",
+      "SHA-1 A683 Message Length - Message Length: 128-65408 | Increment 32 | FIPS 180-4",
+      "SHA2-224 A683 Message Length - Message Length: 128-65408 | Increment 32 | FIPS 180-4",
+      "SHA2-256 A683 Message Length - Message Length: 128-65408 | Increment 32 | FIPS 180-4",
+      "SHA2-384 A683 Message Length - Message Length: 128-65408 | Increment 32 | FIPS 180-4",
+      "SHA2-512 A683 Message Length - Message Length: 128-65408 | Increment 32 | FIPS 180-4",
+      "SHA3-224 A683 - FIPS 202",
+      "SHA3-256 A683 - FIPS 202",
+      "SHA3-384 A683 - FIPS 202",
+      "SHA3-512 A683 - FIPS 202 | Google, LLC 2025 Page 11 of 29 | Public Material – May be reproduced only in its original entirety (without revision). | Name Caveat Use and Function | Snappy No Security Claimed Compression Algorithm | zStandard No Security Claimed Compression Algorithm | CRC No Security Claimed Cyclic Redundancy Check",
+      "RSA primitives RSA signature generation/verification/encrypt/decrypt",
+      "ECDSA primitives ECDSA signature generation/verification",
+      "EdDSA primitives EdDSA signature generation/verification"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 27,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}
