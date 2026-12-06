@@ -223,7 +223,7 @@
         "operationId": "getModulesInProcess",
         "responses": {
           "200": {
-            "description": "Currently 172 modules in process",
+            "description": "Currently 176 modules in process",
             "content": {
               "application/json": {
                 "schema": {
@@ -312,7 +312,7 @@
           "generated_at": {
             "type": "string",
             "format": "date-time",
-            "example": "2026-11-29T09:42:24.301687Z"
+            "example": "2026-12-06T09:44:22.339864Z"
           },
           "total_modules": {
             "type": "integer",
@@ -324,7 +324,7 @@
           },
           "total_modules_in_process": {
             "type": "integer",
-            "example": 172
+            "example": 176
           },
           "total_certificates_with_algorithms": {
             "type": "integer",
@@ -436,6 +436,14 @@
             "type": "string",
             "example": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes."
           },
+          "algorithm_extraction": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "detail_available": {
+            "type": "boolean",
+            "example": true
+          },
           "algorithms": {
             "type": "array",
             "items": {
@@ -457,14 +465,6 @@
               "AES-CTR A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
               "AES-ECB A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A"
             ]
-          },
-          "algorithm_extraction": {
-            "type": "object",
-            "additionalProperties": true
-          },
-          "detail_available": {
-            "type": "boolean",
-            "example": true
           },
           "software_versions": {
             "type": "string",
@@ -880,7 +880,7 @@
         "properties": {
           "certificate_number": {
             "type": "string",
-            "example": "5589"
+            "example": "5605"
           },
           "dataset": {
             "type": "string",
@@ -888,27 +888,27 @@
           },
           "generated_at": {
             "type": "string",
-            "example": "2026-11-29T09:42:24.301687Z"
+            "example": "2026-12-06T09:44:22.339864Z"
           },
           "nist_page_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf"
           },
           "vendor_name": {
             "type": "string",
-            "example": "Geotab Inc."
+            "example": "Google, LLC"
           },
           "module_name": {
             "type": "string",
-            "example": "Geotab Cryptographic Module"
+            "example": "Look-aside Cryptography and Compression Engine (LCE)"
           },
           "standard": {
             "type": "string",
@@ -920,7 +920,7 @@
           },
           "module_type": {
             "type": "string",
-            "example": "Firmware"
+            "example": "Hardware"
           },
           "embodiment": {
             "type": "string",
@@ -932,7 +932,7 @@
           },
           "validation_date": {
             "type": "string",
-            "example": "11/16/2026"
+            "example": "11/26/2026"
           },
           "validation_dates": {
             "type": "array",
@@ -940,20 +940,20 @@
               "type": "string"
             },
             "example": [
-              "11/16/2026"
+              "11/26/2026"
             ]
           },
           "sunset_date": {
             "type": "string",
-            "example": "11/15/2031"
+            "example": "11/25/2031"
           },
           "caveat": {
             "type": "string",
-            "example": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
+            "example": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #5550 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
           },
           "description": {
             "type": "string",
-            "example": "The Geotab Cryptographic module is classified as Level 1 Firmware Module as per FIPS-140-3 guidelines executing within a non-modifiable operational environment. The module operates within a single-chip standalone module embodiment. The physical cryptographic boundary is a single-chip microcontroller which runs a modifiable operating environment such as a real-time operating system. The module is bundled with the firmware image used by the physical microcontrollers. The module performs no communication other than with the calling application via well-defined APIs that invoke the module."
+            "example": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes."
           },
           "software_versions": {
             "type": "string",
@@ -1009,8 +1009,8 @@
             },
             "example": [
               "AES",
-              "DRBG",
-              "HMAC"
+              "ECDSA",
+              "EDDSA"
             ]
           },
           "algorithms_detailed": {
@@ -1019,9 +1019,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CBC A4203 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A",
-              "HMAC DRBG A4203 Prediction Resistance - No | Supports Reseed - No",
-              "Mode - SHA2-256 | Entropy Input - Entropy Input: 256 | Nonce - Nonce: 128 | Personalization String Length - | Personalization String Length: 0 | Additional Input - Additional Input: 0 | Returned Bits - 256 | SP 800-90A | Rev. 1"
+              "AES-CMAC A7461 Direction - Generation | Key Length - 128, 192, 256 | SP 800- | 38B",
+              "AES-CTR A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
+              "AES-ECB A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A"
             ]
           }
         }

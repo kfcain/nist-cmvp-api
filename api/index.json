@@ -43,10 +43,10 @@
     "search_index": "/api/schemas/search-index.schema.json",
     "algorithms": "/api/schemas/algorithms.schema.json"
   },
-  "last_updated": "2026-11-29T09:42:24.301687Z",
+  "last_updated": "2026-12-06T09:44:22.339864Z",
   "total_modules": 764,
   "total_historical_modules": 4822,
-  "total_modules_in_process": 172,
+  "total_modules_in_process": 176,
   "total_certificates_with_algorithms": 1968,
   "total_certificate_details": 5586,
   "features": {

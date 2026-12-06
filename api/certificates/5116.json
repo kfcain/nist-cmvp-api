@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5116"
   },
@@ -24,7 +24,7 @@
     "description": "OpenSSL library implementation providing cryptographic services to Linux user space software components.",
     "embodiment": "Multi-Chip Stand Alone",
     "firmware_versions": null,
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "hardware_versions": null,
     "module_name": "Rocky Linux 9 OpenSSL FIPS Provider",
     "module_type": "Software",

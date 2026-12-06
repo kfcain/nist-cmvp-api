@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5234"
   },
@@ -24,7 +24,7 @@
     "description": "QNu Labs Cryptographic Module is a standards-based cryptographic provider. The module delivers core crypto functionality to applications and services.",
     "embodiment": "MultiChipStand",
     "firmware_versions": null,
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "hardware_versions": null,
     "module_name": "QNu Labs Cryptographic Module",
     "module_type": "Software",

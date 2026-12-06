@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5428"
   },
   "certificate": {
     "certificate_number": "5428",
     "dataset": "active",
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5428",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5428",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5428.pdf",

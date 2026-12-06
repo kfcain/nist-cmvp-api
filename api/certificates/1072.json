@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/1072"
   },
@@ -24,7 +24,7 @@
     "description": "The FIPSCOM is an embedded cryptographic module that provides encryption functions for secure digital communications products. The FIPSCOM can be incorporated into any BK Radio brand subscriber equipment requiring FIPS 140-2, Level 1 security.",
     "embodiment": "Multi-chip embedded",
     "firmware_versions": null,
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "hardware_versions": null,
     "module_name": "FIPSCOM Cryptographic Module",
     "module_type": "Hardware",

@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601"
   },
   "certificate": {
     "certificate_number": "5601",
     "dataset": "active",
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
@@ -57,6 +57,18 @@
       "contact_name": "Michael L. Young",
       "contact_email": "myoung@ciq.com",
       "contact_phone": "510-998-0618"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 15,
+      "detailed_algorithm_count": 73
     },
     "algorithms": [
       "AES",
@@ -149,25 +161,6 @@
       "RSA (< 2048-bit keys), ECDSA (component) | Signature generation | Signature verification",
       "DSA Parameter generation | Parameter verification",
       "DSA, Diffie-Hellman (FIPS 186-type groups), RSA (< 2048 bits), RSA (> 4096 | bits), Ed25519, X25519 | Key pair generation | Symmetric key generation (< 112 bits) Secret key generation | The table above lists all the non-approved cryptographic algorithms of the module employed by the non- | approved services in Section 4.4. | Rocky Linux 9 NSS Cryptographic Module"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 15,
-      "detailed_algorithm_count": 73,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

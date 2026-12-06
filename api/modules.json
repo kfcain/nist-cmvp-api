@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "total_modules": 764,
     "total_historical_modules": 4822,
-    "total_modules_in_process": 172,
+    "total_modules_in_process": 176,
     "total_certificates_with_algorithms": 1968,
     "total_certificate_details": 5586,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 758,
-        "html_refreshed": 13,
+        "html_reused": 764,
+        "html_refreshed": 7,
         "html_failed": 0,
-        "pdf_reused": 758,
-        "pdf_refreshed": 6,
+        "pdf_reused": 764,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 758,
+        "algorithm_cache_hits": 764,
         "algorithm_successes": 615,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 6,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5580,
-        "html_refreshed": 14,
+        "html_reused": 5586,
+        "html_refreshed": 8,
         "html_failed": 0,
-        "pdf_reused": 5580,
-        "pdf_refreshed": 6,
+        "pdf_reused": 5586,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5580,
+        "algorithm_cache_hits": 5586,
         "algorithm_successes": 1968,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 6,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -96,6 +96,19 @@
       "module_type": "Hardware",
       "embodiment": "SingleChip",
       "description": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes.",
+      "algorithm_extraction": {
+        "schema_version": "1.0",
+        "status": "cached",
+        "configured_source": "crawl4ai",
+        "source": "crawl4ai",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
+        "cached": true,
+        "fallback_used": false,
+        "cache_version": "2026-04-15-legacy-v1",
+        "algorithm_count": 6,
+        "detailed_algorithm_count": 27
+      },
+      "detail_available": true,
       "algorithms": [
         "AES",
         "ECDSA",
@@ -132,20 +145,7 @@
         "RSA primitives RSA signature generation/verification/encrypt/decrypt",
         "ECDSA primitives ECDSA signature generation/verification",
         "EdDSA primitives EdDSA signature generation/verification"
-      ],
-      "algorithm_extraction": {
-        "schema_version": "1.0",
-        "status": "parsed",
-        "configured_source": "crawl4ai",
-        "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
-        "cached": false,
-        "fallback_used": false,
-        "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 6,
-        "detailed_algorithm_count": 27
-      },
-      "detail_available": true
+      ]
     },
     {
       "Certificate Number_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5604",
@@ -165,6 +165,19 @@
       "module_type": "Hardware",
       "embodiment": "SingleChip",
       "description": "Qualcomm Crypto Engine Core is a general purpose cryptographic hardware engine capable of securely processing various confidentiality and integrity algorithms across multiple execution environments.",
+      "algorithm_extraction": {
+        "schema_version": "1.0",
+        "status": "cached",
+        "configured_source": "crawl4ai",
+        "source": "crawl4ai",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf",
+        "cached": true,
+        "fallback_used": false,
+        "cache_version": "2026-04-15-legacy-v1",
+        "algorithm_count": 4,
+        "detailed_algorithm_count": 37
+      },
+      "detail_available": true,
       "algorithms": [
         "AES",
         "DES",
@@ -209,20 +222,7 @@
         "AEAD-SHA-1 AES-CTR encryption, decryption (with message authentication code)",
         "AEAD-SHA-1 DES-CBC encryption, decryption (with message authentication code)",
         "AEAD-SHA-1 TDES-CBC encryption, decryption (with message authentication code) | SM3 hashing | SM4 encryption, decryption | cSHAKE extendable output function (non-approved due to no CAVP certificate) | KMAC message authentication code (non-approved due to no CAVP | certificate)"
-      ],
-      "algorithm_extraction": {
-        "schema_version": "1.0",
-        "status": "parsed",
-        "configured_source": "crawl4ai",
-        "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5604.pdf",
-        "cached": false,
-        "fallback_used": false,
-        "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 4,
-        "detailed_algorithm_count": 37
-      },
-      "detail_available": true
+      ]
     },
     {
       "Certificate Number_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5603",
@@ -242,6 +242,19 @@
       "module_type": "Hardware",
       "embodiment": "SingleChip",
       "description": "A hardware Sub-Chip cryptographic module operating on a single-chip embodiment. The module is embedded in the Micron® MSA12-P5 ASIC.",
+      "algorithm_extraction": {
+        "schema_version": "1.0",
+        "status": "cached",
+        "configured_source": "crawl4ai",
+        "source": "crawl4ai",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5603.pdf",
+        "cached": true,
+        "fallback_used": false,
+        "cache_version": "2026-04-15-legacy-v1",
+        "algorithm_count": 9,
+        "detailed_algorithm_count": 25
+      },
+      "detail_available": true,
       "algorithms": [
         "AES",
         "DRBG",
@@ -279,20 +292,7 @@
         "SHA2-512 A7665 | Message Length - Message | Length: 512, 8-65536 | Increment 8 | Large Message Sizes - 1 | FIPS 180-4",
         "SHA2-512/256 A7665 | Message Length - Message | Length: 256, 8-65536 | Increment 8 | Large Message Sizes - 1 | FIPS 180-4 | The Module implements the FIPS Vendor Affirmed cryptographic algorithms listed below. | Name Properties Implementation Reference | CKG1 Key Type:Symmetric and Asymmetric N/A SP800-133rev2 Section 4 example 1 and IG D.H | CKG - | XTS | Key Type:Symmetric Key",
         "Generation for AES-XTS usage N/A SP 800-133rev2 Section 6.3 example #1 and IG C.I | N/A for this module. | N/A for this module. | N/A for this module."
-      ],
-      "algorithm_extraction": {
-        "schema_version": "1.0",
-        "status": "parsed",
-        "configured_source": "crawl4ai",
-        "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5603.pdf",
-        "cached": false,
-        "fallback_used": false,
-        "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 9,
-        "detailed_algorithm_count": 25
-      },
-      "detail_available": true
+      ]
     },
     {
       "Certificate Number_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5602",
@@ -312,6 +312,19 @@
       "module_type": "Hardware",
       "embodiment": "MultiChipEmbed",
       "description": "This Module is a secure portable device with advanced smart card technology, it can provide strong authentication and identification to support network login, online transactions, digital signatures, and sensitive data protection.",
+      "algorithm_extraction": {
+        "schema_version": "1.0",
+        "status": "cached",
+        "configured_source": "crawl4ai",
+        "source": "crawl4ai",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5602.pdf",
+        "cached": true,
+        "fallback_used": false,
+        "cache_version": "2026-04-15-legacy-v1",
+        "algorithm_count": 8,
+        "detailed_algorithm_count": 26
+      },
+      "detail_available": true,
       "algorithms": [
         "AES",
         "DRBG",
@@ -349,20 +362,7 @@
         "SHA2-256 A4980 Message Length - Message Length: 256, 0-65536 Increment 8 FIPS 180-4",
         "SHA2-384 A4980 Message Length - Message Length: 384, 0-65536 Increment 8 FIPS 180-4",
         "SHA2-512 A4980 Message Length - Message Length: 512, 0-65536 Increment 8 FIPS 180-4 | The Module implements the FIPS Vendor Affirmed cryptographic algorithms listed below. | Name Properties Implementation Reference | CKG1 Key Type::Asymmetric and Symmetric N/A [133r2] section 4, example 1 and IG D.H | N/A for this module. | N/A for this module. | N/A for this module. | Securemetric Public Material – May be reproduced only in its original entirety (without revision)."
-      ],
-      "algorithm_extraction": {
-        "schema_version": "1.0",
-        "status": "parsed",
-        "configured_source": "crawl4ai",
-        "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5602.pdf",
-        "cached": false,
-        "fallback_used": false,
-        "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 8,
-        "detailed_algorithm_count": 26
-      },
-      "detail_available": true
+      ]
     },
     {
       "Certificate Number_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601",
@@ -382,6 +382,19 @@
       "module_type": "Software",
       "embodiment": "MultiChipStand",
       "description": "The Rocky Linux 9 NSS Cryptographic Module consists of the Softoken and Freebl libraries offering various cryptographic mechanisms.",
+      "algorithm_extraction": {
+        "schema_version": "1.0",
+        "status": "cached",
+        "configured_source": "crawl4ai",
+        "source": "crawl4ai",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
+        "cached": true,
+        "fallback_used": false,
+        "cache_version": "2026-04-15-legacy-v1",
+        "algorithm_count": 15,
+        "detailed_algorithm_count": 73
+      },
+      "detail_available": true,
       "algorithms": [
         "AES",
         "CVL",
@@ -473,20 +486,7 @@
         "RSA (< 2048-bit keys), ECDSA (component) | Signature generation | Signature verification",
         "DSA Parameter generation | Parameter verification",
         "DSA, Diffie-Hellman (FIPS 186-type groups), RSA (< 2048 bits), RSA (> 4096 | bits), Ed25519, X25519 | Key pair generation | Symmetric key generation (< 112 bits) Secret key generation | The table above lists all the non-approved cryptographic algorithms of the module employed by the non- | approved services in Section 4.4. | Rocky Linux 9 NSS Cryptographic Module"
-      ],
-      "algorithm_extraction": {
-        "schema_version": "1.0",
-        "status": "parsed",
-        "configured_source": "crawl4ai",
-        "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5601.pdf",
-        "cached": false,
-        "fallback_used": false,
-        "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 15,
-        "detailed_algorithm_count": 73
-      },
-      "detail_available": true
+      ]
     },
     {
       "Certificate Number_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5600",
@@ -506,6 +506,19 @@
       "module_type": "Hardware",
       "embodiment": "SingleChip",
       "description": "The NVIDIA Vera Platform Security Controller (PSC) Cryptographic Module is a hardware-only bootloader which performs ECDSA and LMS signature verification of the First Mutable Code (FMC) as part of the NVIDIA Vera CPU's PSC security sub-system secure-boot sequence.",
+      "algorithm_extraction": {
+        "schema_version": "1.0",
+        "status": "cached",
+        "configured_source": "crawl4ai",
+        "source": "crawl4ai",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5600.pdf",
+        "cached": true,
+        "fallback_used": false,
+        "cache_version": "2026-04-15-legacy-v1",
+        "algorithm_count": 2,
+        "detailed_algorithm_count": 4
+      },
+      "detail_available": true,
       "algorithms": [
         "ECDSA",
         "SHA"
@@ -515,20 +528,7 @@
         "Hash Algorithm - SHA2-384 | FIPS 186-5 | LMS SigVer A7686 Specific Capabilities - | LMS Modes - LMS_SHA256_M24_H20 | SP 800-208",
         "SHA2-256 A7543 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
         "SHA2-384 A7543 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4 | N/A for this module. | N/A for this module. | N/A for this module. | N/A for this module."
-      ],
-      "algorithm_extraction": {
-        "schema_version": "1.0",
-        "status": "parsed",
-        "configured_source": "crawl4ai",
-        "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5600.pdf",
-        "cached": false,
-        "fallback_used": false,
-        "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 2,
-        "detailed_algorithm_count": 4
-      },
-      "detail_available": true
+      ]
     },
     {
       "Certificate Number_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5599",

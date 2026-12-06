@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "total_modules": 764,
     "total_historical_modules": 4822,
-    "total_modules_in_process": 172,
+    "total_modules_in_process": 176,
     "total_certificates_with_algorithms": 1968,
     "total_certificate_details": 5586,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 758,
-        "html_refreshed": 13,
+        "html_reused": 764,
+        "html_refreshed": 7,
         "html_failed": 0,
-        "pdf_reused": 758,
-        "pdf_refreshed": 6,
+        "pdf_reused": 764,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 758,
+        "algorithm_cache_hits": 764,
         "algorithm_successes": 615,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 6,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5580,
-        "html_refreshed": 14,
+        "html_reused": 5586,
+        "html_refreshed": 8,
         "html_failed": 0,
-        "pdf_reused": 5580,
-        "pdf_refreshed": 6,
+        "pdf_reused": 5586,
+        "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5580,
+        "algorithm_cache_hits": 5586,
         "algorithm_successes": 1968,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 6,
+        "algorithm_source_crawl4ai": 0,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -164913,7 +164913,7 @@
         "SHA"
       ],
       "algorithm_count": 2,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164953,7 +164953,7 @@
         "TLS"
       ],
       "algorithm_count": 15,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -164986,7 +164986,7 @@
         "SHA"
       ],
       "algorithm_count": 8,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -165020,7 +165020,7 @@
         "SHA"
       ],
       "algorithm_count": 9,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -165049,7 +165049,7 @@
         "SHA"
       ],
       "algorithm_count": 4,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     },
@@ -165080,7 +165080,7 @@
         "SHA"
       ],
       "algorithm_count": 6,
-      "algorithm_extraction_status": "parsed",
+      "algorithm_extraction_status": "cached",
       "algorithm_source": "crawl4ai",
       "detail_available": true
     }

@@ -4,7 +4,7 @@ Static JSON API for NIST Cryptographic Module Validation Program data.
 
 - **764** active validated modules
 - **4,822** historical modules
-- **172** modules in process
+- **176** modules in process
 - **5,586** certificate detail records
 - **1,968** certificates with algorithm summaries
 - No auth required, unofficial project, GitHub Pages hosted.
@@ -45,7 +45,7 @@ Example response (truncated):
 ```json
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "total_modules": 764
   },
   "modules": [
@@ -72,11 +72,11 @@ Example response (truncated):
       "detail_available": true,
       "algorithm_extraction": {
         "schema_version": "1.0",
-        "status": "parsed",
+        "status": "cached",
         "configured_source": "crawl4ai",
         "source": "crawl4ai",
         "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
-        "cached": false,
+        "cached": true,
         "fallback_used": false,
         "cache_version": "2026-04-15-legacy-v1",
         "algorithm_count": 6,
@@ -95,7 +95,7 @@ Each active module includes certificate identifiers, vendor/module names, valida
 `GET api/historical-modules.json` — All 4,822 expired or revoked modules for historical lookups.
 
 ### Modules In Process
-`GET api/modules-in-process.json` — All 172 modules currently in the validation pipeline.
+`GET api/modules-in-process.json` — All 176 modules currently in the validation pipeline.
 
 ### Algorithms
 `GET api/algorithms.json` — Algorithm usage summary across 1,968 certificates in the current build.
@@ -112,11 +112,11 @@ Example response (truncated):
     "AES": {
       "count": 1826,
       "certificates": [
-        5589,
-        5578,
-        5588,
+        5605,
         5577,
-        5598
+        5598,
+        5576,
+        5597
       ]
     }
   }
@@ -131,64 +131,64 @@ Example response (truncated):
 ```json
 {
   "metadata": {
-    "generated_at": "2026-11-29T09:42:24.301687Z",
+    "generated_at": "2026-12-06T09:44:22.339864Z",
     "dataset": "active",
-    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5589"
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
   },
   "certificate": {
-    "certificate_number": "5589",
+    "certificate_number": "5605",
     "dataset": "active",
-    "vendor_name": "Geotab Inc.",
-    "module_name": "Geotab Cryptographic Module",
+    "vendor_name": "Google, LLC",
+    "module_name": "Look-aside Cryptography and Compression Engine (LCE)",
     "standard": "FIPS 140-3",
     "status": "Active",
-    "module_type": "Firmware",
+    "module_type": "Hardware",
     "overall_level": 1,
     "validation_dates": [
-      "11/16/2026"
+      "11/26/2026"
     ],
-    "sunset_date": "11/15/2031",
-    "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "sunset_date": "11/25/2031",
+    "caveat": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #5550 operating in approved mode. No assuranc...",
     "security_level_exceptions": [
       "Non-invasive security: N/A",
       "Mitigation of other attacks: N/A"
     ],
     "vendor": {
-      "name": "Geotab Inc.",
-      "website_url": "http://www.geotab.com",
-      "contact_email": "embeddedsecurity@geotab.com"
+      "name": "Google, LLC",
+      "website_url": "http://www.google.com",
+      "contact_email": "FIPS-crypto-officer@google.com"
     },
     "related_files": [
       {
         "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf"
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf"
       }
     ],
     "validation_history": [
       {
-        "date": "11/16/2026",
+        "date": "11/26/2026",
         "type": "Initial",
-        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+        "lab": "Acumen Security"
       }
     ],
     "algorithms": [
       "AES",
-      "DRBG",
+      "ECDSA",
+      "EDDSA",
       "HMAC",
-      "RSA",
-      "SHA"
+      "RSA"
     ],
     "algorithm_extraction": {
       "schema_version": "1.0",
       "status": "cached",
       "configured_source": "crawl4ai",
       "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5589.pdf",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf",
       "cached": true,
       "fallback_used": false,
       "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 5,
-      "detailed_algorithm_count": 8
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 27
     }
   }
 }
@@ -210,12 +210,12 @@ GET api/changes.json → recent added, removed, and summary-changed certificate 
 ```
 GET api/certificates/index.json → discover every certificate detail path and summary row
 GET api/modules.json → locate the certificate number or vendor/module pair
-GET api/certificates/5589.json → full detail record for that certificate
+GET api/certificates/5605.json → full detail record for that certificate
 ```
 
 ### Check validation status and history for a certificate
 ```
-GET api/certificates/5589.json → status, sunset_date, validation_history, related_files
+GET api/certificates/5605.json → status, sunset_date, validation_history, related_files
 ```
 
 ### Explore algorithm coverage
