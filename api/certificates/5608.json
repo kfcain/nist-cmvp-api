@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5608"
+  },
+  "certificate": {
+    "certificate_number": "5608",
+    "dataset": "active",
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5608",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5608",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5608.pdf",
+    "vendor_name": "Cisco Systems, Inc.",
+    "module_name": "Cisco 8808 Router with MACsec",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipStand",
+    "overall_level": 1,
+    "validation_date": "12/7/2026",
+    "validation_dates": [
+      "12/7/2026"
+    ],
+    "sunset_date": "12/6/2031",
+    "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "description": "The Cisco 8800 Series Routers are high-performance, modular routers designed for large-scale network deployments, offering exceptional scalability, high port density, and deep buffers. Ideal for core routing, peering, data center interconnects, and high-capacity aggregation. Powered by the IOS XR software; the routers come in various chassis sizes with multiple slot options to accommodate diverse network needs, with features like wire-speed encryption and real-time state streaming capabilities.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Roles, services, and authentication: Level 3",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5608.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/7/2026",
+        "type": "Initial",
+        "lab": "Gossamer Security Solutions"
+      }
+    ],
+    "vendor": {
+      "name": "Cisco Systems, Inc.",
+      "website_url": "http://www.cisco.com",
+      "address_lines": [
+        "170 West Tasman Drive",
+        "San Jose, CA 95134",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Global Certification Team",
+      "contact_email": "certteam@cisco.com",
+      "contact_phone": "800-553-6387"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "RSA",
+      "SHA",
+      "SSH",
+      "TLS"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A4446 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-CFB128 A4446 Direction - Decrypt, Encrypt | Key Length - 128 | SP 800-38A",
+      "AES-CMAC A4446 Direction - Generation, Verification | Key Length - 128, 192, 256 | SP 800-38B",
+      "AES-CTR A4446 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-ECB A4446 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-ECB C1424 Direction - Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-GCM A4446 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.1 | Key Length - 128, 256 | SP 800-38D",
+      "AES-GCM C1424 Direction - Decrypt, Encrypt | IV Generation - External | Key Length - 128, 256 | SP 800-38D",
+      "AES-KW A4446 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38F",
+      "Counter DRBG A4446 Prediction Resistance - Yes",
+      "Mode - AES-128, AES-192, AES-256 | Derivation Function Enabled - Yes | SP 800-90A | Rev. 1",
+      "ECDSA KeyGen | (FIPS186-5) | A4446 Curve - P-256, P-384, P-521 | Secret Generation Mode - testing | candidates | FIPS 186-5",
+      "ECDSA SigGen | (FIPS186-5) | A4446 Curve - P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-256, SHA2-384",
+      "SHA2-512 | Component - No | FIPS 186-5",
+      "ECDSA SigVer | (FIPS186-5) | A4446 Curve - P-256, P-384, P-521",
+      "SHA2-512 | FIPS 186-5",
+      "HMAC-SHA-1 A4446 Key Length - Key Length: 8-524288 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-256 A4446 Key Length - Key Length: 8-524288 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-384 A4446 Key Length - Key Length: 8-524288 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-512 A4446 Key Length - Key Length: 8-524288 | Increment 8 | FIPS 198-1",
+      "KAS-ECC-SSC | Sp800-56Ar3 | A4446 Domain Parameter Generation Methods - | P-256, P-384, P-521 | SP 800-56A | Rev. 3 | This document may be freely reproduced and distributed whole and intact including this Copyright Notice. | Scheme - | ephemeralUnified - | KAS Role - initiator, responder",
+      "KAS-FFC-SSC | Sp800-56Ar3 | A4446 Domain Parameter Generation Methods - | ffdhe2048, modp-2048 | Scheme - | dhEphem - | KAS Role - initiator, responder | SP 800-56A | Rev. 3",
+      "KDF SNMP (CVL) A4446 Password Length - Password Length: 256 | 64 | SP 800-135 | Rev. 1",
+      "KDF SP800-108 A4446 KDF Mode - Counter | Supported Lengths - Supported Lengths: 8- | 384 Increment 8 | SP 800-108 | Rev. 1",
+      "KDF SSH (CVL) A4446 Cipher - AES-128, AES-192, AES-256",
+      "Hash Algorithm - SHA-1, SHA2-256",
+      "SHA2-384, SHA2-512 | SP 800-135 | Rev. 1",
+      "RSA KeyGen | (FIPS186-5) | A4446 Key Generation Mode - | provableWithProvableAux",
+      "Hash Algorithm - SHA2-256 | Modulo - 2048, 3072, 4096 | Private Key Format - standard | FIPS 186-5",
+      "RSA SigGen | (FIPS186-5) | A4446 Hash Pair -",
+      "Hash Algorithm - SHA2-224, SHA2-256",
+      "SHA2-384, SHA2-512 | Modulo - 2048, 3072, 4096 | Signature Type - pkcs1v1.5, pss | FIPS 186-5",
+      "RSA SigVer | (FIPS186-5) | A4446 Hash Pair -",
+      "SHA2-384, SHA2-512 | Modulo - 2048, 3072, 4096 | Signature Type - pkcs1v1.5, pss | FIPS 186-5 | Safe Primes Key | Generation | A4446 Safe Prime Groups - ffdhe2048, modp- | 2048 | SP 800-56A | Rev. 3",
+      "SHA-1 A4446 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-256 A4446 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-384 A4446 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-512 A4446 Message Length - Message Length: 0- | 65536 Increment 8 | FIPS 180-4",
+      "TLS v1.2 KDF",
+      "RFC7627 (CVL)",
+      "A4446 Hash Algorithm - SHA2-256, SHA2-384",
+      "SHA2-512 | SP 800-135 | Rev. 1 | This document may be freely reproduced and distributed whole and intact including this Copyright Notice. | Name Properties Implementation Reference | CKG Key Type:Asymmetric N/A SP 800-133r2 Section 4, example 1 | N/A for this module. | N/A for this module. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5608.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 11,
+      "detailed_algorithm_count": 43,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5608.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

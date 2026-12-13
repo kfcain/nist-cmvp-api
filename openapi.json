@@ -187,7 +187,7 @@
         "operationId": "getModules",
         "responses": {
           "200": {
-            "description": "Currently 764 active validated modules with enriched details",
+            "description": "Currently 775 active validated modules with enriched details",
             "content": {
               "application/json": {
                 "schema": {
@@ -205,7 +205,7 @@
         "operationId": "getHistoricalModules",
         "responses": {
           "200": {
-            "description": "Currently 4822 historical modules",
+            "description": "Currently 4823 historical modules",
             "content": {
               "application/json": {
                 "schema": {
@@ -223,7 +223,7 @@
         "operationId": "getModulesInProcess",
         "responses": {
           "200": {
-            "description": "Currently 176 modules in process",
+            "description": "Currently 172 modules in process",
             "content": {
               "application/json": {
                 "schema": {
@@ -312,27 +312,27 @@
           "generated_at": {
             "type": "string",
             "format": "date-time",
-            "example": "2026-12-06T09:44:22.339864Z"
+            "example": "2026-12-13T15:19:38.504794Z"
           },
           "total_modules": {
             "type": "integer",
-            "example": 764
+            "example": 775
           },
           "total_historical_modules": {
             "type": "integer",
-            "example": 4822
+            "example": 4823
           },
           "total_modules_in_process": {
             "type": "integer",
-            "example": 176
+            "example": 172
           },
           "total_certificates_with_algorithms": {
             "type": "integer",
-            "example": 1968
+            "example": 1980
           },
           "total_certificate_details": {
             "type": "integer",
-            "example": 5586
+            "example": 5598
           },
           "source": {
             "type": "string",
@@ -370,39 +370,39 @@
         "properties": {
           "Certificate Number_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618"
           },
           "Certificate Number": {
             "type": "string",
-            "example": "5605"
+            "example": "5618"
           },
           "Vendor Name": {
             "type": "string",
-            "example": "Google, LLC"
+            "example": "Blackberry Limited"
           },
           "Module Name": {
             "type": "string",
-            "example": "Look-aside Cryptography and Compression Engine (LCE)"
+            "example": "Security Builder FIPS Java Module"
           },
           "Module Type": {
             "type": "string",
-            "example": "Hardware"
+            "example": "Software"
           },
           "Validation Date": {
             "type": "string",
-            "example": "11/26/2026"
+            "example": "12/12/2026"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618"
           },
           "module_name": {
             "type": "string",
-            "example": "Look-aside Cryptography and Compression Engine (LCE)"
+            "example": "Security Builder FIPS Java Module"
           },
           "standard": {
             "type": "string",
@@ -414,7 +414,7 @@
           },
           "sunset_date": {
             "type": "string",
-            "example": "11/25/2031"
+            "example": "12/11/2031"
           },
           "overall_level": {
             "type": "integer",
@@ -422,27 +422,19 @@
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #5550 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
+            "example": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
           },
           "module_type": {
             "type": "string",
-            "example": "Hardware"
+            "example": "Software"
           },
           "embodiment": {
             "type": "string",
-            "example": "SingleChip"
+            "example": "MultiChipStand"
           },
           "description": {
             "type": "string",
-            "example": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes."
-          },
-          "algorithm_extraction": {
-            "type": "object",
-            "additionalProperties": true
-          },
-          "detail_available": {
-            "type": "boolean",
-            "example": true
+            "example": "The Security Builder FIPS Java Module is a standards-based cryptographic toolkit written in Java. It supports optimized Elliptic Curve Cryptography and provides application developers with sophisticated tools to flexibly integrate encryption, digital signatures and other security mechanisms into Java-based applications. The Security Builder FIPS Java Module is intended for use by developers who want government level security and can also be used in conjunction with other Certicom developer toolkits including Security Builder PKI-J and Security Builder SSL-J."
           },
           "algorithms": {
             "type": "array",
@@ -451,8 +443,8 @@
             },
             "example": [
               "AES",
-              "ECDSA",
-              "EDDSA"
+              "CVL",
+              "DES"
             ]
           },
           "algorithms_detailed": {
@@ -461,10 +453,18 @@
               "type": "string"
             },
             "example": [
-              "AES-CMAC A7461 Direction - Generation | Key Length - 128, 192, 256 | SP 800- | 38B",
-              "AES-CTR A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
-              "AES-ECB A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A"
+              "AES-CBC A6985 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+              "AES-CCM A6985 Key Length - 128, 192, 256 SP 800- | 38C",
+              "AES-CFB128 A6985 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A"
             ]
+          },
+          "algorithm_extraction": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "detail_available": {
+            "type": "boolean",
+            "example": true
           },
           "software_versions": {
             "type": "string",
@@ -880,7 +880,7 @@
         "properties": {
           "certificate_number": {
             "type": "string",
-            "example": "5605"
+            "example": "5595"
           },
           "dataset": {
             "type": "string",
@@ -888,27 +888,27 @@
           },
           "generated_at": {
             "type": "string",
-            "example": "2026-12-06T09:44:22.339864Z"
+            "example": "2026-12-13T15:19:38.504794Z"
           },
           "nist_page_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5595"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5605"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5595"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5605.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5595.pdf"
           },
           "vendor_name": {
             "type": "string",
-            "example": "Google, LLC"
+            "example": "Amazon Web Services, Inc."
           },
           "module_name": {
             "type": "string",
-            "example": "Look-aside Cryptography and Compression Engine (LCE)"
+            "example": "AWS-LC 4 Cryptographic Module (dynamic)"
           },
           "standard": {
             "type": "string",
@@ -920,11 +920,11 @@
           },
           "module_type": {
             "type": "string",
-            "example": "Hardware"
+            "example": "Software"
           },
           "embodiment": {
             "type": "string",
-            "example": "SingleChip"
+            "example": "MultiChipStand"
           },
           "overall_level": {
             "type": "integer",
@@ -932,7 +932,7 @@
           },
           "validation_date": {
             "type": "string",
-            "example": "11/26/2026"
+            "example": "11/19/2026"
           },
           "validation_dates": {
             "type": "array",
@@ -940,20 +940,20 @@
               "type": "string"
             },
             "example": [
-              "11/26/2026"
+              "11/19/2026"
             ]
           },
           "sunset_date": {
             "type": "string",
-            "example": "11/25/2031"
+            "example": "11/18/2031"
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode with module Integrated Compute Complex (ICC) validated to FIPS 140-3 under Cert. #5550 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
+            "example": "When operated in approved mode. When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
           },
           "description": {
             "type": "string",
-            "example": "The Look-aside Cryptography and Compression Engine (LCE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides lookaside cryptography services including bulk encryption, cryptographic hashing, Integrity Checksum Value (ICV) verification, and compression services. The module also supports operation chaining including cryptographic and pipeline compressing/decompressing and verification as well as standalone or combined DMA data (payload) transfers between nodes."
+            "example": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It's based on code from the Google BoringSSL project and the OpenSSL project."
           },
           "software_versions": {
             "type": "string",
@@ -976,8 +976,8 @@
               "type": "string"
             },
             "example": [
-              "Non-invasive security: N/A",
-              "Mitigation of other attacks: N/A"
+              "Physical security: N/A",
+              "Non-invasive security: N/A"
             ]
           },
           "related_files": {
@@ -1009,8 +1009,8 @@
             },
             "example": [
               "AES",
-              "ECDSA",
-              "EDDSA"
+              "CVL",
+              "DRBG"
             ]
           },
           "algorithms_detailed": {
@@ -1019,9 +1019,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CMAC A7461 Direction - Generation | Key Length - 128, 192, 256 | SP 800- | 38B",
-              "AES-CTR A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A",
-              "AES-ECB A683 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38A"
+              "AES-CBC A7839, A7844 | A7849, A7860 | A7866, A7869 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+              "AES-CCM A7839, A7844 | A7849, A7860 | A7866, A7869 | Key Length - 128 | Tag Length - 32 | IV Length - IV Length: 104 | Payload Length - Payload Length: 0-256 | Increment 8 | AAD Length - AAD Length: 0, 256, 65536 | SP 800- | 38C",
+              "AES-CMAC A7839, A7844 | A7849, A7860 | A7866, A7869 | Direction - Generation, Verification | Key Length - 128, 256 | MAC Length - MAC Length: 32-128 | Increment 8 | Message Length - Message Length: 0- | 65536 Increment 8 | SP 800- | 38B"
             ]
           }
         }

@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5613"
+  },
+  "certificate": {
+    "certificate_number": "5613",
+    "dataset": "active",
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5613",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5613",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5613.pdf",
+    "vendor_name": "Silvus Technologies",
+    "module_name": "Silvus Streamcaster Series Mesh 4k Radio",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipStand",
+    "overall_level": 2,
+    "validation_date": "12/11/2026",
+    "validation_dates": [
+      "12/11/2026"
+    ],
+    "sunset_date": "12/10/2031",
+    "caveat": "When operated in approved mode and installed, initialized and configured as specified in Section 11 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "StreamCaster 4k series MIMO MANET radios provide wireless video, audio, and data connectivity. It is self-forming, self-healing, and automatically adapts to dynamic channels without the need for infrastructure. The StreamCaster radio has a powerful built-in web-based network management tool to facilitate monitoring and controlling of a large multi-hop network consisting of many StreamCaster radios.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5613.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/11/2026",
+        "type": "Initial",
+        "lab": "Gossamer Security Solutions"
+      }
+    ],
+    "vendor": {
+      "name": "Silvus Technologies",
+      "website_url": "http://www.silvustechnologies.com",
+      "address_lines": [
+        "10990 Wilshire Blvd. STE 1600",
+        "Los Angeles, CA 90024",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Brian Herdeg",
+      "contact_email": "brian.herdeg@silvustechnologies.com",
+      "contact_phone": "310-479-3333"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "DRBG",
+      "DSA",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "ML-DSA",
+      "ML-KEM",
+      "SHA",
+      "SSH",
+      "TLS"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A8209 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "HMAC-SHA2- | 256 | A8209 MAC - MAC: 256 | Key Length - Key Length: 256 | FIPS 198-1",
+      "HMAC-SHA2- | 384 | A8209 MAC - MAC: 384 | Key Length - Key Length: 384 | FIPS 198-1",
+      "HMAC-SHA2- | 512 | A8209 MAC - MAC: 512 | Key Length - Key Length: 512 | FIPS 198-1",
+      "SHA2-256 A8209 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHA2-384 A8209 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHA2-512 A8209 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4 | Silvus streamscape_SSL_v2.0",
+      "AES-CFB128 A7756 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-GCM A7756 Key Length - 256 SP 800-38D",
+      "Counter DRBG A7756 Prediction Resistance - Yes SP 800-90A | Rev. 1",
+      "ECDSA | KeyGen | (FIPS186-5) | A7756 Curve - P-256, P-384, P-521 | Secret Generation Mode - testing candidates | FIPS 186-5",
+      "ECDSA SigGen | (FIPS186-5) | A7756 Curve - P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-384, SHA2-512 | FIPS 186-5",
+      "ECDSA SigVer | (FIPS186-5) | A7756 Curve - P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-256, SHA2-384, SHA2- | 512 | FIPS 186-5",
+      "HMAC-SHA-1 A7756 MAC - MAC: 160 | Key Length - Key Length: 256, 448 | FIPS 198-1",
+      "HMAC-SHA2- | 224 | A7756 MAC - MAC: 224 | Key Length - Key Length: 256, 448 | FIPS 198-1",
+      "HMAC-SHA2- | 256 | A7756 MAC - MAC: 256 | Key Length - Key Length: 256, 448 | FIPS 198-1",
+      "HMAC-SHA2- | 384 | A7756 MAC - MAC: 32-384 Increment 8 | Key Length - Key Length: 256 | FIPS 198-1",
+      "HMAC-SHA2- | 512 | A7756 MAC - MAC: 512 | Key Length - Key Length: 256, 448, 512 | FIPS 198-1",
+      "KAS-ECC-SSC | Sp800-56Ar3 | A7756 Domain Parameter Generation Methods - P-256 | P-384, P-521 | Scheme - | ephemeralUnified - | KAS Role - initiator, responder | SP 800-56A | Rev. 3",
+      "KDA OneStep | SP800-56Cr2 | A7756 Auxiliary Function Methods -",
+      "Auxiliary Function Name - SHA2-256 | MAC Salting Methods - default | Fixed Info Pattern - uPartyInfo||vPartyInfo | SP 800-56C | Rev. 2 | Fixed Info Encoding - concatenation | Derived Key Length - 256 | Shared Secret Length - Shared Secret Length | 256-1024 Increment 8",
+      "KDF IKEv2",
+      "(CVL) | A7756 Initiator Nonce Length - Initiator Nonce Length | 128-2048 Increment 8 | Responder Nonce Length - Responder Nonce | Length: 128-2048 Increment 8",
+      "Diffie-Hellman Shared Secret Length - Diffie-",
+      "Hellman Shared Secret Length: 256, 384, 528 | Derived Keying Material Length - Derived Keying | Material Length: 160-4096 Increment 8",
+      "Hash Algorithm - SHA-1, SHA2-256, SHA2-384",
+      "SHA2-512 | SP 800-135 | Rev. 1",
+      "KDF SNMP",
+      "(CVL) | A7756 Password Length - Password Length: 64, 128 | Engine ID - 12345678912345678900 | abcdef0123456789abcdef1234567890 | SP 800-135 | Rev. 1",
+      "ML-DSA | KeyGen",
+      "A7756 Parameter Sets - ML-DSA-44, ML-DSA-65, ML-",
+      "DSA-87 | FIPS 204",
+      "ML-DSA | SigGen | A7756 Signature Interfaces - external | Pre Hash - pure | Deterministic - No | External Mu - No",
+      "Parameter Sets - ML-DSA-44, ML-DSA-65, ML-",
+      "DSA-87 | Message Length - Message Length: 8-65536 | Increment 8 | Context Length - Context Length: 0-256 | Increment 8 | FIPS 204",
+      "ML-DSA SigVer A7756 Signature Interfaces - external | Pre Hash - pure | External Mu - No",
+      "ML-KEM | EncapDecap",
+      "A7756 Parameter Sets - ML-KEM-1024, ML-KEM-512",
+      "ML-KEM-768 | Functions - Decapsulation, Decapsulation Key | Check, Encapsulation, Encapsulation Key Check | FIPS 203",
+      "ML-KEM | KeyGen",
+      "ML-KEM-768 | FIPS 203",
+      "SHA-1 A7756 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHA2-224 A7756 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHA2-256 A7756 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHA2-384 A7756 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHA2-512 A7756 Message Length - Message Length: 112-2048 | Increment 8 | FIPS 180-4",
+      "SHAKE-128 A7756 Message Length - Message Length: 0-65536 | Increment 8 | Output Length - Output Length: 16-65536 | Increment 8 | FIPS 202",
+      "SHAKE-256 A7756 Message Length - Message Length: 0-65536 | Increment 8 | Output Length - Output Length: 16-65536 | Increment 8 | FIPS 202",
+      "TLS v1.3 KDF",
+      "(CVL)",
+      "A7756 HMAC Algorithm - SHA2-256, SHA2-384",
+      "KDF Running Modes - DHE | SP 800-135 | Rev. 1 | Silvus streamscape_HardwareGCM_v2.0",
+      "AES-GCM A7757 Direction - Decrypt, Encrypt | IV Generation - Internal | IV Generation Mode - 8.2.1 | Key Length - 256 | Tag Length - 96 | IV Length - IV Length: 96 | Payload Length - Payload Length: 512-12288 | Increment 512 | AAD Length - AAD Length: 8, 16, 32, 64 | SP 800-38D | Name Properties Implementation Reference | Cryptographic | Key Generation | (CKG) | Key | Type:Symmetric | and Asymmetric | performs Cryptographic Key | Generation (CKG) for keys as | per section 4 example 1 in | SP800-133rev2. | N/A for this module. | Name Caveat Use and Function",
+      "AES No | security | claimed | For WPA2 controlled 802.11. This algorithm is not used | whatsoever to meet any FIPS 140-3 requirements. This algorithm",
+      "does not access or share CSPs used during an approved service. | The algorithm is redundant to an approved algorithm. The module",
+      "uses TLS v1.3 to encrypt all configuration traffic, hence the use of",
+      "AES is redundant. The use of this algorithm is unambiguous and | cannot be easily confused for a security function. As per FIPS",
+      "140-3 IG 2.4.A, TLS V1.3 is a secure channel operated over an | insecure communications channel (WPA2/WPA3).",
+      "KDF No | security | claimed | PBKDF2 for WPA2. This algorithm is not used whatsoever to meet | any FIPS 140-3 requirements. This algorithm does not access or",
+      "share CSPs used during an approved service. The algorithm is",
+      "redundant to an approved algorithm. The module uses TLS v1.3 | to encrypt all configuration traffic, hence the use of PBKDF2 is | redundant. The use of this algorithm is unambiguous and cannot | be easily confused for a security function. As per FIPS 140-3 IG",
+      "2.4.A, TLS V1.3 is a secure channel operated over an insecure | communications channel (WPA2/WPA3). | X25519 Key | Agreement | No | security | claimed",
+      "X25519 is used as the non-ML-KEM portion of the Approved | Hybrid scheme in TLSv1.3.This algorithm is not used whatsoever | to meet any FIPS 140-3 requirements. This algorithm does not",
+      "access or share CSPs used during an approved service. The | within the TLSv1.3 protocol. This is enforced by the module, and | is not used for other purposes in the approved mode or offered as | an independent approved service to an operator.",
+      "SSH KAS - ECDHE P-521 SSH key agreement.",
+      "SSH KDF - SHA 512 SSH KDF.",
+      "SSH Cipher - AES CTR 256-bit SSH Data Encryption.",
+      "SSH Integrity - HMAC-SHA-256 SSH Data Integrity"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5613.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 13,
+      "detailed_algorithm_count": 70,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5613.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

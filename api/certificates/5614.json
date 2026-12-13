@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5614"
+  },
+  "certificate": {
+    "certificate_number": "5614",
+    "dataset": "active",
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5614",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5614",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5614.pdf",
+    "vendor_name": "Solidigm Inc.",
+    "module_name": "Solidigm™ P5430 SSD",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipEmbed",
+    "overall_level": 2,
+    "validation_date": "12/11/2026",
+    "validation_dates": [
+      "12/11/2026"
+    ],
+    "sunset_date": "12/10/2031",
+    "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. The tamper evident seals installed as indicated in the Security Policy.",
+    "description": "The Solidigm™ P5430 SSD module provides data-at-rest protection, using AES-XTS-256 to encrypt user data prior to being written to media.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5614.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/11/2026",
+        "type": "Initial",
+        "lab": "Acumen Security"
+      }
+    ],
+    "vendor": {
+      "name": "Solidigm Inc.",
+      "website_url": "http://www.solidigm.com",
+      "address_lines": [
+        "10951 White Rock Road",
+        "Rancho Cordova, CA 95670",
+        "United States"
+      ],
+      "country": "United States",
+      "contact_name": "FIPS Certified Solidigm SSDs",
+      "contact_email": "Security@Solidigm.com",
+      "contact_phone": "279-895-9665"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "HMAC",
+      "KDF",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-ECB A2879 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A",
+      "AES-ECB A2881 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38A",
+      "AES-KW A2881 Direction - Decrypt, Encrypt | Cipher - Cipher | Key Length - 256 | Payload Length - Payload Length: 320, 384 | 1024, 1280, 4096 | SP 800-38F",
+      "AES-XTS | Testing | Revision 2.0 | A2879 Direction - Decrypt, Encrypt | Key Length - 256 | Payload Length - Payload Length: 4128, 4256 | Tweak Mode - Hex | Data Unit Length Matches Payload Length - Yes | SP 800-38E",
+      "HMAC DRBG A2881 Prediction Resistance - No | Supports Reseed - Yes",
+      "Mode - SHA2-256 | Entropy Input - Entropy Input: 2048 | Nonce - Nonce: 256 | Personalization String Length - Personalization | String Length: 0 | Additional Input - Additional Input: 0 | Returned Bits - 256, 2880, 3200, 384, 4096, 512 | SP 800-90A | Rev. 1",
+      "HMAC-SHA2- | 256 | A2881 MAC - MAC: 32 | Key Length - Key Length: 256 | FIPS 198-1",
+      "KDF SP800-108 A2881 KDF Mode - Counter",
+      "MAC Mode - HMAC-SHA2-256 | Supported Lengths - Supported Lengths: 256 | Fixed Data Order - Before Fixed Data | Counter Length - 32 | Supports Empty IV - No | Custom Key In Length - 0 | SP 800-108 | Rev. 1",
+      "PBKDF A2881 Iteration Count - Iteration Count: 10000 | HMAC Algorithm - SHA2-256 | Password Length - Password Length: 32 | Salt Length - Salt Length: 256 | Key Data Length - Key Data Length: 256 | SP 800-132",
+      "RSA SigVer | (FIPS186-4) | A2880 Signature Type - PKCS 1.5 | Modulo - 2048 | FIPS 186-4 | Hash Pair -",
+      "Hash Algorithm - SHA2-256 | Public Exponent Mode - Fixed | Fixed Public Exponent - 010001",
+      "RSA SigVer | (FIPS186-4) | A2881 Signature Type - PKCS 1.5 | Modulo - 2048 | Hash Pair -",
+      "Hash Algorithm - SHA2-256 | Public Exponent Mode - Fixed | Fixed Public Exponent - 010001 | FIPS 186-4",
+      "SHA2-256 A2880 Message Length - Message Length: 0-65504 | Increment 32 | FIPS 180-4",
+      "SHA2-256 A2881 Message Length - Message Length: 64, 128 | 256, 768, 800, 928, 1024, 1056, 1120, 2824 | 3080, 4064, 4096, 5152, 8192, 65528 | FIPS 180-4 | Name Properties Implementation Reference | CKG Key | Type:Symmetric | Auxiliary Cryptographic | Engine | [SP 800-133] rev 2 Section 4 | Scenario 1, 6.1 and 6.2 | N/A for this module. | Name Caveat Use and Function | SP 800-108 | (non- | compliant) | No security | claimed per IG | 2.4.A Example 2",
+      "Used to derive a key (PSID HMAC Key) using a non- | SSP (Device Root Key) and also used to derive another | non-SSP (Ephemeral Blob Encryption Key) which | encrypts already encrypted key blobs",
+      "AES-CTR | (non- | compliant) | No security | claimed per IG | 2.4.A Example 2 | Used to wrap already encrypted key data using a non- | SSP (Blob Wear Leveling Key). Note, this algorithm | was CAVP tested but is not used in a way that claims | security | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5614.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 18,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5614.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T09:44:22.339864Z",
-    "total_modules": 764,
-    "total_historical_modules": 4822,
-    "total_modules_in_process": 176,
-    "total_certificates_with_algorithms": 1968,
-    "total_certificate_details": 5586,
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "total_modules": 775,
+    "total_historical_modules": 4823,
+    "total_modules_in_process": 172,
+    "total_certificates_with_algorithms": 1980,
+    "total_certificate_details": 5598,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,34 +13,34 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 764,
-        "html_refreshed": 7,
+        "html_reused": 761,
+        "html_refreshed": 22,
         "html_failed": 0,
-        "pdf_reused": 764,
-        "pdf_refreshed": 0,
+        "pdf_reused": 761,
+        "pdf_refreshed": 14,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 764,
-        "algorithm_successes": 615,
+        "algorithm_cache_hits": 761,
+        "algorithm_successes": 627,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 0,
+        "algorithm_source_crawl4ai": 14,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 7
+        "certificates_deferred": 8
       },
       "historical": {
         "html_reused": 4822,
-        "html_refreshed": 1,
+        "html_refreshed": 2,
         "html_failed": 0,
-        "pdf_reused": 4822,
+        "pdf_reused": 4823,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4822,
+        "algorithm_cache_hits": 4823,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,23 +51,23 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5586,
-        "html_refreshed": 8,
+        "html_reused": 5583,
+        "html_refreshed": 24,
         "html_failed": 0,
-        "pdf_reused": 5586,
-        "pdf_refreshed": 0,
+        "pdf_reused": 5584,
+        "pdf_refreshed": 14,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5586,
-        "algorithm_successes": 1968,
+        "algorithm_cache_hits": 5584,
+        "algorithm_successes": 1980,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 0,
+        "algorithm_source_crawl4ai": 14,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 8
+        "certificates_deferred": 9
       },
       "concurrency": {
         "certificate_fetch": 8,
@@ -79,8 +79,8 @@
   },
   "index": "vendors",
   "field": "vendor_name",
-  "key_count": 1162,
-  "entry_count": 5475,
+  "key_count": 1166,
+  "entry_count": 5487,
   "keys": {
     "128 Technology": [
       {
@@ -3308,6 +3308,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5617",
+        "dataset": "active",
+        "path": "/api/certificates/5617.json",
+        "vendor_name": "Amazon Web Services, Inc.",
+        "module_name": "Amazon Linux 2023 Kernel Cryptographic API",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 8
       }
     ],
     "Ampex Data Systems Corporation": [
@@ -5600,6 +5610,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5610",
+        "dataset": "active",
+        "path": "/api/certificates/5610.json",
+        "vendor_name": "AudioCodes Ltd.",
+        "module_name": "AudioCodes CM1 Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
       }
     ],
     "Authenex, Inc.": [
@@ -6404,6 +6424,28 @@
         "algorithm_count": 0
       }
     ],
+    "Blackberry Limited": [
+      {
+        "certificate_number": "5609",
+        "dataset": "active",
+        "path": "/api/certificates/5609.json",
+        "vendor_name": "Blackberry Limited",
+        "module_name": "Security Builder FIPS Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 16
+      },
+      {
+        "certificate_number": "5618",
+        "dataset": "active",
+        "path": "/api/certificates/5618.json",
+        "vendor_name": "Blackberry Limited",
+        "module_name": "Security Builder FIPS Java Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
+      }
+    ],
     "BlackRidge Technology International, Inc.": [
       {
         "certificate_number": "3151",
@@ -6696,6 +6738,18 @@
         "standard": "FIPS 140-2",
         "status": "Historical",
         "algorithm_count": 0
+      }
+    ],
+    "Bluebird Inc.": [
+      {
+        "certificate_number": "5612",
+        "dataset": "active",
+        "path": "/api/certificates/5612.json",
+        "vendor_name": "Bluebird Inc.",
+        "module_name": "BoringCrypto",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "BlueCat Networks": [
@@ -12870,6 +12924,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 11
+      },
+      {
+        "certificate_number": "5608",
+        "dataset": "active",
+        "path": "/api/certificates/5608.json",
+        "vendor_name": "Cisco Systems, Inc.",
+        "module_name": "Cisco 8808 Router with MACsec",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ],
     "Citrix Systems, Inc.": [
@@ -14814,6 +14878,18 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 8
+      }
+    ],
+    "DataPatrol L.L.C-FZ": [
+      {
+        "certificate_number": "5611",
+        "dataset": "active",
+        "path": "/api/certificates/5611.json",
+        "vendor_name": "DataPatrol L.L.C-FZ",
+        "module_name": "DataPatrol Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 15
       }
     ],
     "DataStax, Inc.": [
@@ -25968,6 +26044,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5616",
+        "dataset": "active",
+        "path": "/api/certificates/5616.json",
+        "vendor_name": "IDEMIA",
+        "module_name": "IDEMIA FIDO 213",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 8
       }
     ],
     "Identity Automation": [
@@ -40423,12 +40509,12 @@
       },
       {
         "certificate_number": "4917",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4917.json",
         "vendor_name": "Palo Alto Networks, Inc.",
         "module_name": "WildFire 11.0 WF-500 and WF-500-B",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -47876,6 +47962,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 12
+      },
+      {
+        "certificate_number": "5607",
+        "dataset": "active",
+        "path": "/api/certificates/5607.json",
+        "vendor_name": "SAP SE",
+        "module_name": "SAP SE Garden Linux 1877 Kernel Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 8
       }
     ],
     "Saviynt": [
@@ -49318,6 +49414,18 @@
         "algorithm_count": 0
       }
     ],
+    "Silvus Technologies": [
+      {
+        "certificate_number": "5613",
+        "dataset": "active",
+        "path": "/api/certificates/5613.json",
+        "vendor_name": "Silvus Technologies",
+        "module_name": "Silvus Streamcaster Series Mesh 4k Radio",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 13
+      }
+    ],
     "Silvus Technologies, Inc.": [
       {
         "certificate_number": "3352",
@@ -49626,7 +49734,7 @@
         "dataset": "active",
         "path": "/api/certificates/4851.json",
         "vendor_name": "Solidigm Inc.",
-        "module_name": "Solidigm® P5316 SSD (ADP-R)",
+        "module_name": "Solidigm™ P5316 SSD (ADP-R)",
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 7
@@ -49636,10 +49744,30 @@
         "dataset": "active",
         "path": "/api/certificates/4866.json",
         "vendor_name": "Solidigm Inc.",
-        "module_name": "Solidigm® P5520 SSD (ADP-RR)",
+        "module_name": "Solidigm™ P5520 SSD (ADP-RR)",
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 7
+      },
+      {
+        "certificate_number": "5614",
+        "dataset": "active",
+        "path": "/api/certificates/5614.json",
+        "vendor_name": "Solidigm Inc.",
+        "module_name": "Solidigm™ P5430 SSD",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 6
+      },
+      {
+        "certificate_number": "5615",
+        "dataset": "active",
+        "path": "/api/certificates/5615.json",
+        "vendor_name": "Solidigm Inc.",
+        "module_name": "Solidigm™ P5336 SSD",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 6
       }
     ],
     "Solo.io": [

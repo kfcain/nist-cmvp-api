@@ -1,41 +1,33 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T09:44:22.339864Z",
-    "dataset": "active",
+    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4917"
   },
   "certificate": {
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "cached",
-      "configured_source": "crawl4ai",
-      "source": "firecrawl",
-      "source_url": null,
-      "cached": true,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 0,
-      "detailed_algorithm_count": 0
-    },
-    "caveat": "Interim Validation. When installed, initialized and configured as specified in Section 11 of the Security Policy. The tamper evident seals and physical kit installed as indicated in the Security Policy. The module generates SSPs (e.g., keys) whose strengths are modified by available entropy",
-    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4917",
     "certificate_number": "4917",
-    "dataset": "active",
-    "description": "The WildFire 11.0 WF-500 and WF-500-B module identifies unknown malware, zero-day exploits, and Advanced Persistent Threats (APTs) through dynamic analysis, and automatically disseminates protection in near real-time to help security teams meet the challenge of advanced cyber-attacks.",
-    "embodiment": "Multi-Chip Stand Alone",
-    "firmware_versions": null,
-    "generated_at": "2026-12-06T09:44:22.339864Z",
-    "hardware_versions": null,
-    "module_name": "WildFire 11.0 WF-500 and WF-500-B",
-    "module_type": "Hardware",
+    "dataset": "historical",
+    "generated_at": "2026-12-13T15:19:38.504794Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4917",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4917",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4917.pdf",
+    "vendor_name": "Palo Alto Networks, Inc.",
+    "module_name": "WildFire 11.0 WF-500 and WF-500-B",
+    "standard": "FIPS 140-3",
+    "status": "Historical",
+    "module_type": "Hardware",
+    "embodiment": "Multi-Chip Stand Alone",
     "overall_level": 2,
-    "related_files": [
-      {
-        "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4917.pdf"
-      }
+    "validation_date": "12/13/2024",
+    "validation_dates": [
+      "12/13/2024"
     ],
+    "sunset_date": null,
+    "caveat": "Interim Validation. When installed, initialized and configured as specified in Section 11 of the Security Policy. The tamper evident seals and physical kit installed as indicated in the Security Policy. The module generates SSPs (e.g., keys) whose strengths are modified by available entropy",
+    "description": "The WildFire 11.0 WF-500 and WF-500-B module identifies unknown malware, zero-day exploits, and Advanced Persistent Threats (APTs) through dynamic analysis, and automatically disseminates protection in near real-time to help security teams meet the challenge of advanced cyber-attacks.",
+    "software_versions": null,
+    "hardware_versions": "910-000097 with Physical Kit 920-000145, 910-000270 with Physical Kit 920-000318",
+    "firmware_versions": "11.0.4",
     "security_level_exceptions": [
       "Roles, services, and authentication: Level 3",
       "Operational environment: N/A",
@@ -43,35 +35,59 @@
       "Life-cycle assurance: Level 3",
       "Mitigation of other attacks: N/A"
     ],
-    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4917.pdf",
-    "software_versions": null,
-    "standard": "FIPS 140-3",
-    "status": "Active",
-    "sunset_date": "12/12/2026",
-    "validation_date": "12/13/2024",
-    "validation_dates": [
-      "12/13/2024"
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4917.pdf"
+      },
+      {
+        "label": "Consolidated Certificate",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/certificates/December 2024_060125_0402.pdf"
+      }
     ],
     "validation_history": [
       {
         "date": "12/13/2024",
-        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab",
-        "type": "Initial"
+        "type": "Initial",
+        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
       }
     ],
     "vendor": {
+      "name": "Palo Alto Networks, Inc.",
+      "website_url": "http://www.paloaltonetworks.com",
       "address_lines": [
         "3000 Tannery Way",
         "Santa Clara, California 95054",
         "USA"
       ],
-      "contact_email": "certifications@paloaltonetworks.com",
-      "contact_name": "Jake Bajic",
-      "contact_phone": "408-753-4000",
       "country": "USA",
-      "name": "Palo Alto Networks, Inc.",
-      "website_url": "http://www.paloaltonetworks.com"
+      "contact_name": "Jake Bajic",
+      "contact_email": "certifications@paloaltonetworks.com",
+      "contact_phone": "408-753-4000"
     },
-    "vendor_name": "Palo Alto Networks, Inc."
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "firecrawl",
+      "source_url": null,
+      "cached": true,
+      "fallback_used": true,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 0,
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4917.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4917.pdf",
+          "status": "no_algorithms"
+        }
+      ]
+    }
   }
 }
