@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5609"
   },
   "certificate": {
     "certificate_number": "5609",
     "dataset": "active",
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5609",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5609",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5609.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Randy Tsang",
       "contact_email": "rtsang@blackberry.com",
       "contact_phone": "289-261-4189"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5609.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 16,
+      "detailed_algorithm_count": 113
     },
     "algorithms": [
       "AES",
@@ -191,25 +203,6 @@
       "KAS-ECC [NIST SP | 800-56A] | Key Establishment, elliptic curves secp160r1, secp192r1, sect163k1 | sect163r1, sect163r2 and wtls5.",
       "KTS-IFC [NIST SP | 800-56B] | Key Wrapping, modulus < 2048 | ECIES [ANSI X9.63] Encryption/Decryption | XDH [RFC 7748] Key Exchange",
       "DSA [FIPS 186-4] Digital Signature Generation | The table above lists the cryptographic algorithms used by the module that are neither approved nor allowed."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5609.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 16,
-      "detailed_algorithm_count": 113,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5609.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

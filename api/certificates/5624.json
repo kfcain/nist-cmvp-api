@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5624"
+  },
+  "certificate": {
+    "certificate_number": "5624",
+    "dataset": "active",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5624",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5624",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5624.pdf",
+    "vendor_name": "HP Inc.",
+    "module_name": "HP Inc. Linux KCAPI FIPS Module",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Software",
+    "embodiment": "MultiChipStand",
+    "overall_level": 1,
+    "validation_date": "12/18/2026",
+    "validation_dates": [
+      "12/18/2026"
+    ],
+    "sunset_date": "12/17/2031",
+    "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "Linux Kernel Crypto API cryptographic module used to provide cryptographic services within the HP FutureSmart firmware for HP Enterprise Imaging & Printing devices.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5624.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/18/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "HP Inc.",
+      "website_url": "https://www.hp.com",
+      "address_lines": [
+        "1501 Page Mill Road",
+        "Palo Alto, CA 94304",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Gerardo Colunga",
+      "contact_email": "gerardo.del.colunga@hp.com",
+      "contact_phone": "650-857-1501"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "ECDH",
+      "HMAC",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A8823, A8824, A8826 | A8827 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "HMAC DRBG A8823 Prediction Resistance - No",
+      "Mode - SHA2-256, SHA2-512 | SP 800-90A | Rev. 1",
+      "HMAC-SHA2- | 256 | A8823, A8824, A8827 | A8828 | Key Length - Key Length: 112-262144 | Increment 8 | FIPS 198-1",
+      "HMAC-SHA2- | 384 | A8823, A8825, A8828 Key Length - Key Length: 112-262144 | Increment 8 | FIPS 198-1 | HP Inc. Linux KCAPI FIPS Module",
+      "HMAC-SHA2- | 512 | A8823, A8825, A8828 Key Length - Key Length: 112-262144 | Increment 8 | FIPS 198-1",
+      "SHA2-256 A8823, A8824, A8827 | A8828 | Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-384 A8823, A8825, A8828 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4",
+      "SHA2-512 A8823, A8825, A8828 Message Length - Message Length: 0-65536 | Increment 8 | FIPS 180-4 | N/A for this module. | N/A for this module. | N/A for this module. | MD5, GHASH Message digest",
+      "SHA-1, SHA-224, SHA3-224, SHA3-",
+      "256, SHA3-384, SHA3-512 | Message digest (not CAVP tested)",
+      "AES-XCBC Symmetric encryption; Symmetric decryption",
+      "AES-ECB, AES-CTR, AES-XTS, AES- | CBC-CTS | Symmetric encryption (not CAVP tested); Symmetric decryption | (not CAVP tested)",
+      "AES-CCM, AES-GCM Authenticated symmetric encryption (not CAVP tested) | Authenticated symmetric decryption (not CAVP tested)",
+      "AES-CBC-MAC Message authentication",
+      "AES-CMAC Message authentication (not CAVP tested)",
+      "RSA (no padding) Signature generation; Signature verification | HP Inc. Linux KCAPI FIPS Module",
+      "RSA-PKCS#1 v1.5 Signature generation (not CAVP tested); Signature verification (not | CAVP tested)",
+      "ECDH Shared secret computation (not CAVP tested)",
+      "HMAC DRBG with SHA-256, SHA-",
+      "384, SHA-512 with PR | Random number generation (not CAVP tested) | deflate, zlibdeflate Compression; Decompression | crc32, crct10dif Error detection code"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5624.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 21,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5624.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

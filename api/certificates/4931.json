@@ -1,10 +1,69 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
-    "dataset": "active",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4931"
   },
   "certificate": {
+    "certificate_number": "4931",
+    "dataset": "historical",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4931",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4931",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf",
+    "vendor_name": "Fortinet Technologies Inc.",
+    "module_name": "FortiClient Crypto Library",
+    "standard": "FIPS 140-3",
+    "status": "Historical",
+    "module_type": "Software",
+    "embodiment": "Multi-Chip Stand Alone",
+    "overall_level": 1,
+    "validation_date": "12/20/2024",
+    "validation_dates": [
+      "12/20/2024"
+    ],
+    "sunset_date": null,
+    "caveat": "Interim Validation. When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of the minimum strength of generated SSPs (e.g., keys)",
+    "description": "The module provides cryptographic support for FortiClient, Fortinet’s endpoint security application. The module provides FIPS 140-3 validated cryptographic support for services such as IPSEC and SSL VPN.",
+    "software_versions": "7.0.2",
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf"
+      },
+      {
+        "label": "Consolidated Certificate",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/certificates/December 2024_060125_0402.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/20/2024",
+        "type": "Initial",
+        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+      }
+    ],
+    "vendor": {
+      "name": "Fortinet Technologies Inc.",
+      "website_url": "http://www.fortinet.com",
+      "address_lines": [
+        "899 Kifer Road",
+        "Suite 100",
+        "Sunnyvale, California 94086",
+        "United States"
+      ],
+      "country": "United States",
+      "contact_name": "Alan Kaye",
+      "contact_email": "akaye@fortinet.com",
+      "contact_phone": "613-225-9381"
+    },
     "algorithm_extraction": {
       "schema_version": "1.0",
       "status": "cached",
@@ -12,65 +71,22 @@
       "source": "firecrawl",
       "source_url": null,
       "cached": true,
-      "fallback_used": false,
+      "fallback_used": true,
       "cache_version": "2026-04-15-legacy-v1",
       "algorithm_count": 0,
-      "detailed_algorithm_count": 0
-    },
-    "caveat": "Interim Validation. When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of the minimum strength of generated SSPs (e.g., keys)",
-    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4931",
-    "certificate_number": "4931",
-    "dataset": "active",
-    "description": "The module provides cryptographic support for FortiClient, Fortinet’s endpoint security application. The module provides FIPS 140-3 validated cryptographic support for services such as IPSEC and SSL VPN.",
-    "embodiment": "Multi-Chip Stand Alone",
-    "firmware_versions": null,
-    "generated_at": "2026-12-13T15:19:38.504794Z",
-    "hardware_versions": null,
-    "module_name": "FortiClient Crypto Library",
-    "module_type": "Software",
-    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4931",
-    "overall_level": 1,
-    "related_files": [
-      {
-        "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf"
-      }
-    ],
-    "security_level_exceptions": [
-      "Physical security: N/A",
-      "Non-invasive security: N/A",
-      "Mitigation of other attacks: N/A"
-    ],
-    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf",
-    "software_versions": null,
-    "standard": "FIPS 140-3",
-    "status": "Active",
-    "sunset_date": "12/19/2026",
-    "validation_date": "12/20/2024",
-    "validation_dates": [
-      "12/20/2024"
-    ],
-    "validation_history": [
-      {
-        "date": "12/20/2024",
-        "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab",
-        "type": "Initial"
-      }
-    ],
-    "vendor": {
-      "address_lines": [
-        "899 Kifer Road",
-        "Suite 100",
-        "Sunnyvale, California 94086",
-        "United States"
-      ],
-      "contact_email": "akaye@fortinet.com",
-      "contact_name": "Alan Kaye",
-      "contact_phone": "613-225-9381",
-      "country": "United States",
-      "name": "Fortinet Technologies Inc.",
-      "website_url": "http://www.fortinet.com"
-    },
-    "vendor_name": "Fortinet Technologies Inc."
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf",
+          "status": "no_algorithms"
+        }
+      ]
+    }
   }
 }

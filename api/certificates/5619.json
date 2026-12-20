@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5619"
+  },
+  "certificate": {
+    "certificate_number": "5619",
+    "dataset": "active",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5619",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5619",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5619.pdf",
+    "vendor_name": "Hitachi Vantara, Ltd.",
+    "module_name": "Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Software",
+    "embodiment": "MultiChipEmbed",
+    "overall_level": 1,
+    "validation_date": "12/14/2026",
+    "validation_dates": [
+      "12/14/2026"
+    ],
+    "sunset_date": "12/13/2031",
+    "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+    "description": "Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module provides cryptographic services for Hitachi Virtual Storage Platform (VSP).",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Physical security: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5619.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/14/2026",
+        "type": "Initial",
+        "lab": "ECSEC Laboratory Inc."
+      }
+    ],
+    "vendor": {
+      "name": "Hitachi Vantara, Ltd.",
+      "website_url": "https://www.hitachivantara.com/ja-jp",
+      "address_lines": [
+        "292 Yoshida-cho, Totsuka-ku",
+        "Yokoahama-shi, Kanagawa 244-0817",
+        "Japan"
+      ],
+      "country": "Japan",
+      "contact_name": "Kazuma Okamoto",
+      "contact_email": "kazuma.okamoto@hitachivantara.com",
+      "contact_phone": "81-45-870-1533"
+    },
+    "algorithms": [
+      "AES",
+      "HMAC",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A8552, A8553 | A8556 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+      "AES-CBC-CS3 A8552, A8553 | A8556 | Direction - decrypt, encrypt | Key Length - 128, 192, 256 | SP 800- | 38A | © Hitachi Vantara, Ltd. 2025",
+      "AES-CMAC A8552, A8553 | A8556 | Direction - Generation | Verification | Key Length - 128, 192, 256 | SP 800- | 38B",
+      "AES-CTR A8552, A8553 | A8556 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+      "AES-ECB A8552, A8553 | A8556 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
+      "AES-KW A8553, A8556 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38F",
+      "AES-XTS Testing | Revision 2.0 | A8552, A8553 | A8556 | Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800- | 38E",
+      "HMAC-SHA-1 A8551, A8557 MAC - MAC: 160 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-256 A8551, A8555 | A8557, A8558 | MAC - MAC: 256 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-384 A8555, A8557 MAC - MAC: 384 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA2-512 A8555, A8557 MAC - MAC: 512 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA3-256 A8557 MAC - MAC: 256 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA3-384 A8557 MAC - MAC: 384 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "HMAC-SHA3-512 A8557 MAC - MAC: 512 | Key Length - Key Length: 112- | 524288 Increment 8 | Message Length - Message | Length: 0-4096 Increment 8 | FIPS 198-1",
+      "SHA-1 A8551, A8557 Message Length - Message | Length: 0-65536 Increment 8 | FIPS 180-4 | © Hitachi Vantara, Ltd. 2025",
+      "SHA2-256 A8551, A8554 | A8555, A8557 | A8558 | Message Length - Message | Length: 0-65536 Increment 8 | FIPS 180-4",
+      "SHA2-384 A8555, A8557 Message Length - Message | Length: 0-65536 Increment 8 | FIPS 180-4",
+      "SHA2-512 A8555, A8557 Message Length - Message | Length: 0-65536 Increment 8 | FIPS 180-4",
+      "SHA3-256 A8557 Message Length - Message | Length: 0-65536 Increment 8 | FIPS 202",
+      "SHA3-384 A8557 Message Length - Message | Length: 0-65536 Increment 8 | FIPS 202",
+      "SHA3-512 A8557 Message Length - Message | Length: 0-65536 Increment 8 | FIPS 202 | N/A for this module. | N/A for this module. | N/A for this module.",
+      "RSA-sigGen (pkcs1pad(rsa-",
+      "generic,sha256/sha384/sha512))",
+      "Used for RSA signature generation.",
+      "RSA-sigVer (pkcs1pad(rsa-",
+      "Used for RSA signature verification.",
+      "RSA-signaturePrimitive (rsa-generic) Used for RSA signature primitive | operation.",
+      "RSA-decryptionPrimitive (rsa-generic) Used for RSA decrypt primitive | operation."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5619.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 4,
+      "detailed_algorithm_count": 28,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5619.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

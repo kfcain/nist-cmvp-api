@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5615"
   },
   "certificate": {
     "certificate_number": "5615",
     "dataset": "active",
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5615",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5615",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5615.pdf",
@@ -59,6 +59,18 @@
       "contact_email": "Security@Solidigm.com",
       "contact_phone": "279-895-9665"
     },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5615.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 20
+    },
     "algorithms": [
       "AES",
       "DRBG",
@@ -88,25 +100,6 @@
       "claimed since the tests are mathematically the identical to the FIPS 186-4 RSA SigVer tests (IG | C.K additional comments #2 and #3). | Name Properties Implementation Reference | CKG Key | Type:Symmetric | Auxiliary Cryptographic | Engine | [SP 800-133] rev 2 Section 4 | Scenario 1, 6.1 and 6.2 | N/A for this module. | Name Caveat Use and Function | SP 800-108 | (non- | compliant) | No security | claimed per IG | 2.4.A Example 2",
       "Used to derive a key (PSID HMAC Key) using a non- | SSP (Device Root Key) and also used to derive another | non-SSP (Ephemeral Blob Encryption Key) which | encrypts already encrypted key blobs",
       "AES-CTR | (non- | compliant) | No security | claimed per IG | 2.4.A Example 2 | Used to wrap already encrypted key data using a non- | SSP (Blob Wear Leveling Key). Note, this algorithm was | CAVP tested but is not used in a way that claims security | N/A for this module."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5615.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 6,
-      "detailed_algorithm_count": 20,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5615.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

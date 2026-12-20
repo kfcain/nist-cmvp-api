@@ -187,7 +187,7 @@
         "operationId": "getModules",
         "responses": {
           "200": {
-            "description": "Currently 775 active validated modules with enriched details",
+            "description": "Currently 779 active validated modules with enriched details",
             "content": {
               "application/json": {
                 "schema": {
@@ -205,7 +205,7 @@
         "operationId": "getHistoricalModules",
         "responses": {
           "200": {
-            "description": "Currently 4823 historical modules",
+            "description": "Currently 4825 historical modules",
             "content": {
               "application/json": {
                 "schema": {
@@ -223,7 +223,7 @@
         "operationId": "getModulesInProcess",
         "responses": {
           "200": {
-            "description": "Currently 172 modules in process",
+            "description": "Currently 169 modules in process",
             "content": {
               "application/json": {
                 "schema": {
@@ -312,27 +312,27 @@
           "generated_at": {
             "type": "string",
             "format": "date-time",
-            "example": "2026-12-13T15:19:38.504794Z"
+            "example": "2026-12-20T07:27:19.987284Z"
           },
           "total_modules": {
             "type": "integer",
-            "example": 775
+            "example": 779
           },
           "total_historical_modules": {
             "type": "integer",
-            "example": 4823
+            "example": 4825
           },
           "total_modules_in_process": {
             "type": "integer",
-            "example": 172
+            "example": 169
           },
           "total_certificates_with_algorithms": {
             "type": "integer",
-            "example": 1980
+            "example": 1986
           },
           "total_certificate_details": {
             "type": "integer",
-            "example": 5598
+            "example": 5604
           },
           "source": {
             "type": "string",
@@ -370,39 +370,39 @@
         "properties": {
           "Certificate Number_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
           },
           "Certificate Number": {
             "type": "string",
-            "example": "5618"
+            "example": "5625"
           },
           "Vendor Name": {
             "type": "string",
-            "example": "Blackberry Limited"
+            "example": "Honeywell International Inc."
           },
           "Module Name": {
             "type": "string",
-            "example": "Security Builder FIPS Java Module"
+            "example": "Qualcomm® Inline Crypto Engine (UFS)"
           },
           "Module Type": {
             "type": "string",
-            "example": "Software"
+            "example": "Hardware"
           },
           "Validation Date": {
             "type": "string",
-            "example": "12/12/2026"
+            "example": "12/18/2026"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
           },
           "module_name": {
             "type": "string",
-            "example": "Security Builder FIPS Java Module"
+            "example": "Qualcomm® Inline Crypto Engine (UFS)"
           },
           "standard": {
             "type": "string",
@@ -414,7 +414,7 @@
           },
           "sunset_date": {
             "type": "string",
-            "example": "12/11/2031"
+            "example": "7/24/2029"
           },
           "overall_level": {
             "type": "integer",
@@ -422,19 +422,19 @@
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
+            "example": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
           },
           "module_type": {
             "type": "string",
-            "example": "Software"
+            "example": "Hardware"
           },
           "embodiment": {
             "type": "string",
-            "example": "MultiChipStand"
+            "example": "SingleChip"
           },
           "description": {
             "type": "string",
-            "example": "The Security Builder FIPS Java Module is a standards-based cryptographic toolkit written in Java. It supports optimized Elliptic Curve Cryptography and provides application developers with sophisticated tools to flexibly integrate encryption, digital signatures and other security mechanisms into Java-based applications. The Security Builder FIPS Java Module is intended for use by developers who want government level security and can also be used in conjunction with other Certicom developer toolkits including Security Builder PKI-J and Security Builder SSL-J."
+            "example": "Qualcomm® Inline Crypto Engine (UFS) provides high throughput storage data encryption and decryption. Inline Crypto Engine (UFS) version 3.2.0 is supported by various Qualcomm platforms including Qualcomm QCM6490."
           },
           "algorithms": {
             "type": "array",
@@ -442,9 +442,7 @@
               "type": "string"
             },
             "example": [
-              "AES",
-              "CVL",
-              "DES"
+              "AES"
             ]
           },
           "algorithms_detailed": {
@@ -453,9 +451,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CBC A6985 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
-              "AES-CCM A6985 Key Length - 128, 192, 256 SP 800- | 38C",
-              "AES-CFB128 A6985 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A"
+              "AES-ECB A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38A",
+              "AES-ECB A772 Direction - Decrypt | Key Length - 128, 256 | SP 800-38A",
+              "AES-XTS Testing Revision 2.0 A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38E"
             ]
           },
           "algorithm_extraction": {
@@ -888,7 +886,7 @@
           },
           "generated_at": {
             "type": "string",
-            "example": "2026-12-13T15:19:38.504794Z"
+            "example": "2026-12-20T07:27:19.987284Z"
           },
           "nist_page_url": {
             "type": "string",

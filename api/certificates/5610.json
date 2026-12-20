@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5610"
   },
   "certificate": {
     "certificate_number": "5610",
     "dataset": "active",
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5610",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5610",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5610.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Eran Battat",
       "contact_email": "Eran.Battat@audiocodes.com",
       "contact_phone": "+972-3-976-4000"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5610.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 14,
+      "detailed_algorithm_count": 94
     },
     "algorithms": [
       "AES",
@@ -170,25 +182,6 @@
       "KDF Running Modes - DHE, PSK, PSK-DHE | SP 800-135 | Rev. 1 | Name Properties Implementation Reference | CKG Section 4 KeyPair FIPS Provider for OpenSSL 3 NIST, SP 800-133 Rev. 2 | CKG Section 5 KeyPair FIPS Provider for OpenSSL 3 NIST, SP 800-133 Rev. 2 | CKG Section 6.2 KeyPair FIPS Provider for OpenSSL 3 NIST, SP 800-133 Rev. 2",
       "Hash DRBG with SHA3-256, SHA3-512 KeyPair FIPS Provider for OpenSSL 3 NIST, SP 800-90A Rev. 1",
       "HMAC DRBG with SHA3-256, SHA3-512 KeyPair FIPS Provider for OpenSSL 3 NIST, SP 800-90A Rev. 1 | N/A for this module. | N/A for this Module. | N/A for this Module."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5610.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 14,
-      "detailed_algorithm_count": 94,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5610.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

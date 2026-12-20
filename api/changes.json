@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
-    "total_modules": 775,
-    "total_historical_modules": 4823,
-    "total_modules_in_process": 172,
-    "total_certificates_with_algorithms": 1980,
-    "total_certificate_details": 5598,
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "total_modules": 779,
+    "total_historical_modules": 4825,
+    "total_modules_in_process": 169,
+    "total_certificates_with_algorithms": 1986,
+    "total_certificate_details": 5604,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,34 +13,34 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 761,
-        "html_refreshed": 22,
+        "html_reused": 772,
+        "html_refreshed": 16,
         "html_failed": 0,
-        "pdf_reused": 761,
-        "pdf_refreshed": 14,
+        "pdf_reused": 772,
+        "pdf_refreshed": 7,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 761,
-        "algorithm_successes": 627,
+        "algorithm_cache_hits": 772,
+        "algorithm_successes": 633,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 7,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 8
+        "certificates_deferred": 9
       },
       "historical": {
-        "html_reused": 4822,
-        "html_refreshed": 2,
+        "html_reused": 4823,
+        "html_refreshed": 3,
         "html_failed": 0,
-        "pdf_reused": 4823,
+        "pdf_reused": 4825,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4823,
+        "algorithm_cache_hits": 4825,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,23 +51,23 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5583,
-        "html_refreshed": 24,
+        "html_reused": 5595,
+        "html_refreshed": 19,
         "html_failed": 0,
-        "pdf_reused": 5584,
-        "pdf_refreshed": 14,
+        "pdf_reused": 5597,
+        "pdf_refreshed": 7,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5584,
-        "algorithm_successes": 1980,
+        "algorithm_cache_hits": 5597,
+        "algorithm_successes": 1986,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 7,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 9
+        "certificates_deferred": 10
       },
       "concurrency": {
         "certificate_fetch": 8,
@@ -78,8 +78,33 @@
     "version": "3.0"
   },
   "max_runs": 26,
-  "total_runs": 22,
+  "total_runs": 23,
   "runs": [
+    {
+      "generated_at": "2026-12-20T07:27:19.987284Z",
+      "added_active": [
+        "5619",
+        "5620",
+        "5621",
+        "5623",
+        "5624",
+        "5625"
+      ],
+      "added_historical": [
+        "4927",
+        "4931"
+      ],
+      "removed": [],
+      "changed": [
+        "5528"
+      ],
+      "counts": {
+        "added_active": 6,
+        "added_historical": 2,
+        "removed": 0,
+        "changed": 1
+      }
+    },
     {
       "generated_at": "2026-12-13T15:19:38.504794Z",
       "added_active": [

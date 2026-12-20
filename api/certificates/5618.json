@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618"
   },
   "certificate": {
     "certificate_number": "5618",
     "dataset": "active",
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Randy Tsang",
       "contact_email": "rtsang@blackberry.com",
       "contact_phone": "289-261-4189"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 15,
+      "detailed_algorithm_count": 98
     },
     "algorithms": [
       "AES",
@@ -175,25 +187,6 @@
       "• TLS v1.3 KDF",
       "• KDA HKDF | Security Builder FIPS Java Module | Blackberry Limited | Name Properties Implementation Reference | CKG Key Type:Asymmetric SP 800-133r2, Section 4 example 1 | The table above lists the vendor-affirmed algorithms. | Not applicable for this module. The module does not implement any non-approved algorithms that are permitted | for use in the approved mode of operation. | Not applicable for this module. The module does not implement any non-approved algorithms that are permitted | for use in the approved mode of operation. | XDH XDH Key Exchange | ChaCha20 Encryption/Decryption",
       "DES Encryption/Decryption | 3DES Encryption/Decryption | MD5 Message Digest | MMO Encryption/Decryption | RC5 RC5 Encryption/Decryption | RIPEMD160 RIPEMD160 Message Digest | ECIES Encryption/Decryption | XCBC-MAC Message Authentication | The table above lists the cryptographic algorithms used by the module that are neither approved nor allowed."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 15,
-      "detailed_algorithm_count": 98,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

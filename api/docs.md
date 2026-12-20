@@ -2,11 +2,11 @@
 
 Static JSON API for NIST Cryptographic Module Validation Program data.
 
-- **775** active validated modules
-- **4,823** historical modules
-- **172** modules in process
-- **5,598** certificate detail records
-- **1,980** certificates with algorithm summaries
+- **779** active validated modules
+- **4,825** historical modules
+- **169** modules in process
+- **5,604** certificate detail records
+- **1,986** certificates with algorithm summaries
 - No auth required, unofficial project, GitHub Pages hosted.
 
 Base URL: `https://kfcain.github.io/nist-cmvp-api/`
@@ -23,7 +23,7 @@ Base URL: `https://kfcain.github.io/nist-cmvp-api/`
 `GET api/schemas/index.schema.json` — JSON Schema discovery document for the static API response files.
 
 ### Certificate Index
-`GET api/certificates/index.json` — Compact discovery index for all 5,598 per-certificate detail files, including certificate numbers, datasets, paths, vendor/module names, statuses, standards, and algorithm counts.
+`GET api/certificates/index.json` — Compact discovery index for all 5,604 per-certificate detail files, including certificate numbers, datasets, paths, vendor/module names, statuses, standards, and algorithm counts.
 
 ### Search Indexes
 `GET api/indexes/vendors.json`, `GET api/indexes/algorithms.json`, `GET api/indexes/statuses.json`, and `GET api/indexes/standards.json` — Split lookup files for common client-side search by vendor, algorithm, status, and standard.
@@ -38,60 +38,46 @@ Base URL: `https://kfcain.github.io/nist-cmvp-api/`
 `GET api/examples.json` — Copy-ready curl, Python, JavaScript, and agent-oriented query examples for vendor, module, algorithm, status, and standard lookups.
 
 ### Active Modules
-`GET api/modules.json` — All 775 active validated modules.
+`GET api/modules.json` — All 779 active validated modules.
 
 Example response (truncated):
 
 ```json
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
-    "total_modules": 775
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "total_modules": 779
   },
   "modules": [
     {
-      "Certificate Number": "5618",
-      "Vendor Name": "Blackberry Limited",
-      "Module Name": "Security Builder FIPS Java Module",
-      "Module Type": "Software",
-      "Validation Date": "12/12/2026",
+      "Certificate Number": "5625",
+      "Vendor Name": "Honeywell International Inc.",
+      "Module Name": "Qualcomm® Inline Crypto Engine (UFS)",
+      "Module Type": "Hardware",
+      "Validation Date": "12/18/2026",
       "standard": "FIPS 140-3",
       "status": "Active",
       "overall_level": 1,
-      "sunset_date": "12/11/2031",
+      "sunset_date": "7/24/2029",
       "algorithms": [
-        "AES",
-        "CVL",
-        "DES",
-        "DRBG",
-        "DSA",
-        "ECDSA",
-        "EDDSA",
-        "HMAC",
-        "KAS",
-        "KDF",
-        "ML-DSA",
-        "ML-KEM",
-        "RSA",
-        "SHA",
-        "TLS"
+        "AES"
       ],
-      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf",
-      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5618",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625",
       "detail_available": true,
       "algorithm_extraction": {
         "schema_version": "1.0",
         "status": "parsed",
         "configured_source": "crawl4ai",
         "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5618.pdf",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
         "cached": false,
         "fallback_used": false,
         "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 15,
-        "detailed_algorithm_count": 98
+        "algorithm_count": 1,
+        "detailed_algorithm_count": 5
       },
-      "description": "The Security Builder FIPS Java Module is a standards-based cryptographic toolkit written in Java. It supports optimized Elliptic Curve Cryptography and provi...",
+      "description": "Qualcomm® Inline Crypto Engine (UFS) provides high throughput storage data encryption and decryption. Inline Crypto Engine (UFS) version 3.2.0 is supported b...",
       "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with ex..."
     }
   ]
@@ -101,13 +87,13 @@ Example response (truncated):
 Each active module includes certificate identifiers, vendor/module names, validation metadata, direct Security Policy links, NIST detail URLs, detail availability flags, and algorithm extraction provenance when algorithms were evaluated.
 
 ### Historical Modules
-`GET api/historical-modules.json` — All 4,823 expired or revoked modules for historical lookups.
+`GET api/historical-modules.json` — All 4,825 expired or revoked modules for historical lookups.
 
 ### Modules In Process
-`GET api/modules-in-process.json` — All 172 modules currently in the validation pipeline.
+`GET api/modules-in-process.json` — All 169 modules currently in the validation pipeline.
 
 ### Algorithms
-`GET api/algorithms.json` — Algorithm usage summary across 1,980 certificates in the current build.
+`GET api/algorithms.json` — Algorithm usage summary across 1,986 certificates in the current build.
 
 `algorithm_extraction` records the configured source, actual source, cache/fallback status, source URL, and extracted row counts for each evaluated certificate.
 
@@ -116,16 +102,16 @@ Example response (truncated):
 ```json
 {
   "total_unique_algorithms": 19,
-  "total_certificate_algorithm_pairs": 17949,
+  "total_certificate_algorithm_pairs": 17980,
   "algorithms": {
     "AES": {
-      "count": 1838,
+      "count": 1843,
       "certificates": [
         5595,
-        5603,
-        5592,
+        5616,
         5605,
-        5589
+        5594,
+        5615
       ]
     }
   }
@@ -140,7 +126,7 @@ Example response (truncated):
 ```json
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5595"
   },
@@ -203,7 +189,7 @@ Example response (truncated):
 }
 ```
 
-Current build contains 5,598 certificate detail records across active and historical datasets.
+Current build contains 5,604 certificate detail records across active and historical datasets.
 
 ## Workflows
 
@@ -240,4 +226,4 @@ GET api/modules.json → filter module rows by algorithms[] entries and inspect 
 - **Static JSON:** There is no server-side filtering. Use the split search indexes or download the relevant JSON file and filter client-side.
 - **CORS:** GitHub Pages does not send permissive CORS headers. Browser JavaScript on another origin will usually need a proxy.
 - **404s:** Invalid certificate numbers or file paths return GitHub Pages' default 404 page at `https://kfcain.github.io/nist-cmvp-api`.
-- **Algorithms coverage:** `api/algorithms.json` summarizes 1,980 certificates that had algorithm data in this build. `api/metadata.json` reports extraction cache hits, refreshes, failures, misses, and fallback counts.
+- **Algorithms coverage:** `api/algorithms.json` summarizes 1,986 certificates that had algorithm data in this build. `api/metadata.json` reports extraction cache hits, refreshes, failures, misses, and fallback counts.

@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5623"
+  },
+  "certificate": {
+    "certificate_number": "5623",
+    "dataset": "active",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5623",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5623",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5623.pdf",
+    "vendor_name": "FEITIAN Technologies Co., Ltd.",
+    "module_name": "OTP Token",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipEmbed",
+    "overall_level": 1,
+    "validation_date": "12/18/2026",
+    "validation_dates": [
+      "12/18/2026"
+    ],
+    "sunset_date": "12/17/2031",
+    "caveat": "None",
+    "description": "The module generates one-time passwords for use as an authentication factor. By simply pressing the button, the module generates a secure event-based or time-based one-time password, ensuring proper identification and allowing only authorized access to critical applications and sensitive data.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5623.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/18/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "FEITIAN Technologies Co., Ltd.",
+      "website_url": "https://www.ftsafe.com/",
+      "address_lines": [
+        "Tower B, Huizhi Mansion, No.9 Xueqing Road, Haidian District",
+        "Beijing 100085",
+        "China"
+      ],
+      "country": "China",
+      "contact_name": "Li Qi",
+      "contact_email": "liqi3546@ftsafe.com",
+      "contact_phone": "8618210565125"
+    },
+    "algorithms": [
+      "HMAC",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "HMAC-SHA2-256 A8521 - Key Length: Key Length: 256 FIPS 198-1",
+      "SHA2-256 A8521 - Message Length: Message Length: 576, 768 FIPS 180-4 | N/A for this module. | N/A for this module. | N/A for this module. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5623.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 2,
+      "detailed_algorithm_count": 2,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5623.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

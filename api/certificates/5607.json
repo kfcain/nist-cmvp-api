@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5607"
   },
   "certificate": {
     "certificate_number": "5607",
     "dataset": "active",
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5607",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5607",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5607.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "SAP Crypto FIPS Certification",
       "contact_email": "fips@sap.com",
       "contact_phone": "000-000-0000"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5607.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 8,
+      "detailed_algorithm_count": 44
     },
     "algorithms": [
       "AES",
@@ -114,25 +126,6 @@
       "RSA Encryption primitive; Decryption primitive (not compliant to SP 800-56Br2 and IG | 2.4.B)",
       "RSA with PKCS#1 | v1.5 padding | Signature generation (pre-hashed message); Signature verification (pre-hashed message) | Key encapsulation (not compliant to SP 800-56Br2); Key un-encapsulation (not | compliant to SP 800-56Br2)",
       "ECDSA Signature generation (pre-hashed message); Signature verification (pre-hashed message) | SAP SE Garden Linux 1877 Kernel Cryptographic Module"
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5607.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 8,
-      "detailed_algorithm_count": 44,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5607.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

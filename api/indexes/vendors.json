@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
-    "total_modules": 775,
-    "total_historical_modules": 4823,
-    "total_modules_in_process": 172,
-    "total_certificates_with_algorithms": 1980,
-    "total_certificate_details": 5598,
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "total_modules": 779,
+    "total_historical_modules": 4825,
+    "total_modules_in_process": 169,
+    "total_certificates_with_algorithms": 1986,
+    "total_certificate_details": 5604,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,34 +13,34 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 761,
-        "html_refreshed": 22,
+        "html_reused": 772,
+        "html_refreshed": 16,
         "html_failed": 0,
-        "pdf_reused": 761,
-        "pdf_refreshed": 14,
+        "pdf_reused": 772,
+        "pdf_refreshed": 7,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 761,
-        "algorithm_successes": 627,
+        "algorithm_cache_hits": 772,
+        "algorithm_successes": 633,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 7,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 8
+        "certificates_deferred": 9
       },
       "historical": {
-        "html_reused": 4822,
-        "html_refreshed": 2,
+        "html_reused": 4823,
+        "html_refreshed": 3,
         "html_failed": 0,
-        "pdf_reused": 4823,
+        "pdf_reused": 4825,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4823,
+        "algorithm_cache_hits": 4825,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,23 +51,23 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5583,
-        "html_refreshed": 24,
+        "html_reused": 5595,
+        "html_refreshed": 19,
         "html_failed": 0,
-        "pdf_reused": 5584,
-        "pdf_refreshed": 14,
+        "pdf_reused": 5597,
+        "pdf_refreshed": 7,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5584,
-        "algorithm_successes": 1980,
+        "algorithm_cache_hits": 5597,
+        "algorithm_successes": 1986,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 14,
+        "algorithm_source_crawl4ai": 7,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
         "certificate_timeouts": 0,
-        "certificates_deferred": 9
+        "certificates_deferred": 10
       },
       "concurrency": {
         "certificate_fetch": 8,
@@ -79,8 +79,8 @@
   },
   "index": "vendors",
   "field": "vendor_name",
-  "key_count": 1166,
-  "entry_count": 5487,
+  "key_count": 1167,
+  "entry_count": 5493,
   "keys": {
     "128 Technology": [
       {
@@ -18274,6 +18274,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 8
+      },
+      {
+        "certificate_number": "5623",
+        "dataset": "active",
+        "path": "/api/certificates/5623.json",
+        "vendor_name": "FEITIAN Technologies Co., Ltd.",
+        "module_name": "OTP Token",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 2
       }
     ],
     "FEITIAN Technologies US, Inc.": [
@@ -18883,12 +18893,12 @@
     "Fortinet Technologies Inc.": [
       {
         "certificate_number": "4931",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4931.json",
         "vendor_name": "Fortinet Technologies Inc.",
         "module_name": "FortiClient Crypto Library",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       }
     ],
@@ -22564,16 +22574,6 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 0
-      },
-      {
-        "certificate_number": "5528",
-        "dataset": "active",
-        "path": "/api/certificates/5528.json",
-        "vendor_name": "Guntermann & Drunck GmbH",
-        "module_name": "G&D Cryptographic Module",
-        "standard": "FIPS 140-3",
-        "status": "Active",
-        "algorithm_count": 14
       }
     ],
     "Hammerspace": [
@@ -23896,6 +23896,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 4
+      },
+      {
+        "certificate_number": "5619",
+        "dataset": "active",
+        "path": "/api/certificates/5619.json",
+        "vendor_name": "Hitachi Vantara, Ltd.",
+        "module_name": "Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 4
       }
     ],
     "Hitachi, Ltd.": [
@@ -24110,6 +24120,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 0
+      },
+      {
+        "certificate_number": "5625",
+        "dataset": "active",
+        "path": "/api/certificates/5625.json",
+        "vendor_name": "Honeywell International Inc.",
+        "module_name": "Qualcomm® Inline Crypto Engine (UFS)",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 1
       }
     ],
     "Honeywell International, Inc": [
@@ -24218,6 +24238,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 14
+      },
+      {
+        "certificate_number": "5624",
+        "dataset": "active",
+        "path": "/api/certificates/5624.json",
+        "vendor_name": "HP Inc.",
+        "module_name": "HP Inc. Linux KCAPI FIPS Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 6
       }
     ],
     "HP, Inc.": [
@@ -40519,12 +40549,12 @@
       },
       {
         "certificate_number": "4927",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4927.json",
         "vendor_name": "Palo Alto Networks, Inc.",
         "module_name": "Panorama 11.0 M-200, M-300, M-600 and M-700",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -40680,6 +40710,18 @@
         "standard": "FIPS 140-2",
         "status": "Historical",
         "algorithm_count": 12
+      }
+    ],
+    "Panoptec Europe GmbH": [
+      {
+        "certificate_number": "5528",
+        "dataset": "active",
+        "path": "/api/certificates/5528.json",
+        "vendor_name": "Panoptec Europe GmbH",
+        "module_name": "G&D Cryptographic Module",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 14
       }
     ],
     "Panzura": [
@@ -52810,6 +52852,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 9
+      },
+      {
+        "certificate_number": "5621",
+        "dataset": "active",
+        "path": "/api/certificates/5621.json",
+        "vendor_name": "Thales",
+        "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "THALES": [
@@ -52822,6 +52874,16 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 0
+      },
+      {
+        "certificate_number": "5620",
+        "dataset": "active",
+        "path": "/api/certificates/5620.json",
+        "vendor_name": "THALES",
+        "module_name": "IDPrime930C/3930C",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 9
       }
     ],
     "Thales - nCipher": [

@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
+  },
+  "certificate": {
+    "certificate_number": "5625",
+    "dataset": "active",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
+    "vendor_name": "Honeywell International Inc.",
+    "module_name": "Qualcomm® Inline Crypto Engine (UFS)",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 1,
+    "validation_date": "12/18/2026",
+    "validation_dates": [
+      "12/18/2026"
+    ],
+    "sunset_date": "7/24/2029",
+    "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "description": "Qualcomm® Inline Crypto Engine (UFS) provides high throughput storage data encryption and decryption. Inline Crypto Engine (UFS) version 3.2.0 is supported by various Qualcomm platforms including Qualcomm QCM6490.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Software/Firmware security: N/A",
+      "Operational environment: N/A",
+      "Physical security: Level 2",
+      "Non-invasive security: N/A",
+      "Life-cycle assurance: Level 2",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/18/2026",
+        "type": "Initial",
+        "lab": "atsec information security corporation"
+      }
+    ],
+    "vendor": {
+      "name": "Honeywell International Inc.",
+      "website_url": "http://www.qualcomm.com",
+      "address_lines": [
+        "9680 Old Bailes Rd.",
+        "Fort Mill, SC 29707",
+        "USA"
+      ],
+      "country": "USA",
+      "contact_name": "Douglas Hinson",
+      "contact_email": "douglas.hinson@Honeywell.com",
+      "contact_phone": "803-835-8180"
+    },
+    "algorithms": [
+      "AES"
+    ],
+    "algorithms_detailed": [
+      "AES-ECB A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-ECB A772 Direction - Decrypt | Key Length - 128, 256 | SP 800-38A",
+      "AES-XTS Testing Revision 2.0 A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38E",
+      "AES-XTS Testing Revision 2.0 A772 Direction - Decrypt | Key Length - 128, 256 | SP 800-38E | N/A for this module. | N/A for this module. | N/A for this module.",
+      "AES bitlocker encryption, decryption"
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 1,
+      "detailed_algorithm_count": 5,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

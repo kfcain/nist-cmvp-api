@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5617"
   },
   "certificate": {
     "certificate_number": "5617",
     "dataset": "active",
-    "generated_at": "2026-12-13T15:19:38.504794Z",
+    "generated_at": "2026-12-20T07:27:19.987284Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5617",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5617",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5617.pdf",
@@ -58,6 +58,18 @@
       "contact_name": "Amazon Linux Security",
       "contact_email": "aws-fips-external@amazon.com",
       "contact_phone": "000-000-0000"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5617.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 8,
+      "detailed_algorithm_count": 49
     },
     "algorithms": [
       "AES",
@@ -119,25 +131,6 @@
       "HKDF | (libkcapi) | Key derivation with implementation not tested by CAVP | PBKDF2 | (libkcapi) | Password-based key derivation with implementation not tested by CAVP",
       "RSA Encryption primitive; Decryption primitive (not compliant with SP 800- | 56Br2)",
       "RSA with | PKCS#1 v1.5 | padding | Signature generation (pre-hashed message) (not compliant with IG | 2.4.B); Signature verification (pre-hashed message); Key encapsulation | (not compliant with SP 800-56Br2); Key un-encapsulation (not compliant | with SP 800-56Br2) | The above table lists all non-approved cryptographic algorithms of the module employed by | the non-approved services in the Non-Approved Services table."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5617.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 8,
-      "detailed_algorithm_count": 49,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5617.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }
