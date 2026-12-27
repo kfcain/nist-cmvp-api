@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T07:27:19.987284Z",
-    "total_modules": 779,
-    "total_historical_modules": 4825,
-    "total_modules_in_process": 169,
-    "total_certificates_with_algorithms": 1986,
-    "total_certificate_details": 5604,
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "total_modules": 782,
+    "total_historical_modules": 4826,
+    "total_modules_in_process": 167,
+    "total_certificates_with_algorithms": 1990,
+    "total_certificate_details": 5608,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 772,
-        "html_refreshed": 16,
+        "html_reused": 778,
+        "html_refreshed": 13,
         "html_failed": 0,
-        "pdf_reused": 772,
-        "pdf_refreshed": 7,
+        "pdf_reused": 778,
+        "pdf_refreshed": 4,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 772,
-        "algorithm_successes": 633,
+        "algorithm_cache_hits": 778,
+        "algorithm_successes": 637,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 7,
+        "algorithm_source_crawl4ai": 4,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,15 +32,15 @@
         "certificates_deferred": 9
       },
       "historical": {
-        "html_reused": 4823,
-        "html_refreshed": 3,
+        "html_reused": 4825,
+        "html_refreshed": 2,
         "html_failed": 0,
-        "pdf_reused": 4825,
+        "pdf_reused": 4826,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4825,
+        "algorithm_cache_hits": 4826,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5595,
-        "html_refreshed": 19,
+        "html_reused": 5603,
+        "html_refreshed": 15,
         "html_failed": 0,
-        "pdf_reused": 5597,
-        "pdf_refreshed": 7,
+        "pdf_reused": 5604,
+        "pdf_refreshed": 4,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5597,
-        "algorithm_successes": 1986,
+        "algorithm_cache_hits": 5604,
+        "algorithm_successes": 1990,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 7,
+        "algorithm_source_crawl4ai": 4,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -80,7 +80,7 @@
   "index": "standards",
   "field": "standard",
   "key_count": 3,
-  "entry_count": 5604,
+  "entry_count": 5608,
   "keys": {
     "FIPS 140-1": [
       {
@@ -49489,12 +49489,12 @@
       },
       {
         "certificate_number": "4934",
-        "dataset": "active",
+        "dataset": "historical",
         "path": "/api/certificates/4934.json",
         "vendor_name": "Samsung Electronics Co., Ltd.",
         "module_name": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series",
         "standard": "FIPS 140-3",
-        "status": "Active",
+        "status": "Historical",
         "algorithm_count": 0
       },
       {
@@ -56126,6 +56126,46 @@
         "standard": "FIPS 140-3",
         "status": "Active",
         "algorithm_count": 1
+      },
+      {
+        "certificate_number": "5626",
+        "dataset": "active",
+        "path": "/api/certificates/5626.json",
+        "vendor_name": "THALES",
+        "module_name": "IDPrime930C/3930C FIDO2.1",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5627",
+        "dataset": "active",
+        "path": "/api/certificates/5627.json",
+        "vendor_name": "Phison Electronics Corporation",
+        "module_name": "Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 6
+      },
+      {
+        "certificate_number": "5628",
+        "dataset": "active",
+        "path": "/api/certificates/5628.json",
+        "vendor_name": "Ctrl IQ, Inc",
+        "module_name": "CIQ Linux Kernel - Kernel Cryptographic API",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 10
+      },
+      {
+        "certificate_number": "5629",
+        "dataset": "active",
+        "path": "/api/certificates/5629.json",
+        "vendor_name": "Cisco Systems, Inc.",
+        "module_name": "Cisco 8808 Router without MACsec",
+        "standard": "FIPS 140-3",
+        "status": "Active",
+        "algorithm_count": 11
       }
     ]
   }

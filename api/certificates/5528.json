@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
     "dataset": "active",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5528"
   },
   "certificate": {
     "certificate_number": "5528",
     "dataset": "active",
-    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
     "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5528",
     "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5528",
     "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5528.pdf",
@@ -86,6 +86,18 @@
       "contact_name": "Leo Bull",
       "contact_email": "Leo.Bull@gdsys.com",
       "contact_phone": "+1 (470) 897-3086"
+    },
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "cached",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5528.pdf",
+      "cached": true,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 14,
+      "detailed_algorithm_count": 95
     },
     "algorithms": [
       "AES",
@@ -199,25 +211,6 @@
       "RSA encrypt/decrypt Asymmetric encryption/decryption | SEED Encryption/decryption",
       "SHA-1 (non-compliant) Signature generation for TLS v1.0/v1.1 | SM2 Digital signature generation; digital signature verification | SM3 Message digest | SM4 Encryption/decryption",
       "TDES (non-compliant) Encryption/decryption; MAC generation | Whirlpool Message digest | G&D Cryptographic Module 1.1.1zd.001 | This document may be freely reproduced and distributed whole and intact including this copyright notice."
-    ],
-    "algorithm_extraction": {
-      "schema_version": "1.0",
-      "status": "parsed",
-      "configured_source": "crawl4ai",
-      "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5528.pdf",
-      "cached": false,
-      "fallback_used": false,
-      "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 14,
-      "detailed_algorithm_count": 95,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5528.pdf",
-          "status": "parsed"
-        }
-      ]
-    }
+    ]
   }
 }

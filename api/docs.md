@@ -2,11 +2,11 @@
 
 Static JSON API for NIST Cryptographic Module Validation Program data.
 
-- **779** active validated modules
-- **4,825** historical modules
-- **169** modules in process
-- **5,604** certificate detail records
-- **1,986** certificates with algorithm summaries
+- **782** active validated modules
+- **4,826** historical modules
+- **167** modules in process
+- **5,608** certificate detail records
+- **1,990** certificates with algorithm summaries
 - No auth required, unofficial project, GitHub Pages hosted.
 
 Base URL: `https://kfcain.github.io/nist-cmvp-api/`
@@ -23,7 +23,7 @@ Base URL: `https://kfcain.github.io/nist-cmvp-api/`
 `GET api/schemas/index.schema.json` — JSON Schema discovery document for the static API response files.
 
 ### Certificate Index
-`GET api/certificates/index.json` — Compact discovery index for all 5,604 per-certificate detail files, including certificate numbers, datasets, paths, vendor/module names, statuses, standards, and algorithm counts.
+`GET api/certificates/index.json` — Compact discovery index for all 5,608 per-certificate detail files, including certificate numbers, datasets, paths, vendor/module names, statuses, standards, and algorithm counts.
 
 ### Search Indexes
 `GET api/indexes/vendors.json`, `GET api/indexes/algorithms.json`, `GET api/indexes/statuses.json`, and `GET api/indexes/standards.json` — Split lookup files for common client-side search by vendor, algorithm, status, and standard.
@@ -38,47 +38,57 @@ Base URL: `https://kfcain.github.io/nist-cmvp-api/`
 `GET api/examples.json` — Copy-ready curl, Python, JavaScript, and agent-oriented query examples for vendor, module, algorithm, status, and standard lookups.
 
 ### Active Modules
-`GET api/modules.json` — All 779 active validated modules.
+`GET api/modules.json` — All 782 active validated modules.
 
 Example response (truncated):
 
 ```json
 {
   "metadata": {
-    "generated_at": "2026-12-20T07:27:19.987284Z",
-    "total_modules": 779
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "total_modules": 782
   },
   "modules": [
     {
-      "Certificate Number": "5625",
-      "Vendor Name": "Honeywell International Inc.",
-      "Module Name": "Qualcomm® Inline Crypto Engine (UFS)",
+      "Certificate Number": "5629",
+      "Vendor Name": "Cisco Systems, Inc.",
+      "Module Name": "Cisco 8808 Router without MACsec",
       "Module Type": "Hardware",
-      "Validation Date": "12/18/2026",
+      "Validation Date": "12/23/2026",
       "standard": "FIPS 140-3",
       "status": "Active",
       "overall_level": 1,
-      "sunset_date": "7/24/2029",
+      "sunset_date": "12/22/2031",
       "algorithms": [
-        "AES"
+        "AES",
+        "CVL",
+        "DRBG",
+        "ECDSA",
+        "HMAC",
+        "KAS",
+        "KDF",
+        "RSA",
+        "SHA",
+        "SSH",
+        "TLS"
       ],
-      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
-      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625",
+      "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5629.pdf",
+      "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5629",
       "detail_available": true,
       "algorithm_extraction": {
         "schema_version": "1.0",
         "status": "parsed",
         "configured_source": "crawl4ai",
         "source": "crawl4ai",
-        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
+        "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5629.pdf",
         "cached": false,
         "fallback_used": false,
         "cache_version": "2026-04-15-legacy-v1",
-        "algorithm_count": 1,
-        "detailed_algorithm_count": 5
+        "algorithm_count": 11,
+        "detailed_algorithm_count": 38
       },
-      "description": "Qualcomm® Inline Crypto Engine (UFS) provides high throughput storage data encryption and decryption. Inline Crypto Engine (UFS) version 3.2.0 is supported b...",
-      "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with ex..."
+      "description": "The Cisco 8800 Series Routers are high-performance, modular routers designed for large-scale network deployments, offering exceptional scalability, high port...",
+      "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit str..."
     }
   ]
 }
@@ -87,13 +97,13 @@ Example response (truncated):
 Each active module includes certificate identifiers, vendor/module names, validation metadata, direct Security Policy links, NIST detail URLs, detail availability flags, and algorithm extraction provenance when algorithms were evaluated.
 
 ### Historical Modules
-`GET api/historical-modules.json` — All 4,825 expired or revoked modules for historical lookups.
+`GET api/historical-modules.json` — All 4,826 expired or revoked modules for historical lookups.
 
 ### Modules In Process
-`GET api/modules-in-process.json` — All 169 modules currently in the validation pipeline.
+`GET api/modules-in-process.json` — All 167 modules currently in the validation pipeline.
 
 ### Algorithms
-`GET api/algorithms.json` — Algorithm usage summary across 1,986 certificates in the current build.
+`GET api/algorithms.json` — Algorithm usage summary across 1,990 certificates in the current build.
 
 `algorithm_extraction` records the configured source, actual source, cache/fallback status, source URL, and extracted row counts for each evaluated certificate.
 
@@ -102,16 +112,16 @@ Example response (truncated):
 ```json
 {
   "total_unique_algorithms": 19,
-  "total_certificate_algorithm_pairs": 17980,
+  "total_certificate_algorithm_pairs": 18017,
   "algorithms": {
     "AES": {
-      "count": 1843,
+      "count": 1847,
       "certificates": [
-        5595,
-        5616,
-        5605,
-        5594,
-        5615
+        5625,
+        5604,
+        5614,
+        5624,
+        5603
       ]
     }
   }
@@ -126,70 +136,67 @@ Example response (truncated):
 ```json
 {
   "metadata": {
-    "generated_at": "2026-12-20T07:27:19.987284Z",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
     "dataset": "active",
-    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5595"
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
   },
   "certificate": {
-    "certificate_number": "5595",
+    "certificate_number": "5625",
     "dataset": "active",
-    "vendor_name": "Amazon Web Services, Inc.",
-    "module_name": "AWS-LC 4 Cryptographic Module (dynamic)",
+    "vendor_name": "Honeywell International Inc.",
+    "module_name": "Qualcomm® Inline Crypto Engine (UFS)",
     "standard": "FIPS 140-3",
     "status": "Active",
-    "module_type": "Software",
+    "module_type": "Hardware",
     "overall_level": 1,
     "validation_dates": [
-      "11/19/2026"
+      "12/18/2026"
     ],
-    "sunset_date": "11/18/2031",
-    "caveat": "When operated in approved mode. When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum secur...",
+    "sunset_date": "7/24/2029",
+    "caveat": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with ex...",
     "security_level_exceptions": [
-      "Physical security: N/A",
-      "Non-invasive security: N/A"
+      "Software/Firmware security: N/A",
+      "Operational environment: N/A",
+      "Physical security: Level 2"
     ],
     "vendor": {
-      "name": "Amazon Web Services, Inc.",
-      "website_url": "http://aws.amazon.com",
-      "contact_email": "aws-fips-external@amazon.com"
+      "name": "Honeywell International Inc.",
+      "website_url": "http://www.qualcomm.com",
+      "contact_email": "douglas.hinson@Honeywell.com"
     },
     "related_files": [
       {
         "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5595.pdf"
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf"
       }
     ],
     "validation_history": [
       {
-        "date": "11/19/2026",
+        "date": "12/18/2026",
         "type": "Initial",
         "lab": "atsec information security corporation"
       }
     ],
     "algorithms": [
-      "AES",
-      "CVL",
-      "DRBG",
-      "ECDSA",
-      "EDDSA"
+      "AES"
     ],
     "algorithm_extraction": {
       "schema_version": "1.0",
       "status": "cached",
       "configured_source": "crawl4ai",
       "source": "crawl4ai",
-      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5595.pdf",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf",
       "cached": true,
       "fallback_used": false,
       "cache_version": "2026-04-15-legacy-v1",
-      "algorithm_count": 14,
-      "detailed_algorithm_count": 126
+      "algorithm_count": 1,
+      "detailed_algorithm_count": 5
     }
   }
 }
 ```
 
-Current build contains 5,604 certificate detail records across active and historical datasets.
+Current build contains 5,608 certificate detail records across active and historical datasets.
 
 ## Workflows
 
@@ -205,12 +212,12 @@ GET api/changes.json → recent added, removed, and summary-changed certificate 
 ```
 GET api/certificates/index.json → discover every certificate detail path and summary row
 GET api/modules.json → locate the certificate number or vendor/module pair
-GET api/certificates/5595.json → full detail record for that certificate
+GET api/certificates/5625.json → full detail record for that certificate
 ```
 
 ### Check validation status and history for a certificate
 ```
-GET api/certificates/5595.json → status, sunset_date, validation_history, related_files
+GET api/certificates/5625.json → status, sunset_date, validation_history, related_files
 ```
 
 ### Explore algorithm coverage
@@ -226,4 +233,4 @@ GET api/modules.json → filter module rows by algorithms[] entries and inspect 
 - **Static JSON:** There is no server-side filtering. Use the split search indexes or download the relevant JSON file and filter client-side.
 - **CORS:** GitHub Pages does not send permissive CORS headers. Browser JavaScript on another origin will usually need a proxy.
 - **404s:** Invalid certificate numbers or file paths return GitHub Pages' default 404 page at `https://kfcain.github.io/nist-cmvp-api`.
-- **Algorithms coverage:** `api/algorithms.json` summarizes 1,986 certificates that had algorithm data in this build. `api/metadata.json` reports extraction cache hits, refreshes, failures, misses, and fallback counts.
+- **Algorithms coverage:** `api/algorithms.json` summarizes 1,990 certificates that had algorithm data in this build. `api/metadata.json` reports extraction cache hits, refreshes, failures, misses, and fallback counts.

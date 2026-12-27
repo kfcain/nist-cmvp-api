@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T07:27:19.987284Z",
-    "total_modules": 779,
-    "total_historical_modules": 4825,
-    "total_modules_in_process": 169,
-    "total_certificates_with_algorithms": 1986,
-    "total_certificate_details": 5604,
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "total_modules": 782,
+    "total_historical_modules": 4826,
+    "total_modules_in_process": 167,
+    "total_certificates_with_algorithms": 1990,
+    "total_certificate_details": 5608,
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
     "modules_in_process_source": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
     "algorithm_source": "crawl4ai",
@@ -13,18 +13,18 @@
     "algorithm_extraction_schema_version": "1.0",
     "extraction_metrics": {
       "active": {
-        "html_reused": 772,
-        "html_refreshed": 16,
+        "html_reused": 778,
+        "html_refreshed": 13,
         "html_failed": 0,
-        "pdf_reused": 772,
-        "pdf_refreshed": 7,
+        "pdf_reused": 778,
+        "pdf_refreshed": 4,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 772,
-        "algorithm_successes": 633,
+        "algorithm_cache_hits": 778,
+        "algorithm_successes": 637,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 7,
+        "algorithm_source_crawl4ai": 4,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -32,15 +32,15 @@
         "certificates_deferred": 9
       },
       "historical": {
-        "html_reused": 4823,
-        "html_refreshed": 3,
+        "html_reused": 4825,
+        "html_refreshed": 2,
         "html_failed": 0,
-        "pdf_reused": 4825,
+        "pdf_reused": 4826,
         "pdf_refreshed": 0,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 4825,
+        "algorithm_cache_hits": 4826,
         "algorithm_successes": 1353,
         "algorithm_fallbacks": 0,
         "algorithm_source_crawl4ai": 0,
@@ -51,18 +51,18 @@
         "certificates_deferred": 1
       },
       "combined": {
-        "html_reused": 5595,
-        "html_refreshed": 19,
+        "html_reused": 5603,
+        "html_refreshed": 15,
         "html_failed": 0,
-        "pdf_reused": 5597,
-        "pdf_refreshed": 7,
+        "pdf_reused": 5604,
+        "pdf_refreshed": 4,
         "pdf_failed": 0,
         "pdf_cache_hits": 0,
         "algorithm_misses": 0,
-        "algorithm_cache_hits": 5597,
-        "algorithm_successes": 1986,
+        "algorithm_cache_hits": 5604,
+        "algorithm_successes": 1990,
         "algorithm_fallbacks": 0,
-        "algorithm_source_crawl4ai": 7,
+        "algorithm_source_crawl4ai": 4,
         "algorithm_source_security_policy_pdf": 0,
         "algorithm_source_database": 0,
         "algorithm_source_none": 0,
@@ -79,30 +79,30 @@
   },
   "summary": {
     "misses": 0,
-    "refreshed_records": 9,
-    "fallback_usage": 2,
-    "changed_certificates": 9,
+    "refreshed_records": 5,
+    "fallback_usage": 1,
+    "changed_certificates": 5,
     "deferred": 10
   },
   "update_monitor": {
     "status": "pass",
     "schedule": "0 2 * * 0",
     "schedule_description": "Weekly on Sunday at 02:00 UTC",
-    "latest_run_generated_at": "2026-12-20T07:27:19.987284Z",
-    "next_scheduled_run": "2026-12-27T02:00:00Z",
+    "latest_run_generated_at": "2026-12-27T08:01:00.145061Z",
+    "next_scheduled_run": "2027-01-03T02:00:00Z",
     "latest_run_metrics": {
-      "html_reused": 5595,
-      "html_refreshed": 19,
+      "html_reused": 5603,
+      "html_refreshed": 15,
       "html_failed": 0,
-      "pdf_reused": 5597,
-      "pdf_refreshed": 7,
+      "pdf_reused": 5604,
+      "pdf_refreshed": 4,
       "pdf_failed": 0,
       "pdf_cache_hits": 0,
       "algorithm_misses": 0,
-      "algorithm_cache_hits": 5597,
-      "algorithm_successes": 1986,
+      "algorithm_cache_hits": 5604,
+      "algorithm_successes": 1990,
       "algorithm_fallbacks": 0,
-      "algorithm_source_crawl4ai": 7,
+      "algorithm_source_crawl4ai": 4,
       "algorithm_source_security_policy_pdf": 0,
       "algorithm_source_database": 0,
       "algorithm_source_none": 0,
@@ -113,7 +113,7 @@
       {
         "name": "html_cache_reuse_rate",
         "status": "pass",
-        "value": 0.996616,
+        "value": 0.99733,
         "threshold": 0.9
       },
       {
@@ -148,25 +148,25 @@
     ]
   },
   "algorithm_coverage": {
-    "total_certificates": 5604,
-    "certificates_with_algorithms": 1986,
-    "coverage_rate": 0.35439,
+    "total_certificates": 5608,
+    "certificates_with_algorithms": 1990,
+    "coverage_rate": 0.35485,
     "zero_algorithm_certificates": {
-      "cached_no_attempts": 3586,
-      "explicit_no_algorithms": 2,
+      "cached_no_attempts": 3587,
+      "explicit_no_algorithms": 1,
       "source_none": 30,
       "other": 0
     }
   },
   "deferred_certificates": [
     {
-      "certificate_number": "5590",
+      "certificate_number": "5501",
       "dataset": "active",
       "reason": "algorithm_unavailable",
       "repeat": true
     },
     {
-      "certificate_number": "5501",
+      "certificate_number": "5590",
       "dataset": "active",
       "reason": "algorithm_unavailable",
       "repeat": true
@@ -178,16 +178,10 @@
       "repeat": true
     },
     {
-      "certificate_number": "5534",
-      "dataset": "active",
-      "reason": "algorithm_unavailable",
-      "repeat": true
-    },
-    {
       "certificate_number": "5622",
       "dataset": "active",
       "reason": "algorithm_unavailable",
-      "repeat": false
+      "repeat": true
     },
     {
       "certificate_number": "5606",
@@ -196,7 +190,13 @@
       "repeat": true
     },
     {
-      "certificate_number": "5285",
+      "certificate_number": "5389",
+      "dataset": "active",
+      "reason": "algorithm_unavailable",
+      "repeat": true
+    },
+    {
+      "certificate_number": "5534",
       "dataset": "active",
       "reason": "algorithm_unavailable",
       "repeat": true
@@ -208,7 +208,7 @@
       "repeat": true
     },
     {
-      "certificate_number": "5389",
+      "certificate_number": "5285",
       "dataset": "active",
       "reason": "algorithm_unavailable",
       "repeat": true
@@ -223,98 +223,51 @@
   "misses": [],
   "refreshed_records": [
     {
-      "certificate_number": "5625",
+      "certificate_number": "5629",
       "dataset": "active",
-      "path": "/api/certificates/5625.json",
-      "vendor_name": "Honeywell International Inc.",
-      "module_name": "Qualcomm® Inline Crypto Engine (UFS)",
+      "path": "/api/certificates/5629.json",
+      "vendor_name": "Cisco Systems, Inc.",
+      "module_name": "Cisco 8808 Router without MACsec",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5624",
+      "certificate_number": "5628",
       "dataset": "active",
-      "path": "/api/certificates/5624.json",
-      "vendor_name": "HP Inc.",
-      "module_name": "HP Inc. Linux KCAPI FIPS Module",
+      "path": "/api/certificates/5628.json",
+      "vendor_name": "Ctrl IQ, Inc",
+      "module_name": "CIQ Linux Kernel - Kernel Cryptographic API",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5623",
+      "certificate_number": "5627",
       "dataset": "active",
-      "path": "/api/certificates/5623.json",
-      "vendor_name": "FEITIAN Technologies Co., Ltd.",
-      "module_name": "OTP Token",
+      "path": "/api/certificates/5627.json",
+      "vendor_name": "Phison Electronics Corporation",
+      "module_name": "Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5621",
+      "certificate_number": "5626",
       "dataset": "active",
-      "path": "/api/certificates/5621.json",
-      "vendor_name": "Thales",
-      "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5620",
-      "dataset": "active",
-      "path": "/api/certificates/5620.json",
+      "path": "/api/certificates/5626.json",
       "vendor_name": "THALES",
-      "module_name": "IDPrime930C/3930C",
+      "module_name": "IDPrime930C/3930C FIDO2.1",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5619",
-      "dataset": "active",
-      "path": "/api/certificates/5619.json",
-      "vendor_name": "Hitachi Vantara, Ltd.",
-      "module_name": "Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5528",
-      "dataset": "active",
-      "path": "/api/certificates/5528.json",
-      "vendor_name": "Panoptec Europe GmbH",
-      "module_name": "G&D Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "summary_changed",
-      "changed_fields": [
-        {
-          "field": "Vendor Name",
-          "previous": "Guntermann & Drunck GmbH",
-          "current": "Panoptec Europe GmbH"
-        }
-      ]
-    },
-    {
-      "certificate_number": "4931",
+      "certificate_number": "4934",
       "dataset": "historical",
-      "path": "/api/certificates/4931.json",
-      "vendor_name": "Fortinet Technologies Inc.",
-      "module_name": "FortiClient Crypto Library",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4927",
-      "dataset": "historical",
-      "path": "/api/certificates/4927.json",
-      "vendor_name": "Palo Alto Networks, Inc.",
-      "module_name": "Panorama 11.0 M-200, M-300, M-600 and M-700",
+      "path": "/api/certificates/4934.json",
+      "vendor_name": "Samsung Electronics Co., Ltd.",
+      "module_name": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series",
       "standard": "FIPS 140-3",
       "status": "Historical",
       "reason": "new_certificate"
@@ -322,11 +275,11 @@
   ],
   "fallback_usage": [
     {
-      "certificate_number": "4931",
+      "certificate_number": "4934",
       "dataset": "historical",
-      "path": "/api/certificates/4931.json",
-      "vendor_name": "Fortinet Technologies Inc.",
-      "module_name": "FortiClient Crypto Library",
+      "path": "/api/certificates/4934.json",
+      "vendor_name": "Samsung Electronics Co., Ltd.",
+      "module_name": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series",
       "standard": "FIPS 140-3",
       "status": "Historical",
       "reason": "algorithm_extraction_fallback",
@@ -335,36 +288,12 @@
       "attempts": [
         {
           "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf",
           "status": "no_algorithms"
         },
         {
           "source": "security_policy_pdf",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4931.pdf",
-          "status": "no_algorithms"
-        }
-      ]
-    },
-    {
-      "certificate_number": "4927",
-      "dataset": "historical",
-      "path": "/api/certificates/4927.json",
-      "vendor_name": "Palo Alto Networks, Inc.",
-      "module_name": "Panorama 11.0 M-200, M-300, M-600 and M-700",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "algorithm_extraction_fallback",
-      "source": "firecrawl",
-      "source_url": null,
-      "attempts": [
-        {
-          "source": "crawl4ai",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4927.pdf",
-          "status": "no_algorithms"
-        },
-        {
-          "source": "security_policy_pdf",
-          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4927.pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf",
           "status": "no_algorithms"
         }
       ]
@@ -372,98 +301,51 @@
   ],
   "changed_certificates": [
     {
-      "certificate_number": "5625",
+      "certificate_number": "5629",
       "dataset": "active",
-      "path": "/api/certificates/5625.json",
-      "vendor_name": "Honeywell International Inc.",
-      "module_name": "Qualcomm® Inline Crypto Engine (UFS)",
+      "path": "/api/certificates/5629.json",
+      "vendor_name": "Cisco Systems, Inc.",
+      "module_name": "Cisco 8808 Router without MACsec",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5624",
+      "certificate_number": "5628",
       "dataset": "active",
-      "path": "/api/certificates/5624.json",
-      "vendor_name": "HP Inc.",
-      "module_name": "HP Inc. Linux KCAPI FIPS Module",
+      "path": "/api/certificates/5628.json",
+      "vendor_name": "Ctrl IQ, Inc",
+      "module_name": "CIQ Linux Kernel - Kernel Cryptographic API",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5623",
+      "certificate_number": "5627",
       "dataset": "active",
-      "path": "/api/certificates/5623.json",
-      "vendor_name": "FEITIAN Technologies Co., Ltd.",
-      "module_name": "OTP Token",
+      "path": "/api/certificates/5627.json",
+      "vendor_name": "Phison Electronics Corporation",
+      "module_name": "Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5621",
+      "certificate_number": "5626",
       "dataset": "active",
-      "path": "/api/certificates/5621.json",
-      "vendor_name": "Thales",
-      "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5620",
-      "dataset": "active",
-      "path": "/api/certificates/5620.json",
+      "path": "/api/certificates/5626.json",
       "vendor_name": "THALES",
-      "module_name": "IDPrime930C/3930C",
+      "module_name": "IDPrime930C/3930C FIDO2.1",
       "standard": "FIPS 140-3",
       "status": "Active",
       "reason": "new_certificate"
     },
     {
-      "certificate_number": "5619",
-      "dataset": "active",
-      "path": "/api/certificates/5619.json",
-      "vendor_name": "Hitachi Vantara, Ltd.",
-      "module_name": "Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "5528",
-      "dataset": "active",
-      "path": "/api/certificates/5528.json",
-      "vendor_name": "Panoptec Europe GmbH",
-      "module_name": "G&D Cryptographic Module",
-      "standard": "FIPS 140-3",
-      "status": "Active",
-      "reason": "summary_changed",
-      "changed_fields": [
-        {
-          "field": "Vendor Name",
-          "previous": "Guntermann & Drunck GmbH",
-          "current": "Panoptec Europe GmbH"
-        }
-      ]
-    },
-    {
-      "certificate_number": "4931",
+      "certificate_number": "4934",
       "dataset": "historical",
-      "path": "/api/certificates/4931.json",
-      "vendor_name": "Fortinet Technologies Inc.",
-      "module_name": "FortiClient Crypto Library",
-      "standard": "FIPS 140-3",
-      "status": "Historical",
-      "reason": "new_certificate"
-    },
-    {
-      "certificate_number": "4927",
-      "dataset": "historical",
-      "path": "/api/certificates/4927.json",
-      "vendor_name": "Palo Alto Networks, Inc.",
-      "module_name": "Panorama 11.0 M-200, M-300, M-600 and M-700",
+      "path": "/api/certificates/4934.json",
+      "vendor_name": "Samsung Electronics Co., Ltd.",
+      "module_name": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series",
       "standard": "FIPS 140-3",
       "status": "Historical",
       "reason": "new_certificate"

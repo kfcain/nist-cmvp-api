@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5626"
+  },
+  "certificate": {
+    "certificate_number": "5626",
+    "dataset": "active",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5626",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5626",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5626.pdf",
+    "vendor_name": "THALES",
+    "module_name": "IDPrime930C/3930C FIDO2.1",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "SingleChip",
+    "overall_level": 2,
+    "validation_date": "12/21/2026",
+    "validation_dates": [
+      "12/21/2026"
+    ],
+    "sunset_date": "12/20/2031",
+    "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+    "description": "The module is available in both 'contact' or 'contact and contactless' variants implementing the Global Platform operational environment, with Card Manager, IDPrime (IAS Classic V5.1), and FIDO Applets. The IDPrime Applet (linked to the MSPNP Applet V1.2) serves as a Java-based solution for integrating smart cards into PKI systems, for identity management and corporate security applications. It supports secure storage of cardholder data, sensitive information, and compliance with digital signature regulations. The MSPNP Applet, which operates in tandem with the IDPrime Applet, enables GUID tag reading as specified by the Microsoft Mini Driver framework. Notably, the MSPNP Applet does not incorporate security functions. The FIDO Applet (V2.1) functions as a Java-based authenticator, aligning with FIDO Certification Level 1 requirements. It provides robust security features for authentication in identity and enterprise environments, complying with modern smart card and FIDO standards.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Roles, services, and authentication: Level 3",
+      "Operational environment: N/A",
+      "Physical security: Level 3",
+      "Non-invasive security: N/A",
+      "Life-cycle assurance: Level 3",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5626.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/21/2026",
+        "type": "Initial",
+        "lab": "SERMA SAFETY AND SECURITY"
+      }
+    ],
+    "vendor": {
+      "name": "THALES",
+      "website_url": "https://cpl.thalesgroup.com/access-management",
+      "address_lines": [
+        "Avenue du Jujubier, Z.I Athelia IV",
+        "La Ciotat 13705",
+        "FRANCE"
+      ],
+      "country": "FRANCE",
+      "contact_name": "Frederic Garnier",
+      "contact_email": "frederic.garnier@thalesgroup.com",
+      "contact_phone": "0033442364368"
+    },
+    "algorithms": [
+      "AES",
+      "CVL",
+      "DRBG",
+      "ECDSA",
+      "HMAC",
+      "KAS",
+      "KDF",
+      "KTS",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-CBC A2877 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "AES-CMAC A2877 Direction - Generation, Verification | Key Length - 128, 192, 256 | SP 800-38B",
+      "AES-ECB A2877 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A",
+      "Counter DRBG A2877 Prediction Resistance - No",
+      "Mode - AES-256 | Derivation Function Enabled - Yes | SP 800-90A | Rev. 1",
+      "ECDSA KeyGen | (FIPS186-5) | A2877 Curve - P-224, P-256, P-384, P-521 | Secret Generation Mode - extra bits | FIPS 186-5",
+      "ECDSA SigGen | (FIPS186-5) | A2877 Curve - P-224, P-256, P-384, P-521",
+      "Hash Algorithm - SHA2-224, SHA2-256",
+      "SHA2-384, SHA2-512 | FIPS 186-5 | IDPrime930C/3930C FIDO2.1 Cryptographic Module - | - This document may freely be reproduced and distributed in its entirety | version 1.1 of 16-Dec-26",
+      "ECDSA SigVer | (FIPS186-5) | A2877 Curve - P-224, P-256, P-384, P-521",
+      "SHA2-384, SHA2-512 | FIPS 186-5",
+      "HMAC-SHA2-256 A2877 Key Length - Key Length: 128, 256 FIPS 198-1",
+      "KAS-ECC-SSC | Sp800-56Ar3 | A2877 Domain Parameter Generation Methods - | P-224, P-256, P-384, P-521 | Scheme - | ephemeralUnified - | KAS Role - initiator, responder | SP 800-56A | Rev. 3",
+      "KDA HKDF SP800- | 56Cr2 | A2877 Derived Key Length - 512 | Shared Secret Length - Shared Secret | Length: 256 | HMAC Algorithm - SHA2-256 | SP 800-56C | Rev. 2",
+      "KDA OneStep | SP800-56Cr2 | A2877 Derived Key Length - 256 | Shared Secret Length - Shared Secret | Length: 256-528 Increment 272 | SP 800-56C | Rev. 2",
+      "KDF SP800-108 A2877 KDF Mode - Counter | Supported Lengths - Supported Lengths | 128-256 Increment 64 | SP 800-108 | Rev. 1",
+      "KTS-IFC A2877 Modulo - 2048, 3072, 4096 | Key Generation Methods - rsakpg1-basic | rsakpg1-crt | Scheme -",
+      "KTS-OAEP-basic - | KAS Role - responder | Key Transport Method - | Key Length - 512 | SP 800-56B | Rev. 2",
+      "RSA Decryption",
+      "Primitive (CVL) | A2877 Modulus Length - 2048 FIPS 186-4",
+      "RSA KeyGen | (FIPS186-5) | A2877 Key Generation Mode - probable",
+      "SHA2-384, SHA2-512 | Modulo - 2048, 3072, 4096 | Primality Tests - 2pow100 | Private Key Format - crt, standard | FIPS 186-5",
+      "RSA SigGen | (FIPS186-5) | A2877 Modulo - 2048, 3072, 4096 | Signature Type - pkcs1v1.5, pss | FIPS 186-5",
+      "SHA2-224 A2877 Message Length - Message Length: 8- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-256 A2877 Message Length - Message Length: 8- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-384 A2877 Message Length - Message Length: 8- | 65536 Increment 8 | FIPS 180-4",
+      "SHA2-512 A2877 Message Length - Message Length: 8- | 65536 Increment 8 | FIPS 180-4 | IDPrime930C/3930C FIDO2.1 Cryptographic Module - | - This document may freely be reproduced and distributed in its entirety | version 1.1 of 16-Dec-26 | NOTE Only the algorithms specified in the table above are supported by the module in approved | mode of operation | Name Properties Implementation Reference | CKG Key Type:Symmetric or | Asymmetric | N/A SP800-133r2 Section 4 | Example 1 | N/A for this module. | N/A for this module. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5626.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 10,
+      "detailed_algorithm_count": 27,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5626.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}

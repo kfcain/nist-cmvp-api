@@ -43,12 +43,12 @@
     "search_index": "/api/schemas/search-index.schema.json",
     "algorithms": "/api/schemas/algorithms.schema.json"
   },
-  "last_updated": "2026-12-20T07:27:19.987284Z",
-  "total_modules": 779,
-  "total_historical_modules": 4825,
-  "total_modules_in_process": 169,
-  "total_certificates_with_algorithms": 1986,
-  "total_certificate_details": 5604,
+  "last_updated": "2026-12-27T08:01:00.145061Z",
+  "total_modules": 782,
+  "total_historical_modules": 4826,
+  "total_modules_in_process": 167,
+  "total_certificates_with_algorithms": 1990,
+  "total_certificate_details": 5608,
   "features": {
     "security_policy_urls": true,
     "certificate_detail_urls": true,

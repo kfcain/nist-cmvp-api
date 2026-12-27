@@ -187,7 +187,7 @@
         "operationId": "getModules",
         "responses": {
           "200": {
-            "description": "Currently 779 active validated modules with enriched details",
+            "description": "Currently 782 active validated modules with enriched details",
             "content": {
               "application/json": {
                 "schema": {
@@ -205,7 +205,7 @@
         "operationId": "getHistoricalModules",
         "responses": {
           "200": {
-            "description": "Currently 4825 historical modules",
+            "description": "Currently 4826 historical modules",
             "content": {
               "application/json": {
                 "schema": {
@@ -223,7 +223,7 @@
         "operationId": "getModulesInProcess",
         "responses": {
           "200": {
-            "description": "Currently 169 modules in process",
+            "description": "Currently 167 modules in process",
             "content": {
               "application/json": {
                 "schema": {
@@ -312,27 +312,27 @@
           "generated_at": {
             "type": "string",
             "format": "date-time",
-            "example": "2026-12-20T07:27:19.987284Z"
+            "example": "2026-12-27T08:01:00.145061Z"
           },
           "total_modules": {
             "type": "integer",
-            "example": 779
+            "example": 782
           },
           "total_historical_modules": {
             "type": "integer",
-            "example": 4825
+            "example": 4826
           },
           "total_modules_in_process": {
             "type": "integer",
-            "example": 169
+            "example": 167
           },
           "total_certificates_with_algorithms": {
             "type": "integer",
-            "example": 1986
+            "example": 1990
           },
           "total_certificate_details": {
             "type": "integer",
-            "example": 5604
+            "example": 5608
           },
           "source": {
             "type": "string",
@@ -370,19 +370,19 @@
         "properties": {
           "Certificate Number_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5629"
           },
           "Certificate Number": {
             "type": "string",
-            "example": "5625"
+            "example": "5629"
           },
           "Vendor Name": {
             "type": "string",
-            "example": "Honeywell International Inc."
+            "example": "Cisco Systems, Inc."
           },
           "Module Name": {
             "type": "string",
-            "example": "Qualcomm® Inline Crypto Engine (UFS)"
+            "example": "Cisco 8808 Router without MACsec"
           },
           "Module Type": {
             "type": "string",
@@ -390,19 +390,19 @@
           },
           "Validation Date": {
             "type": "string",
-            "example": "12/18/2026"
+            "example": "12/23/2026"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5629.pdf"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5629"
           },
           "module_name": {
             "type": "string",
-            "example": "Qualcomm® Inline Crypto Engine (UFS)"
+            "example": "Cisco 8808 Router without MACsec"
           },
           "standard": {
             "type": "string",
@@ -414,7 +414,7 @@
           },
           "sunset_date": {
             "type": "string",
-            "example": "7/24/2029"
+            "example": "12/22/2031"
           },
           "overall_level": {
             "type": "integer",
@@ -422,7 +422,7 @@
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
+            "example": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
           },
           "module_type": {
             "type": "string",
@@ -430,11 +430,11 @@
           },
           "embodiment": {
             "type": "string",
-            "example": "SingleChip"
+            "example": "MultiChipStand"
           },
           "description": {
             "type": "string",
-            "example": "Qualcomm® Inline Crypto Engine (UFS) provides high throughput storage data encryption and decryption. Inline Crypto Engine (UFS) version 3.2.0 is supported by various Qualcomm platforms including Qualcomm QCM6490."
+            "example": "The Cisco 8800 Series Routers are high-performance, modular routers designed for large-scale network deployments, offering exceptional scalability, high port density, and deep buffers. Ideal for core routing, peering, data center interconnects, and high-capacity aggregation. Powered by the IOS XR software; the routers come in various chassis sizes with multiple slot options to accommodate diverse network needs, with features like wire-speed encryption and real-time state streaming capabilities."
           },
           "algorithms": {
             "type": "array",
@@ -442,7 +442,9 @@
               "type": "string"
             },
             "example": [
-              "AES"
+              "AES",
+              "CVL",
+              "DRBG"
             ]
           },
           "algorithms_detailed": {
@@ -451,9 +453,9 @@
               "type": "string"
             },
             "example": [
-              "AES-ECB A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38A",
-              "AES-ECB A772 Direction - Decrypt | Key Length - 128, 256 | SP 800-38A",
-              "AES-XTS Testing Revision 2.0 A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38E"
+              "AES-CBC A4446 Direction - Decrypt, Encrypt | Key Length - 128, 256 | SP 800-38A",
+              "AES-CFB128 A4446 Direction - Decrypt, Encrypt | Key Length - 128 | SP 800-38A",
+              "AES-CTR A4446 Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800-38A"
             ]
           },
           "algorithm_extraction": {
@@ -878,7 +880,7 @@
         "properties": {
           "certificate_number": {
             "type": "string",
-            "example": "5595"
+            "example": "5625"
           },
           "dataset": {
             "type": "string",
@@ -886,27 +888,27 @@
           },
           "generated_at": {
             "type": "string",
-            "example": "2026-12-20T07:27:19.987284Z"
+            "example": "2026-12-27T08:01:00.145061Z"
           },
           "nist_page_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5595"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
           },
           "certificate_detail_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5595"
+            "example": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5625"
           },
           "security_policy_url": {
             "type": "string",
-            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5595.pdf"
+            "example": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5625.pdf"
           },
           "vendor_name": {
             "type": "string",
-            "example": "Amazon Web Services, Inc."
+            "example": "Honeywell International Inc."
           },
           "module_name": {
             "type": "string",
-            "example": "AWS-LC 4 Cryptographic Module (dynamic)"
+            "example": "Qualcomm® Inline Crypto Engine (UFS)"
           },
           "standard": {
             "type": "string",
@@ -918,11 +920,11 @@
           },
           "module_type": {
             "type": "string",
-            "example": "Software"
+            "example": "Hardware"
           },
           "embodiment": {
             "type": "string",
-            "example": "MultiChipStand"
+            "example": "SingleChip"
           },
           "overall_level": {
             "type": "integer",
@@ -930,7 +932,7 @@
           },
           "validation_date": {
             "type": "string",
-            "example": "11/19/2026"
+            "example": "12/18/2026"
           },
           "validation_dates": {
             "type": "array",
@@ -938,20 +940,20 @@
               "type": "string"
             },
             "example": [
-              "11/19/2026"
+              "12/18/2026"
             ]
           },
           "sunset_date": {
             "type": "string",
-            "example": "11/18/2031"
+            "example": "7/24/2029"
           },
           "caveat": {
             "type": "string",
-            "example": "When operated in approved mode. When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs."
+            "example": "When operated in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs"
           },
           "description": {
             "type": "string",
-            "example": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It's based on code from the Google BoringSSL project and the OpenSSL project."
+            "example": "Qualcomm® Inline Crypto Engine (UFS) provides high throughput storage data encryption and decryption. Inline Crypto Engine (UFS) version 3.2.0 is supported by various Qualcomm platforms including Qualcomm QCM6490."
           },
           "software_versions": {
             "type": "string",
@@ -974,8 +976,9 @@
               "type": "string"
             },
             "example": [
-              "Physical security: N/A",
-              "Non-invasive security: N/A"
+              "Software/Firmware security: N/A",
+              "Operational environment: N/A",
+              "Physical security: Level 2"
             ]
           },
           "related_files": {
@@ -1006,9 +1009,7 @@
               "type": "string"
             },
             "example": [
-              "AES",
-              "CVL",
-              "DRBG"
+              "AES"
             ]
           },
           "algorithms_detailed": {
@@ -1017,9 +1018,9 @@
               "type": "string"
             },
             "example": [
-              "AES-CBC A7839, A7844 | A7849, A7860 | A7866, A7869 | Direction - Decrypt, Encrypt | Key Length - 128, 192, 256 | SP 800- | 38A",
-              "AES-CCM A7839, A7844 | A7849, A7860 | A7866, A7869 | Key Length - 128 | Tag Length - 32 | IV Length - IV Length: 104 | Payload Length - Payload Length: 0-256 | Increment 8 | AAD Length - AAD Length: 0, 256, 65536 | SP 800- | 38C",
-              "AES-CMAC A7839, A7844 | A7849, A7860 | A7866, A7869 | Direction - Generation, Verification | Key Length - 128, 256 | MAC Length - MAC Length: 32-128 | Increment 8 | Message Length - Message Length: 0- | 65536 Increment 8 | SP 800- | 38B"
+              "AES-ECB A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38A",
+              "AES-ECB A772 Direction - Decrypt | Key Length - 128, 256 | SP 800-38A",
+              "AES-XTS Testing Revision 2.0 A771 Direction - Encrypt | Key Length - 128, 256 | SP 800-38E"
             ]
           }
         }

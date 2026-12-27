@@ -1,10 +1,74 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T07:27:19.987284Z",
-    "dataset": "active",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "dataset": "historical",
     "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4934"
   },
   "certificate": {
+    "certificate_number": "4934",
+    "dataset": "historical",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4934",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4934",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf",
+    "vendor_name": "Samsung Electronics Co., Ltd.",
+    "module_name": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series",
+    "standard": "FIPS 140-3",
+    "status": "Historical",
+    "module_type": "Hardware",
+    "embodiment": "Multi-Chip Stand Alone",
+    "overall_level": 2,
+    "validation_date": "12/27/2024, 7/16/2026",
+    "validation_dates": [
+      "12/27/2024",
+      "7/16/2026"
+    ],
+    "sunset_date": null,
+    "caveat": "Interim validation. When installed, initialized and configured as specified in Section 11 of the Security Policy",
+    "description": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series are a high-performance Self-Encrypting SSDs supporting SAS 24G Interface that provides on-the-fly encryption/decryption of user data without performance loss. It implements AES256-XTS for user data encryption, RSA PSS-3072 for FW authentication, and CTR_DRBG for key generation.",
+    "software_versions": null,
+    "hardware_versions": "MZILG960HCHQ-00AC9 [7, 8, 9], MZILG1T9HCJR-00AC9 [7, 8, 9], MZILG3T8HCLS-00AC9 [7, 8, 9], MZILG7T6HBLA-00AC9 [7, 8, 9], MZILG15THBLA-00AC9 [7, 8, 9], MZILG960HCHQ-00AD9 [3, 4, 18], MZILG1T9HCJR-00AD9 [3, 4, 18], MZILG3T8HCLS-00AD9 [3, 4, 18], MZILG7T6HBLA-00AD9 [3, 4, 18], MZILG3T8HCLS-00AG6 [15, 16], MZILG3T8HCLS-00AG7 [14, 17], MZILG3T8HCLS-00AVF [13], MZILG1T9HCJR-00AH9 [1, 2], MZILG3T8HCLS-00AH9 [1, 2], MZILG7T6HBLA-00AH9 [1, 2], MZILG15THBLA-00AH9 [1, 2], MZILG800HCHQ-00AC9 [10, 11, 12], MZILG1T6HCJR-00AC9 [10, 11, 12], MZILG3T2HCLS-00AC9 [10, 11, 12], MZILG800HCHQ-00AD9 [5, 6, 19], MZILG1T6HCJR-00AD9 [5, 6, 19], MZILG3T2HCLS-00AD9 [5, 6, 19]",
+    "firmware_versions": "3P00[1], 3P01[2], DXG0[3], DXG2[4], DZG0[5], DZG2[6], EXG0[7], EXG5[8], EXG6[9], EZG0[10], EZG5[11], EZG6[12], LEB0[13], MS00[14], NA50[15], NA52[16], MS02[17], DXG3[18], DZG3[19]",
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf"
+      },
+      {
+        "label": "Consolidated Certificate",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/certificates/December 2024_060125_0402.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/27/2024",
+        "type": "Initial",
+        "lab": "AEGISOLVE, Inc."
+      },
+      {
+        "date": "7/16/2026",
+        "type": "Update",
+        "lab": "AEGISOLVE, Inc."
+      }
+    ],
+    "vendor": {
+      "name": "Samsung Electronics Co., Ltd.",
+      "website_url": "http://www.samsung.com",
+      "address_lines": [
+        "1-1, Samsungjeonja-ro",
+        "Hwaseong-si, Gyeonggi-do 18448",
+        "Korea"
+      ],
+      "country": "Korea",
+      "contact_name": "SeungJae Lee",
+      "contact_email": "sjeric.lee@samsung.com",
+      "contact_phone": "82-31-8096-2916"
+    },
     "algorithm_extraction": {
       "schema_version": "1.0",
       "status": "cached",
@@ -12,64 +76,22 @@
       "source": "firecrawl",
       "source_url": null,
       "cached": true,
-      "fallback_used": false,
+      "fallback_used": true,
       "cache_version": "2026-04-15-legacy-v1",
       "algorithm_count": 0,
-      "detailed_algorithm_count": 0
-    },
-    "caveat": "Interim validation. When installed, initialized and configured as specified in Section 11 of the Security Policy",
-    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4934",
-    "certificate_number": "4934",
-    "dataset": "active",
-    "description": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series are a high-performance Self-Encrypting SSDs supporting SAS 24G Interface that provides on-the-fly encryption/decryption of user data without performance loss. It implements AES256-XTS for user data encryption, RSA PSS-3072 for FW authentication, and CTR_DRBG for key generation.",
-    "embodiment": "Multi-Chip Stand Alone",
-    "firmware_versions": null,
-    "generated_at": "2026-12-20T07:27:19.987284Z",
-    "hardware_versions": null,
-    "module_name": "Samsung SAS TCG Enterprise SSC SEDs PM1653/PM1655 Series",
-    "module_type": "Hardware",
-    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4934",
-    "overall_level": 2,
-    "related_files": [
-      {
-        "label": "Security Policy",
-        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf"
-      }
-    ],
-    "security_level_exceptions": [
-      "Operational environment: N/A",
-      "Non-invasive security: N/A",
-      "Mitigation of other attacks: N/A"
-    ],
-    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf",
-    "software_versions": null,
-    "standard": "FIPS 140-3",
-    "status": "Active",
-    "sunset_date": "12/26/2026",
-    "validation_date": "12/27/2024",
-    "validation_dates": [
-      "12/27/2024"
-    ],
-    "validation_history": [
-      {
-        "date": "12/27/2024",
-        "lab": "AEGISOLVE, Inc.",
-        "type": "Initial"
-      }
-    ],
-    "vendor": {
-      "address_lines": [
-        "1-1, Samsungjeonja-ro",
-        "Hwaseong-si, Gyeonggi-do 18448",
-        "Korea"
-      ],
-      "contact_email": "sjeric.lee@samsung.com",
-      "contact_name": "SeungJae Lee",
-      "contact_phone": "82-31-8096-2916",
-      "country": "Korea",
-      "name": "Samsung Electronics Co., Ltd.",
-      "website_url": "http://www.samsung.com"
-    },
-    "vendor_name": "Samsung Electronics Co., Ltd."
+      "detailed_algorithm_count": 0,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf",
+          "status": "no_algorithms"
+        },
+        {
+          "source": "security_policy_pdf",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4934.pdf",
+          "status": "no_algorithms"
+        }
+      ]
+    }
   }
 }

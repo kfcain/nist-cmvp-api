@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "dataset": "active",
+    "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5627"
+  },
+  "certificate": {
+    "certificate_number": "5627",
+    "dataset": "active",
+    "generated_at": "2026-12-27T08:01:00.145061Z",
+    "nist_page_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5627",
+    "certificate_detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5627",
+    "security_policy_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5627.pdf",
+    "vendor_name": "Phison Electronics Corporation",
+    "module_name": "Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series",
+    "standard": "FIPS 140-3",
+    "status": "Active",
+    "module_type": "Hardware",
+    "embodiment": "MultiChipEmbed",
+    "overall_level": 2,
+    "validation_date": "12/21/2026",
+    "validation_dates": [
+      "12/21/2026"
+    ],
+    "sunset_date": "12/20/2031",
+    "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No operator authentication is enforced for executing security services that were unlocked by an authenticated service.",
+    "description": "Phison TCG Opal SSC SSD series are high-performance self-encrypting solid state drives with the support of NVMe and SATA interface. User data is protected by AES256-XTS on-the-fly hardware encryption/decryption without compromising transfer rates. This SSD series implements various approved cryptographic algorithms, and these approved services are provided in compliance with the industry-standard TCG Opal SSC protocol.",
+    "software_versions": null,
+    "hardware_versions": null,
+    "firmware_versions": null,
+    "security_level_exceptions": [
+      "Operational environment: N/A",
+      "Non-invasive security: N/A",
+      "Mitigation of other attacks: N/A"
+    ],
+    "related_files": [
+      {
+        "label": "Security Policy",
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5627.pdf"
+      }
+    ],
+    "validation_history": [
+      {
+        "date": "12/21/2026",
+        "type": "Initial",
+        "lab": "AEGISOLVE, Inc."
+      }
+    ],
+    "vendor": {
+      "name": "Phison Electronics Corporation",
+      "website_url": "http://www.phison.com/en/",
+      "address_lines": [
+        "No. 1, Qun Yi Road, Jhunan",
+        "Miaoli County 350",
+        "Taiwan"
+      ],
+      "country": "Taiwan",
+      "contact_name": "Riri Chung",
+      "contact_email": "juichi_chung@phison.com",
+      "contact_phone": "886-37-586896"
+    },
+    "algorithms": [
+      "AES",
+      "DRBG",
+      "HMAC",
+      "KDF",
+      "RSA",
+      "SHA"
+    ],
+    "algorithms_detailed": [
+      "AES-KW C1356 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38F",
+      "AES-KW C1358 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38F",
+      "AES-XTS C1356 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38E",
+      "AES-XTS C1358 Direction - Decrypt, Encrypt | Key Length - 256 | SP 800-38E",
+      "HMAC DRBG C1356 Prediction Resistance - No, Yes",
+      "Mode - SHA2-256 | SP 800-90A | Rev. 1",
+      "HMAC DRBG C1358 Prediction Resistance - No, Yes",
+      "HMAC-SHA2-256 C1356 - FIPS 198-1",
+      "HMAC-SHA2-256 C1358 - FIPS 198-1",
+      "PBKDF A1725 Iteration Count - Iteration Count: 1-1000 | Increment 1 | Password Length - Password Length: 8- | 32 Increment 1 | SP 800-132",
+      "PBKDF A1726 Iteration Count - Iteration Count: 1-1000 | Increment 1 | Password Length - Password Length: 8- | 32 Increment 1 | SP 800-132",
+      "RSA SigVer | (FIPS186-4) | C1355 Signature Type - PKCSPSS | Modulo - 2048 | Hash Pair -",
+      "Hash Algorithm - SHA2-256 | FIPS 186-4",
+      "RSA SigVer | (FIPS186-4) | C1356 Signature Type - PKCSPSS | Modulo - 2048 | Hash Pair -",
+      "RSA SigVer | (FIPS186-4) | C1357 Signature Type - PKCSPSS | Modulo - 2048 | Hash Pair -",
+      "RSA SigVer | (FIPS186-4) | C1358 Signature Type - PKCSPSS | Modulo - 2048 | Hash Pair -",
+      "SHA2-256 C1355 Message Length - Message Length: 0- | 51200 Increment 8 | FIPS 180-4",
+      "SHA2-256 C1356 Message Length - Message Length: 0- | 51200 Increment 8 | FIPS 180-4",
+      "SHA2-256 C1357 Message Length - Message Length: 0- | 51200 Increment 8 | FIPS 180-4",
+      "SHA2-256 C1358 Message Length - Message Length: 0- | 51200 Increment 8 | FIPS 180-4",
+      "SHA2-512 C1356 Message Length - Message Length: 0- | 102400 Increment 8 | FIPS 180-4",
+      "SHA2-512 C1358 Message Length - Message Length: 0- | 102400 Increment 8 | FIPS 180-4",
+      "The cryptographic module’s use of RSA SigVer (FIPS 186-4) complies with IG C.K Additional | Comment #3. The CAVP testing was performed prior to February 5th, 2024, and is | mathematically identical to FIPS 186-5 CAVP tests. | The module supports the following vendor affirmed algorithms. | Name Properties Implementation Reference | CKG 1 Key Type:Symmetric N/A SP 800-133r2 Section 4, example 1 | CKG 2 Key Type:Symmetric N/A SP 800-133r2 Section 6.3, method 1",
+      "CKG is used to generate symmetric keys are the unmodified output from SP 800-90A DRBG | N/A for this module. | The module supports the following no security claimed algorithms. | Name Caveat Use and Function",
+      "AES- | XTS | No | Security | Claimed | This algorithm is used only for firmware decryption and is not used | whatsoever to meet any FIPS 140-3 requirements. It does not access",
+      "or share CSPs used during any approved service. For XTS, the keys | used in this function are not randomly generated and are statically",
+      "defined within the module. The AES-XTS cryptographic operation is | applied for \"good measure\".Therefore, the use and purpose of this | confused with a security function.",
+      "PBKDF No | Security | Claimed | During the Uninitialized State, it is used to generate a non-SSP, using | a password that is statically defined within the module. The non-SSP is",
+      "used by AES-KW (see below) to obfuscate a non-SSP only during the | Uninitialized State, and it is not used whatsoever to meet any FIPS",
+      "140-3 requirements. It does not access or share CSPs used during any",
+      "approved service. The PBKDF cryptographic operation is applied for | \"good measure\". Therefore, the use and purpose of this algorithm is | unambiguous to the operator and cannot be easily confused with a | security function.",
+      "AES- | KW | No | Security | Claimed | During the Uninitialized State, it is used to obfuscate a non-SSP, using",
+      "a key that was derived from PBKDF (see above) using a password that | is statically defined within the module, and it is not used whatsoever to | Name Caveat Use and Function",
+      "meet any FIPS 140-3 requirements. It does not access or share CSPs",
+      "used during any approved service. The AES-KW cryptographic | operation is applied for \"good measure\". Therefore, the use and | purpose of this algorithm is unambiguous to the operator and cannot | be easily confused with a security function. | N/A for this module."
+    ],
+    "algorithm_extraction": {
+      "schema_version": "1.0",
+      "status": "parsed",
+      "configured_source": "crawl4ai",
+      "source": "crawl4ai",
+      "source_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5627.pdf",
+      "cached": false,
+      "fallback_used": false,
+      "cache_version": "2026-04-15-legacy-v1",
+      "algorithm_count": 6,
+      "detailed_algorithm_count": 35,
+      "attempts": [
+        {
+          "source": "crawl4ai",
+          "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5627.pdf",
+          "status": "parsed"
+        }
+      ]
+    }
+  }
+}
